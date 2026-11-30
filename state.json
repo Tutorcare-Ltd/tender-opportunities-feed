@@ -2,46 +2,85 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-11-27T18:10:14.975Z",
-      "lastSuccessfulUpdate": "2026-11-27T18:10:14.975Z",
-      "lastAttemptAt": "2026-11-27T18:10:14.975Z",
+      "watermark": "2026-11-30T21:23:47.396Z",
+      "lastSuccessfulUpdate": "2026-11-30T21:23:47.396Z",
+      "lastAttemptAt": "2026-11-30T21:23:47.396Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-11-25T18:24:22.765Z",
-        "to": "2026-11-27T18:10:14.975Z"
+        "from": "2026-11-26T18:10:14.975Z",
+        "to": "2026-11-30T21:23:47.396Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-11-27T18:10:14.975Z",
-      "lastSuccessfulUpdate": "2026-11-27T18:10:14.975Z",
-      "lastAttemptAt": "2026-11-27T18:10:14.975Z",
+      "watermark": "2026-11-30T21:23:47.396Z",
+      "lastSuccessfulUpdate": "2026-11-30T21:23:47.396Z",
+      "lastAttemptAt": "2026-11-30T21:23:47.396Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-11-25T18:24:22.765Z",
-        "to": "2026-11-27T18:10:14.975Z"
+        "from": "2026-11-26T18:10:14.975Z",
+        "to": "2026-11-30T21:23:47.396Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-11-27T18:10:14.975Z-7b67b0f5-20e0-4e55-92fb-09512e378393",
-    "lastSuccessfulUpdate": "2026-11-27T18:10:14.975Z",
+    "buildId": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
+    "lastSuccessfulUpdate": "2026-11-30T21:23:47.396Z",
     "interval": {
-      "from": "2026-11-25T18:24:22.765Z",
-      "to": "2026-11-27T18:10:14.975Z"
+      "from": "2026-11-26T18:10:14.975Z",
+      "to": "2026-11-30T21:23:47.396Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
     "retrievedCount": 18,
-    "totalCount": 297,
+    "totalCount": 306,
     "sourceFailures": [],
     "records": [
+      {
+        "id": "cf-65d37d59-0e16-40da-8764-dd1730188075-922860",
+        "title": "Marfleet - Phase 1",
+        "authority": "THIRTEEN HOUSING GROUP LIMITED",
+        "category": "Learning & development",
+        "source": "Contracts Finder",
+        "noticeId": "65d37d59-0e16-40da-8764-dd1730188075-922860",
+        "published": "2026-11-30",
+        "deadline": "2025-06-20",
+        "value": 4403963.46,
+        "currency": "GBP",
+        "stage": "Recently closed",
+        "scores": [
+          14,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "RE:GEN North East Limited, part of the broader RE:GEN Group, are specialists in social housing regeneration, focusing on improving existing homes and communities through refurbishment, decarbonisation (making homes greener and more energy-efficient with things like air source heat pumps and solar panels), new builds, and compliance services, while also running RE:GEN Academy to provide construction skills training and employment opportunities in the North East. They partner with housing associations like Gentoo to deliver large-scale environmental and building upgrades, aiming to create better living conditions and social value.",
+        "tenderSummary": "RE:GEN North East Limited, part of the broader RE:GEN Group, are specialists in social housing regeneration, focusing on improving existing homes and communities through refurbishment, decarbonisation (making homes greener and more energy-efficient with things like air source heat pumps and solar panels), new builds, and compliance services, while also running RE:GEN Academy to provide construction skills training and employment opportunities in the North East. They partner with housing associations like Gentoo to deliver large-scale environmental and building upgrades, aiming to create better living conditions and social value.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "2025-12-01 to 2027-03-31",
+        "url": "https://www.contractsfinder.service.gov.uk/Notice/65d37d59-0e16-40da-8764-dd1730188075",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "England",
+        "cpv": "45000000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
+        "demo": false
+      },
       {
         "id": "cf-0517bf68-0a3f-4e09-8353-3a6e97560ef9-920373",
         "title": "Provision of Wellbeing Workshops Contract",
@@ -7192,7 +7231,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-11-27T18:10:14.975Z-7b67b0f5-20e0-4e55-92fb-09512e378393",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8"
       },
       {
         "id": "fts-105671-2026",
@@ -8261,7 +8301,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-11-27T18:10:14.975Z-7b67b0f5-20e0-4e55-92fb-09512e378393",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8"
       },
       {
         "id": "fts-108812-2026",
@@ -8666,7 +8707,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-11-27T18:10:14.975Z-7b67b0f5-20e0-4e55-92fb-09512e378393",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8"
       },
       {
         "id": "fts-093865-2026",
@@ -9901,6 +9943,45 @@
         "updatedBuild": "2026-11-24T19:29:23.076Z-42711891-dbf5-4738-91ae-8a2691e6fd6f"
       },
       {
+        "id": "fts-113234-2026",
+        "title": "Active Fire Safety Framework - Repairs & Maintenance",
+        "authority": "Home Group",
+        "category": "Fire safety",
+        "source": "FTS",
+        "noticeId": "113234-2026",
+        "published": "2026-11-30",
+        "deadline": "2026-12-18",
+        "value": 12500000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "Home Group are aiming to appoint suitably qualified and experienced Active Fire Safety Contractors under a regional framework to carry out the following services for its domestic and commercial housing stock: - • Responsive repairs & Emergency attendance • Periodical Safety Testing and Planned Preventative Maintenance • Major component replacements as instructed by HGL. • Asset condition reporting. • Alarm Monitoring For the following (but not limited to) systems and components: - • Fire Alarm system (addressable and conventional) • Disabled Refuge system • Emergency Lighting • Fire Extinguishers (All Types) • Riser (Wet and Dry) • Fire Hydrants • Automatic Opening Vents • Smoke Shafts • Smoke & Heat Detectors • Fire Dampers • Fire Shutters & Curtains • Sprinkler/Misting systems (Domestic & Commercial) • Lightning Protection",
+        "tenderSummary": "Home Group are aiming to appoint suitably qualified and experienced Active Fire Safety Contractors under a regional framework to carry out the following services for its domestic and commercial housing stock: - • Responsive repairs & Emergency attendance • Periodical Safety Testing and Planned Preventative Maintenance • Major component replacements as instructed by HGL. • Asset condition reporting. • Alarm Monitoring For the following (but not limited to) systems and components: - • Fire Alarm system (addressable and conventional) • Disabled Refuge system • Emergency Lighting • Fire Extinguishers (All Types) • Riser (Wet and Dry) • Fire Hydrants • Automatic Opening Vents • Smoke Shafts • Smoke & Heat Detectors • Fire Dampers • Fire Shutters & Curtains • Sprinkler/Misting systems (Domestic & Commercial) • Lightning Protection",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://procontract.due-north.com/",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKC, UKE, UKD, UKF, UKH, UKG, UKI, UKJ, UKK",
+        "cpv": "45312100, 50710000, 45343000, 50413200",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
+        "demo": false
+      },
+      {
         "id": "fts-105109-2026",
         "title": "Shropshire 0-25 Public Health Nursing Service (PHNS)",
         "authority": "Shropshire Council",
@@ -10466,7 +10547,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-11-27T18:10:14.975Z-7b67b0f5-20e0-4e55-92fb-09512e378393",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8"
       },
       {
         "id": "fts-112670-2026",
@@ -10505,6 +10587,51 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-11-27T18:10:14.975Z-7b67b0f5-20e0-4e55-92fb-09512e378393",
+        "demo": false,
+        "updatedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8"
+      },
+      {
+        "id": "fts-113005-2026",
+        "title": "The Provision of Health & Safety Training",
+        "authority": "London Borough of Barnet",
+        "category": "First aid",
+        "source": "FTS",
+        "noticeId": "113005-2026",
+        "published": "2026-11-30",
+        "deadline": "2026-12-22",
+        "value": 270000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "The Council is looking to procure a provider to deliver health and safety training for operational staff for a fixed term. The service will be delivered to the below areas responsible for including but not exclusively: •Recycling & waste •Street cleansing •Grounds maintenance •Passenger transport •Highways maintenance The London Borough of Barnet operates an in house service for recycling & waste, street cleansing, grounds maintenance, passenger transport and it is essential to have health and safety training to ensure safer ways of working. Health and Safety Training Courses are: Emergency Evacuation of Passengers on a Minibus Securing Passengers & Wheelchairs on a Minibus Course Manual Handling People Course Emergency First Aid Training Manual Handling Manoeuvering and Reversing Vehicles Emergency First Aid Pesticide A1 Training Pesticide A6 Training RPII Operational Inspectors Playground Course (refresher) RPII Visual Inspection of Playgrounds Ride On Mower Safe Use and Operation Lantra Tractors (what this entails? Driving?) Woodchipper & Shredder Safe use of Timber Wolf Train the Trainer Chain Saw Maintenance Cross Cutting and felling small trees) IOSH COSHH for Managers COSHH for Operational Staff Abrasive Wheel Training For more information about this opportunity, please visit the Delta eSourcing portal at: To respond to this opportunity, please click here: For more information about this opportunity, please visit the eSourcing portal at: https://londonbarnet.delta-esourcing.com/tenders/UK-UK-London:-Training-services./BG5FJWXHE2 To respond to this opportunity, please click here: https://londonbarnet.delta-esourcing.com/respond/BG5FJWXHE2",
+        "tenderSummary": "The Council is looking to procure a provider to deliver health and safety training for operational staff for a fixed term. The service will be delivered to the below areas responsible for including but not exclusively: •Recycling & waste •Street cleansing •Grounds maintenance •Passenger transport •Highways maintenance The London Borough of Barnet operates an in house service for recycling & waste, street cleansing, grounds maintenance, passenger transport and it is essential to have health and safety training to ensure safer ways of working. Health and Safety Training Courses are: Emergency Evacuation of Passengers on a Minibus Securing Passengers & Wheelchairs on a Minibus Course Manual Handling People Course Emergency First Aid Training Manual Handling Manoeuvering and Reversing Vehicles Emergency First Aid Pesticide A1 Training Pesticide A6 Training RPII Operational Inspectors Playground Course (refresher) RPII Visual Inspection of Playgrounds Ride On Mower Safe Use and Operation Lantra Tractors (what this entails? Driving?) Woodchipper & Shredder Safe use of Timber Wolf Train the Trainer Chain Saw Maintenance Cross Cutting and felling small trees) IOSH COSHH for Managers COSHH for Operational Staff Abrasive Wheel Training For more information about this opportunity, please visit the Delta eSourcing portal at: To respond to this opportunity, please click here: For more information about this opportunity, please visit the eSourcing portal at: https://londonbarnet.delta-esourcing.com/tenders/UK-UK-London:-Training-services./BG5FJWXHE2 To respond to this opportunity, please click here: https://londonbarnet.delta-esourcing.com/respond/BG5FJWXHE2",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/113005-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKI71",
+        "cpv": "80500000, 80511000",
+        "matchedKeywords": [
+          "first aid",
+          "manual handling"
+        ],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000",
+          "80510000"
+        ],
+        "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
         "demo": false
       },
       {
@@ -10630,7 +10757,8 @@
           "80000000"
         ],
         "addedBuild": "2026-11-27T18:10:14.975Z-7b67b0f5-20e0-4e55-92fb-09512e378393",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8"
       },
       {
         "id": "fts-111527-2026",
@@ -10712,7 +10840,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-11-27T18:10:14.975Z-7b67b0f5-20e0-4e55-92fb-09512e378393",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8"
       },
       {
         "id": "fts-107837-2026",
@@ -10840,6 +10969,45 @@
         "updatedBuild": "2026-11-24T19:29:23.076Z-42711891-dbf5-4738-91ae-8a2691e6fd6f"
       },
       {
+        "id": "fts-113219-2026",
+        "title": "Accommodation Based Services - Domestic Abuse",
+        "authority": "London Borough of Hounslow",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "113219-2026",
+        "published": "2026-11-30",
+        "deadline": "2027-01-05",
+        "value": 963299.76,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          10,
+          0
+        ],
+        "description": "The London Borough of Hounslow is seeking to commission a specialist Domestic Abuse Safe Accommodation and Support Service for women aged 16 and over and their dependent children who are fleeing domestic abuse and require safe accommodation. The service will provide safe, secure and confidential accommodation alongside specialist support designed to help survivors achieve safety, recover from trauma, rebuild confidence and independence, and move on to sustainable housing solutions. Support must be provided to women and children as survivors in their own right and include risk assessment and management, safety planning, advocacy, emotional and practical support, safeguarding, support for children and young people, and resettlement assistance. The Provider will be expected to work collaboratively with statutory, voluntary and community sector partners to ensure survivors receive coordinated and effective support and that the service remains responsive to emerging local needs and best practice throughout the contract period. For further details please refer to the suite of tender documents that can be accessed via the London tenders portal https://procontract.due-north.com/Advert?advertId=e1064afd-eee8-f111-8142-6045bdf14b1f",
+        "tenderSummary": "The London Borough of Hounslow is seeking to commission a specialist Domestic Abuse Safe Accommodation and Support Service for women aged 16 and over and their dependent children who are fleeing domestic abuse and require safe accommodation. The service will provide safe, secure and confidential accommodation alongside specialist support designed to help survivors achieve safety, recover from trauma, rebuild confidence and independence, and move on to sustainable housing solutions. Support must be provided to women and children as survivors in their own right and include risk assessment and management, safety planning, advocacy, emotional and practical support, safeguarding, support for children and young people, and resettlement assistance. The Provider will be expected to work collaboratively with statutory, voluntary and community sector partners to ensure survivors receive coordinated and effective support and that the service remains responsive to emerging local needs and best practice throughout the contract period. For further details please refer to the suite of tender documents that can be accessed via the London tenders portal https://procontract.due-north.com/Advert?advertId=e1064afd-eee8-f111-8142-6045bdf14b1f",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/113219-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKI75",
+        "cpv": "85000000",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
+        "demo": false
+      },
+      {
         "id": "fts-106845-2026",
         "title": "Cheshire East Carer Service",
         "authority": "Cheshire East Council",
@@ -10920,6 +11088,45 @@
         "addedBuild": "2026-11-13T16:19:29.894Z-80b65e31-8546-421c-a414-831020aa512e",
         "demo": false,
         "updatedBuild": "2026-11-16T18:30:35.231Z-2bdb8be3-bf99-4789-8f94-cacc69038498"
+      },
+      {
+        "id": "fts-113192-2026",
+        "title": "Supporting Volunteering Service",
+        "authority": "London Borough of Hounslow",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "113192-2026",
+        "published": "2026-11-30",
+        "deadline": "2027-01-06",
+        "value": 300000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "The London Borough of Hounslow is seeking an experienced provider to deliver a Supporting Volunteering Service. People across the borough make a difference every day to the places they live in or the causes they believe in. They choose to volunteer for a variety of reasons: a chance to give something back to their community or an opportunity to develop new skills or to meet new people. Hounslow Council wants to support opportunities for social action and volunteering in its varied forms, with the benefits that this brings to volunteers themselves and the organisations and causes that they support. Through this service, we want to harness the energy brought by social action and volunteering, its impact on health and wellbeing, potential to reduce feelings of isolation and loneliness, to build community capacity and resilience, and to develop skills, networks and pathways into work. By investing in a Supporting Volunteering service we hope to: - Build the infrastructure and capacity within Hounslow's VCSE organisations to effectively recruit, retain and support volunteers, particularly smaller organisations without the staff or infrastructure needed to guarantee best practice. - Support VCSE organisations to develop good quality volunteer opportunities that meet the needs and motivations of residents and facilitate community cohesion and resilience. - Provide a supportive brokerage service which will effectively match potential volunteers to roles, targeting residents who may need additional support to volunteer and communities within our EDI cluster areas. - Support organisations to find volunteers with the right skills to meet their needs and to increase the diversity of volunteers within the borough. - Encourage businesses and public sector organisations to maximise their employee volunteering opportunities, connecting Hounslow's VCSE organisations to skilled support and expertise. - Ensure volunteering and the essential role played by volunteers is recognised across the borough. For further details please refer to the specification and tender documentation that can be accessed via the London tenders portal https://procontract.due-north.com/Advert?advertId=5e2452c5-1be8-f111-8142-6045bdf14b1f",
+        "tenderSummary": "The London Borough of Hounslow is seeking an experienced provider to deliver a Supporting Volunteering Service. People across the borough make a difference every day to the places they live in or the causes they believe in. They choose to volunteer for a variety of reasons: a chance to give something back to their community or an opportunity to develop new skills or to meet new people. Hounslow Council wants to support opportunities for social action and volunteering in its varied forms, with the benefits that this brings to volunteers themselves and the organisations and causes that they support. Through this service, we want to harness the energy brought by social action and volunteering, its impact on health and wellbeing, potential to reduce feelings of isolation and loneliness, to build community capacity and resilience, and to develop skills, networks and pathways into work. By investing in a Supporting Volunteering service we hope to: - Build the infrastructure and capacity within Hounslow's VCSE organisations to effectively recruit, retain and support volunteers, particularly smaller organisations without the staff or infrastructure needed to guarantee best practice. - Support VCSE organisations to develop good quality volunteer opportunities that meet the needs and motivations of residents and facilitate community cohesion and resilience. - Provide a supportive brokerage service which will effectively match potential volunteers to roles, targeting residents who may need additional support to volunteer and communities within our EDI cluster areas. - Support organisations to find volunteers with the right skills to meet their needs and to increase the diversity of volunteers within the borough. - Encourage businesses and public sector organisations to maximise their employee volunteering opportunities, connecting Hounslow's VCSE organisations to skilled support and expertise. - Ensure volunteering and the essential role played by volunteers is recognised across the borough. For further details please refer to the specification and tender documentation that can be accessed via the London tenders portal https://procontract.due-north.com/Advert?advertId=5e2452c5-1be8-f111-8142-6045bdf14b1f",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/113192-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKI75",
+        "cpv": "73000000, 98000000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
+        "demo": false
       },
       {
         "id": "fts-108843-2026",
@@ -11159,6 +11366,45 @@
         "addedBuild": "2026-11-26T18:24:22.765Z-7335a9d8-77aa-4acc-98da-364fabcc6e95",
         "demo": false,
         "updatedBuild": "2026-11-27T18:10:14.975Z-7b67b0f5-20e0-4e55-92fb-09512e378393"
+      },
+      {
+        "id": "fts-113186-2026",
+        "title": "Supply and Delivery of Protective Clothing, Safety Footwear and Personal Protective Equipment (PPE)",
+        "authority": "Armagh City Banbridge and Craigavon Borough Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "113186-2026",
+        "published": "2026-11-30",
+        "deadline": "2027-01-08",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "Armagh City, Banbridge and Craigavon Borough Council invites tenders from suitably experienced and capable service providers for the ongoing supply and delivery of Protective Clothing, Safety Footwear and Personnel Protective Equipment for its workforce. The range of requirements will include but are not limited to a variety of protective and waterproof garments, footwear, headwear, eyewear, hearing and respiratory protection and gloves. Therefore, the successful supplier must have an extensive catalogue of PPE items available for supply, which must also cover full sizing ranges, meet applicable minimum specification requirements, and meet all current Health and Safety legislation and standards, as appropriate and applicable.",
+        "tenderSummary": "Armagh City, Banbridge and Craigavon Borough Council invites tenders from suitably experienced and capable service providers for the ongoing supply and delivery of Protective Clothing, Safety Footwear and Personnel Protective Equipment for its workforce. The range of requirements will include but are not limited to a variety of protective and waterproof garments, footwear, headwear, eyewear, hearing and respiratory protection and gloves. Therefore, the successful supplier must have an extensive catalogue of PPE items available for supply, which must also cover full sizing ranges, meet applicable minimum specification requirements, and meet all current Health and Safety legislation and standards, as appropriate and applicable.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/113186-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "35113400, 18143000, 18830000, 18444000, 18831000, 33735100, 35113450, 35113470",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
+        "demo": false
       },
       {
         "id": "fts-102062-2026",
@@ -11405,6 +11651,45 @@
         "updatedBuild": "2026-11-23T20:11:41.256Z-2e89f789-cf91-4006-85b9-2ba6b93bcb19"
       },
       {
+        "id": "fts-112915-2026",
+        "title": "WorkWell Work & Health Coaches",
+        "authority": "Stockport Metropolitan Borough Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "112915-2026",
+        "published": "2026-11-30",
+        "deadline": "2027-01-13",
+        "value": 615000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          10,
+          0
+        ],
+        "description": "Stockport Metropolitan Borough Council Economy Work & Skills Service is seeking to procure a provider to deliver its WorkWell Work & Health Coaches service for 2 years from 1st April 2027. WorkWell supports residents with health conditions, who are at risk of dropping out of employment, providing a low intensity preventative support service. In Stockport, WorkWell is embedded in Primary Care NHS provision, since its commencement in late 2024 as part of the Greater Manchester pilot.",
+        "tenderSummary": "Stockport Metropolitan Borough Council Economy Work & Skills Service is seeking to procure a provider to deliver its WorkWell Work & Health Coaches service for 2 years from 1st April 2027. WorkWell supports residents with health conditions, who are at risk of dropping out of employment, providing a low intensity preventative support service. In Stockport, WorkWell is embedded in Primary Care NHS provision, since its commencement in late 2024 as part of the Greater Manchester pilot.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.the-chest.org.uk/",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKC, UKD, UKE, UKF, UKG, UKH, UKI, UKJ, UKK",
+        "cpv": "85000000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
+        "demo": false
+      },
+      {
         "id": "fts-105654-2026",
         "title": "Multi-Supplier Framework Agreement for the Provision of Agency Staff and Recruitment Services",
         "authority": "The Sheffield College",
@@ -11602,6 +11887,45 @@
         "updatedBuild": "2026-11-27T18:10:14.975Z-7b67b0f5-20e0-4e55-92fb-09512e378393"
       },
       {
+        "id": "fts-112817-2026",
+        "title": "Asbestos Remediation Services and Air Monitoring Framework",
+        "authority": "Bristol City Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "112817-2026",
+        "published": "2026-11-27",
+        "deadline": "2027-01-15",
+        "value": 3500000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "Asbestos Remediation Services and Air Monitoring Framework Bristol City Council undertakes works to approximately 1200 void properties per year. A large amount of Council stock is still known to contain asbestos-containing materials (ACMs). The Council's direct labour organisation (DLO) workforce do not undertake any ACM removals or work on these products in any capacity. There is an ongoing need for external contractors to carry out this work. Dwellings will vary in age and condition and The Contractor will need to allow for this. Access to properties and within properties will vary and The Contractor will also need to allow for this. The framework will be made up of two lots: - Lot 1 Asbestos Remediation Services - Lot 2 Asbestos Air Testing and Four-Stage Clearance Services",
+        "tenderSummary": "Asbestos Remediation Services and Air Monitoring Framework Bristol City Council undertakes works to approximately 1200 void properties per year. A large amount of Council stock is still known to contain asbestos-containing materials (ACMs). The Council's direct labour organisation (DLO) workforce do not undertake any ACM removals or work on these products in any capacity. There is an ongoing need for external contractors to carry out this work. Dwellings will vary in age and condition and The Contractor will need to allow for this. Access to properties and within properties will vary and The Contractor will also need to allow for this. The framework will be made up of two lots: - Lot 1 Asbestos Remediation Services - Lot 2 Asbestos Air Testing and Four-Stage Clearance Services",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://procontract.due-north.com/Advert?advertId=fc2c4cac-6aea-f111-8142-6045bdf14b1f",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKK11",
+        "cpv": "45262660, 90650000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
+        "demo": false
+      },
+      {
         "id": "fts-112553-2026",
         "title": "UKRI-6071 Underground Gas Network & Associated Services",
         "authority": "UK Research & Innovation (UKRI)",
@@ -11638,7 +11962,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-11-27T18:10:14.975Z-7b67b0f5-20e0-4e55-92fb-09512e378393",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8"
       },
       {
         "id": "fts-112552-2026",
@@ -11677,7 +12002,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-11-27T18:10:14.975Z-7b67b0f5-20e0-4e55-92fb-09512e378393",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8"
       },
       {
         "id": "fts-111282-2026",
@@ -11718,6 +12044,45 @@
         "addedBuild": "2026-11-24T19:29:23.076Z-42711891-dbf5-4738-91ae-8a2691e6fd6f",
         "demo": false,
         "updatedBuild": "2026-11-25T18:38:34.337Z-cecffd8b-197e-4a1d-a500-476cff000d9c"
+      },
+      {
+        "id": "fts-113095-2026",
+        "title": "Specialist Assessment and Restorative Service for Neighbour Nuisance and Antisocial Behaviour",
+        "authority": "Portsmouth City Council",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "113095-2026",
+        "published": "2026-11-30",
+        "deadline": "2027-01-22",
+        "value": 1500000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          10,
+          0
+        ],
+        "description": "Introduction Portsmouth City Council ('the council') is inviting tenders from suitably qualified and experienced Providers to provide a specialist assessment and restorative service for neighbour nuisance and antisocial behaviour. The service provides specialist assessment and early intervention following referrals from Portsmouth Homes. Depending on the circumstances of an individual case, this may include assessment and advice, engagement with residents, shuttle communication, restorative intervention, facilitated discussion, mediation, signposting or recommendations for further action by the Council. Portsmouth Homes will retain responsibility for housing management, antisocial behaviour case ownership, safeguarding decision-making and any enforcement action. The service is demand-led. Current demand is approximately three referrals per week, with 122 referrals received during the previous 12 months. Historic referral volumes are provided for information only and do not constitute a guaranteed level of demand. The Council is seeking a flexible, resident-centred service capable of responding to fluctuations in referral volumes and the differing needs and circumstances of residents. The Council is open to appropriate face-to-face, telephone, virtual and hybrid delivery models, although the Provider must be capable of delivering face-to-face assessments, visits and interventions throughout the geographical area covered by Portsmouth Homes where required. Background information Portsmouth Homes is the Council housing service of Portsmouth City Council and is responsible for the management, maintenance, and neighbourhood services of the local authorities housing stock. Portsmouth Homes manages around 17,000 homes, making it one of the largest social housing providers in the local sub‑region. Its portfolio includes a mix of Council‑rented homes, leasehold properties and shared‑ownership homes, providing housing for tens of thousands of residents with diverse needs. The majority of these properties are located within Portsmouth city, covering established neighbourhoods such as Landport, Somerstown, Paulsgrove, Leigh Park, Wymering and areas of Southsea and North Portsmouth. These neighbourhoods form the core of Portsmouth Homes' housing stock and community presence. In addition to homes within the city boundary, Portsmouth Homes also manages properties in neighbouring local authority areas, including Havant, Gosport, Fareham and Winchester. This wider geographic footprint reflects historic arrangements and more recent acquisitions, enabling the Council to secure long‑term social housing and maintain consistent service standards across a broader area. The scale and spread of the housing stock have a direct influence on how Portsmouth Homes designs and delivers its services, requiring place‑based approaches to neighbourhood management, community safety, resident engagement and early‑intervention support such as mediation. Portsmouth Homes delivers a range of landlord services including tenancy management, Neighbourhood services, repairs and maintenance, leaseholder services, neighbourhood management, and support for residents experiencing issues such as anti-social behaviour, neighbour disputes, and community conflict. These services are delivered in the context of Portsmouth's high population density and diverse communities, where effective early intervention and dispute resolution are essential to sustaining safe and cohesive neighbourhoods. The service operates as part of Portsmouth City Council's wider housing and neighbourhoods' function, working closely with internal Council teams and external partners to meet statutory responsibilities and regulatory requirements set by the Regulator of Social Housing, particularly in relation to tenant satisfaction, safety, and community wellbeing. As part of its commitment to preventing escalation of conflict and supporting residents to resolve disputes constructively, Portsmouth Homes has historically worked with specialist providers to offer mediation and restorative approaches, particularly in relation to neighbour disputes and tenancy related conflict. The service is provided to anyone who makes a complaint about tenants and residents of homes owned or managed by Portsmouth City Council (including leaseholders). Specification The Service will provide early, resident-centred assessment and intervention following referrals from Portsmouth Homes. Depending on the circumstances of each case, the Provider may be required to undertake assessment and advice, engage with residents and other relevant parties, facilitate restorative interventions or mediation, provide signposting and support, and make recommendations to the Council regarding appropriate next steps. The Provider will be required to work closely with Housing Officers, ASB Advisors and other relevant Council services. Portsmouth Homes will retain overall responsibility for housing management, antisocial behaviour case ownership, safeguarding decision-making and enforcement decisions. The Service will include, amongst other requirements: • assessment of referrals for suitability, risk, vulnerability and safeguarding considerations • resident engagement and appropriate restorative interventions • mediation or facilitated meetings where safe, appropriate and voluntary • face-to-face, telephone, virtual or hybrid delivery as appropriate to individual cases • accurate case management and recording using the Council's Caseworks+ system • outcome reporting and recommendations to referring officers • appropriate safeguarding and escalation arrangements • performance monitoring, management information and continuous improvement • training, awareness raising and support for relevant Council officers where required The Service is demand-led and must be capable of responding flexibly to changes in referral volumes and case complexity while maintaining the required service standards and timescales. Contractual Arrangements The Contract will be awarded for an initial period of three years, with the option for the Council to extend the Contract by up to a further four years, in increments to be agreed, providing a potential total Contract term of seven years. The estimated value of the Contract over the full seven-year term is approximately £770,000, based on current anticipated demand and expenditure. This is an indicative value only and is not a guarantee of expenditure or referral volumes. The actual value of the Contract may vary as a result of referral volumes, additional referrals commissioned above the volume included within the fixed annual fee, contractual inflationary uplifts, and any other changes made in accordance with the Contract. The commercial model comprises a fixed annual fee for up to and including 125 referrals per Contract Year, together with agreed rates for additional referrals above this level. The fixed annual fee and additional referral rates will be subject to inflationary uplift in accordance with the Contract. The Contract will be based on the Council's standard terms and conditions for services, provided at Appendix 7, which will govern the contractual arrangements, including payment, performance monitoring, variations, price adjustments and extension of the Contract. Procurement Programme The procurement programme is set out below in summary. In the event of any changes to the programme the Council will issue notification via it's e-sourcing system In-tend. Issue of Tender Notice and Invitation to Tender - Monday 30th November 2026 Request for clarification deadline - Friday 8th January 2027 by 16:00 Tender Return Deadline - Friday 22nd January 2027 by 12:00 Optional Provider Clarification Meetings - Monday 8th February to Friday 12th February 2027 Notification of award decision, issue of assessment summaries and publication of Contract Award Notice - Monday 22nd February 2027 Standstill Period - Monday 22nd February to Wednesday 3rd March 2027 Preferred bidder secured and confirmation of contract award - Thursday 4th March 2027 Mobilisation period - Monday 8th March to Friday 28th May 2027 Contract Start - Tuesday 1st June 2027 Providers should note that the dates stated in the procurement programme are indicative and may be amended by the Council. Any changes to the procurement timetable will be communicated to Providers through the Council's e-sourcing system. The successful Provider will be required to commence mobilisation promptly following confirmation of contract award and must be fully operational by the Contract Start Date. Providers must satisfy themselves that they can complete all necessary mobilisation activities within the period identified in the procurement programme.",
+        "tenderSummary": "Introduction Portsmouth City Council ('the council') is inviting tenders from suitably qualified and experienced Providers to provide a specialist assessment and restorative service for neighbour nuisance and antisocial behaviour. The service provides specialist assessment and early intervention following referrals from Portsmouth Homes. Depending on the circumstances of an individual case, this may include assessment and advice, engagement with residents, shuttle communication, restorative intervention, facilitated discussion, mediation, signposting or recommendations for further action by the Council. Portsmouth Homes will retain responsibility for housing management, antisocial behaviour case ownership, safeguarding decision-making and any enforcement action. The service is demand-led. Current demand is approximately three referrals per week, with 122 referrals received during the previous 12 months. Historic referral volumes are provided for information only and do not constitute a guaranteed level of demand. The Council is seeking a flexible, resident-centred service capable of responding to fluctuations in referral volumes and the differing needs and circumstances of residents. The Council is open to appropriate face-to-face, telephone, virtual and hybrid delivery models, although the Provider must be capable of delivering face-to-face assessments, visits and interventions throughout the geographical area covered by Portsmouth Homes where required. Background information Portsmouth Homes is the Council housing service of Portsmouth City Council and is responsible for the management, maintenance, and neighbourhood services of the local authorities housing stock. Portsmouth Homes manages around 17,000 homes, making it one of the largest social housing providers in the local sub‑region. Its portfolio includes a mix of Council‑rented homes, leasehold properties and shared‑ownership homes, providing housing for tens of thousands of residents with diverse needs. The majority of these properties are located within Portsmouth city, covering established neighbourhoods such as Landport, Somerstown, Paulsgrove, Leigh Park, Wymering and areas of Southsea and North Portsmouth. These neighbourhoods form the core of Portsmouth Homes' housing stock and community presence. In addition to homes within the city boundary, Portsmouth Homes also manages properties in neighbouring local authority areas, including Havant, Gosport, Fareham and Winchester. This wider geographic footprint reflects historic arrangements and more recent acquisitions, enabling the Council to secure long‑term social housing and maintain consistent service standards across a broader area. The scale and spread of the housing stock have a direct influence on how Portsmouth Homes designs and delivers its services, requiring place‑based approaches to neighbourhood management, community safety, resident engagement and early‑intervention support such as mediation. Portsmouth Homes delivers a range of landlord services including tenancy management, Neighbourhood services, repairs and maintenance, leaseholder services, neighbourhood management, and support for residents experiencing issues such as anti-social behaviour, neighbour disputes, and community conflict. These services are delivered in the context of Portsmouth's high population density and diverse communities, where effective early intervention and dispute resolution are essential to sustaining safe and cohesive neighbourhoods. The service operates as part of Portsmouth City Council's wider housing and neighbourhoods' function, working closely with internal Council teams and external partners to meet statutory responsibilities and regulatory requirements set by the Regulator of Social Housing, particularly in relation to tenant satisfaction, safety, and community wellbeing. As part of its commitment to preventing escalation of conflict and supporting residents to resolve disputes constructively, Portsmouth Homes has historically worked with specialist providers to offer mediation and restorative approaches, particularly in relation to neighbour disputes and tenancy related conflict. The service is provided to anyone who makes a complaint about tenants and residents of homes owned or managed by Portsmouth City Council (including leaseholders). Specification The Service will provide early, resident-centred assessment and intervention following referrals from Portsmouth Homes. Depending on the circumstances of each case, the Provider may be required to undertake assessment and advice, engage with residents and other relevant parties, facilitate restorative interventions or mediation, provide signposting and support, and make recommendations to the Council regarding appropriate next steps. The Provider will be required to work closely with Housing Officers, ASB Advisors and other relevant Council services. Portsmouth Homes will retain overall responsibility for housing management, antisocial behaviour case ownership, safeguarding decision-making and enforcement decisions. The Service will include, amongst other requirements: • assessment of referrals for suitability, risk, vulnerability and safeguarding considerations • resident engagement and appropriate restorative interventions • mediation or facilitated meetings where safe, appropriate and voluntary • face-to-face, telephone, virtual or hybrid delivery as appropriate to individual cases • accurate case management and recording using the Council's Caseworks+ system • outcome reporting and recommendations to referring officers • appropriate safeguarding and escalation arrangements • performance monitoring, management information and continuous improvement • training, awareness raising and support for relevant Council officers where required The Service is demand-led and must be capable of responding flexibly to changes in referral volumes and case complexity while maintaining the required service standards and timescales. Contractual Arrangements The Contract will be awarded for an initial period of three years, with the option for the Council to extend the Contract by up to a further four years, in increments to be agreed, providing a potential total Contract term of seven years. The estimated value of the Contract over the full seven-year term is approximately £770,000, based on current anticipated demand and expenditure. This is an indicative value only and is not a guarantee of expenditure or referral volumes. The actual value of the Contract may vary as a result of referral volumes, additional referrals commissioned above the volume included within the fixed annual fee, contractual inflationary uplifts, and any other changes made in accordance with the Contract. The commercial model comprises a fixed annual fee for up to and including 125 referrals per Contract Year, together with agreed rates for additional referrals above this level. The fixed annual fee and additional referral rates will be subject to inflationary uplift in accordance with the Contract. The Contract will be based on the Council's standard terms and conditions for services, provided at Appendix 7, which will govern the contractual arrangements, including payment, performance monitoring, variations, price adjustments and extension of the Contract. Procurement Programme The procurement programme is set out below in summary. In the event of any changes to the programme the Council will issue notification via it's e-sourcing system In-tend. Issue of Tender Notice and Invitation to Tender - Monday 30th November 2026 Request for clarification deadline - Friday 8th January 2027 by 16:00 Tender Return Deadline - Friday 22nd January 2027 by 12:00 Optional Provider Clarification Meetings - Monday 8th February to Friday 12th February 2027 Notification of award decision, issue of assessment summaries and publication of Contract Award Notice - Monday 22nd February 2027 Standstill Period - Monday 22nd February to Wednesday 3rd March 2027 Preferred bidder secured and confirmation of contract award - Thursday 4th March 2027 Mobilisation period - Monday 8th March to Friday 28th May 2027 Contract Start - Tuesday 1st June 2027 Providers should note that the dates stated in the procurement programme are indicative and may be amended by the Council. Any changes to the procurement timetable will be communicated to Providers through the Council's e-sourcing system. The successful Provider will be required to commence mobilisation promptly following confirmation of contract award and must be fully operational by the Contract Start Date. Providers must satisfy themselves that they can complete all necessary mobilisation activities within the period identified in the procurement programme.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/113095-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKJ31, UKJ35",
+        "cpv": "70333000, 75231000, 85300000",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
+        "demo": false
       },
       {
         "id": "fts-104440-2026",
@@ -12036,42 +12401,42 @@
         "demo": false
       }
     ],
-    "lastPartialUpdate": "2026-11-27T18:10:14.975Z"
+    "lastPartialUpdate": "2026-11-30T21:23:47.396Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-11-27T18:10:14.975Z-7b67b0f5-20e0-4e55-92fb-09512e378393",
-    "attemptedAt": "2026-11-27T18:10:14.975Z",
+    "attemptId": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
+    "attemptedAt": "2026-11-30T21:23:47.396Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-11-27T18:10:14.975Z",
+    "lastSuccessfulUpdate": "2026-11-30T21:23:47.396Z",
     "retrievedCount": 18,
-    "totalCount": 297,
+    "totalCount": 306,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-11-27T18:10:14.975Z",
-        "lastSuccessfulUpdate": "2026-11-27T18:10:14.975Z",
-        "lastAttemptAt": "2026-11-27T18:10:14.975Z",
+        "watermark": "2026-11-30T21:23:47.396Z",
+        "lastSuccessfulUpdate": "2026-11-30T21:23:47.396Z",
+        "lastAttemptAt": "2026-11-30T21:23:47.396Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-11-25T18:24:22.765Z",
-          "to": "2026-11-27T18:10:14.975Z"
+          "from": "2026-11-26T18:10:14.975Z",
+          "to": "2026-11-30T21:23:47.396Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-11-27T18:10:14.975Z",
-        "lastSuccessfulUpdate": "2026-11-27T18:10:14.975Z",
-        "lastAttemptAt": "2026-11-27T18:10:14.975Z",
+        "watermark": "2026-11-30T21:23:47.396Z",
+        "lastSuccessfulUpdate": "2026-11-30T21:23:47.396Z",
+        "lastAttemptAt": "2026-11-30T21:23:47.396Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-11-25T18:24:22.765Z",
-          "to": "2026-11-27T18:10:14.975Z"
+          "from": "2026-11-26T18:10:14.975Z",
+          "to": "2026-11-30T21:23:47.396Z"
         }
       }
     }
