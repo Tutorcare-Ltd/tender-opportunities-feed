@@ -2,44 +2,44 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-11-30T21:23:47.396Z",
-      "lastSuccessfulUpdate": "2026-11-30T21:23:47.396Z",
-      "lastAttemptAt": "2026-11-30T21:23:47.396Z",
+      "watermark": "2026-12-02T05:45:27.500Z",
+      "lastSuccessfulUpdate": "2026-12-02T05:45:27.500Z",
+      "lastAttemptAt": "2026-12-02T05:45:27.500Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-11-26T18:10:14.975Z",
-        "to": "2026-11-30T21:23:47.396Z"
+        "from": "2026-11-29T21:23:47.396Z",
+        "to": "2026-12-02T05:45:27.500Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-11-30T21:23:47.396Z",
-      "lastSuccessfulUpdate": "2026-11-30T21:23:47.396Z",
-      "lastAttemptAt": "2026-11-30T21:23:47.396Z",
+      "watermark": "2026-12-02T05:45:27.500Z",
+      "lastSuccessfulUpdate": "2026-12-02T05:45:27.500Z",
+      "lastAttemptAt": "2026-12-02T05:45:27.500Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-11-26T18:10:14.975Z",
-        "to": "2026-11-30T21:23:47.396Z"
+        "from": "2026-11-29T21:23:47.396Z",
+        "to": "2026-12-02T05:45:27.500Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
-    "lastSuccessfulUpdate": "2026-11-30T21:23:47.396Z",
+    "buildId": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
+    "lastSuccessfulUpdate": "2026-12-02T05:45:27.500Z",
     "interval": {
-      "from": "2026-11-26T18:10:14.975Z",
-      "to": "2026-11-30T21:23:47.396Z"
+      "from": "2026-11-29T21:23:47.396Z",
+      "to": "2026-12-02T05:45:27.500Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
-    "retrievedCount": 18,
-    "totalCount": 306,
+    "retrievedCount": 19,
+    "totalCount": 317,
     "sourceFailures": [],
     "records": [
       {
@@ -79,7 +79,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d"
       },
       {
         "id": "cf-0517bf68-0a3f-4e09-8353-3a6e97560ef9-920373",
@@ -6870,6 +6871,45 @@
         "updatedBuild": "2026-11-25T18:38:34.337Z-cecffd8b-197e-4a1d-a500-476cff000d9c"
       },
       {
+        "id": "fts-113450-2026",
+        "title": "Substance Use Service for Children and Young people",
+        "authority": "Oxfordshire County Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "113450-2026",
+        "published": "2026-12-01",
+        "deadline": "2026-12-04",
+        "value": 4900000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "NOTE: This tender ended on 9 October 2026 ; evaluation process has ended and it is currently at the Contract Award stage. The awarding of this contract is subject to the Health Care Services (Provider Selection Regime) Regulations 2023. For the avoidance of doubt, the Procurement Act 2023 does not apply to this award. The service will address the key priorities in the Children and Young People's action plan under the Oxfordshire Combatting Drugs Partnership. The service will adopt a flexible and innovative approach to delivery and funding opportunities, using expert workforce and evidence-based ideas to develop the service and increase the numbers of children and young people who benefit from the service.",
+        "tenderSummary": "NOTE: This tender ended on 9 October 2026 ; evaluation process has ended and it is currently at the Contract Award stage. The awarding of this contract is subject to the Health Care Services (Provider Selection Regime) Regulations 2023. For the avoidance of doubt, the Procurement Act 2023 does not apply to this award. The service will address the key priorities in the Children and Young People's action plan under the Oxfordshire Combatting Drugs Partnership. The service will adopt a flexible and innovative approach to delivery and funding opportunities, using expert workforce and evidence-based ideas to develop the service and increase the numbers of children and young people who benefit from the service.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/113450-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKJ14",
+        "cpv": "85100000, 85323000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
+        "demo": false
+      },
+      {
         "id": "fts-104917-2026",
         "title": "National Education and Training for NHS Talking Therapies for Anxiety and Depression - Core",
         "authority": "NHS England",
@@ -9979,7 +10019,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d"
       },
       {
         "id": "fts-105109-2026",
@@ -10632,6 +10673,46 @@
           "80510000"
         ],
         "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
+        "demo": false,
+        "updatedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d"
+      },
+      {
+        "id": "fts-113731-2026",
+        "title": "Invitation to Tender for the Armagh City Banbridge and Craigavon Borough Council delivery of a Battle of the Bands Programme funded by PEACEPLUS",
+        "authority": "Armagh City Banbridge and Craigavon Borough Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "113731-2026",
+        "published": "2026-12-01",
+        "deadline": "2026-12-22",
+        "value": 35000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "Armagh City, Banbridge and Craigavon Borough Council- the Council supported by PEACEPLUS funding invites Tenders from suitably experienced and qualified service providers for the delivery of a Battle of the Bands Project. The Battle of the Bands Project is one aspect under the priority area- Celebrating Cultures and Diversity of our Local PEACEPLUS Action Plan. The primary focus of this project is to provide a dynamic platform for young people to integrate, celebrate their cultural diversity, and develop new skills within the arts and culture industry. It aims to provide formal opportunities for young people to engage with the contemporary music scene, fostering their musical talents and interests. Through a combination of non-accredited and accredited training sessions, facilitated in individual venues across the borough, participants will have the chance to learn new musical skills and explore diverse musical genres, transcending cultural and musical boundaries. This initiative also seeks to fill the void in formal musical training beyond school settings and single-identity musical traditions, such as marching bands or folk groups by offering a platform for young people to develop their musical abilities. Furthermore, by organizing cross-cultural and cross-community events and activities, the project encourages interaction and collaboration among young people from diverse backgrounds, promoting inclusivity and cultural exchange in line with the Celebrating culture and diversity theme of our Action Plan. The project will provide valuable opportunities for young musicians to perform publicly, either as soloists or as part of groups, encouraging confidence and self-expression. Ultimately, the project aims to create a supportive environment where the community can recognize and nurture young people's musical ambitions, creating a sense of pride and accomplishment. The project will include elements of non-accredited and accredited training.",
+        "tenderSummary": "Armagh City, Banbridge and Craigavon Borough Council- the Council supported by PEACEPLUS funding invites Tenders from suitably experienced and qualified service providers for the delivery of a Battle of the Bands Project. The Battle of the Bands Project is one aspect under the priority area- Celebrating Cultures and Diversity of our Local PEACEPLUS Action Plan. The primary focus of this project is to provide a dynamic platform for young people to integrate, celebrate their cultural diversity, and develop new skills within the arts and culture industry. It aims to provide formal opportunities for young people to engage with the contemporary music scene, fostering their musical talents and interests. Through a combination of non-accredited and accredited training sessions, facilitated in individual venues across the borough, participants will have the chance to learn new musical skills and explore diverse musical genres, transcending cultural and musical boundaries. This initiative also seeks to fill the void in formal musical training beyond school settings and single-identity musical traditions, such as marching bands or folk groups by offering a platform for young people to develop their musical abilities. Furthermore, by organizing cross-cultural and cross-community events and activities, the project encourages interaction and collaboration among young people from diverse backgrounds, promoting inclusivity and cultural exchange in line with the Celebrating culture and diversity theme of our Action Plan. The project will provide valuable opportunities for young musicians to perform publicly, either as soloists or as part of groups, encouraging confidence and self-expression. Ultimately, the project aims to create a supportive environment where the community can recognize and nurture young people's musical ambitions, creating a sense of pride and accomplishment. The project will include elements of non-accredited and accredited training.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/113731-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "92312000, 92312130, 92312120, 79952100, 92000000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
         "demo": false
       },
       {
@@ -10802,6 +10883,50 @@
         "addedBuild": "2026-11-25T18:38:34.337Z-cecffd8b-197e-4a1d-a500-476cff000d9c",
         "demo": false,
         "updatedBuild": "2026-11-26T18:24:22.765Z-7335a9d8-77aa-4acc-98da-364fabcc6e95"
+      },
+      {
+        "id": "fts-113489-2026",
+        "title": "Learning and Development Suppliers Flexible Framework Framework",
+        "authority": "West Sussex County Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "113489-2026",
+        "published": "2026-12-01",
+        "deadline": "2027-01-01",
+        "value": 3200000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "West Sussex County Council are creating a new Flexible Framework for Learning and Development to onboard training delivery providers. This framework is intended to establish a flexible and high-quality pool of approved Learning and Development (L&D) Suppliers who can deliver a broad range of services across defined Lots: Lot 1 - Leadership, Management, Coaching & Professional Supervision Lot 2 - Health & Social Care Workforce Development Lot 3 - Corporate Skills, Organisational Development, Culture, Wellbeing & Change Lot 4 - Digital Learning Design and Development Lot 5 - IT & Digital Skills Training Please note: This notice supersedes all previous notices under the Identifier ocds-h6vhtk-064af2. Suppliers who have already applied to join the Flexible Framework do NOT need to re-apply.",
+        "tenderSummary": "West Sussex County Council are creating a new Flexible Framework for Learning and Development to onboard training delivery providers. This framework is intended to establish a flexible and high-quality pool of approved Learning and Development (L&D) Suppliers who can deliver a broad range of services across defined Lots: Lot 1 - Leadership, Management, Coaching & Professional Supervision Lot 2 - Health & Social Care Workforce Development Lot 3 - Corporate Skills, Organisational Development, Culture, Wellbeing & Change Lot 4 - Digital Learning Design and Development Lot 5 - IT & Digital Skills Training Please note: This notice supersedes all previous notices under the Identifier ocds-h6vhtk-064af2. Suppliers who have already applied to join the Flexible Framework do NOT need to re-apply.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/113489-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "80500000",
+        "matchedKeywords": [
+          "organisational development",
+          "skills",
+          "workforce"
+        ],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000"
+        ],
+        "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
+        "demo": false
       },
       {
         "id": "fts-112445-2026",
@@ -11005,7 +11130,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d"
       },
       {
         "id": "fts-106845-2026",
@@ -11126,7 +11252,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d"
       },
       {
         "id": "fts-108843-2026",
@@ -11404,6 +11531,207 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
+        "demo": false,
+        "updatedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d"
+      },
+      {
+        "id": "fts-113766-2026",
+        "title": "Direct Payment Support Service",
+        "authority": "Newcastle City Council",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "113766-2026",
+        "published": "2026-12-01",
+        "deadline": "2027-01-08",
+        "value": 662079,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          10,
+          0
+        ],
+        "description": "Newcastle City Council is seeking to appoint an organisation to provide a Direct Payment Support Service to adults, children and carers who use, or are considering using, direct payments to purchase or arrange services. Direct payments can be used to purchase care and support service to meet the care and support needs of the person and carer. Direct payments do involve additional complexity and responsibility for the service user and therefore many need some support and/or advice. The Direct Payment Support Service Newcastle City Council are procuring will: -Information and Advice -Explain the benefits and responsibilities of direct payments to Service Users -Assist with budgeting and expenditure decisions -Provide information about the range of services that provide payroll, insurance and pensions and signpost direct payment users. -Employment Support -Provide advice on becoming an employer -Support payroll, tax, insurance and pensions -Supply employment templates -Assist recruitment and selection of Personal Assistants -Operate a matching service where appropriate -Assist with all aspects of pension auto-enrolment -Promote safer employment by encouraging and facilitating the completion of enhanced DBS -Safeguarding and Compliance -Promote safe recruitment -Support DBS applications -Attend safeguarding meetings when required -Report and escalate risks to vulnerable adults, children and public funds. -Workforce Development -Advise on training for Direct Payment users and Personal Assistants -Promote professional development and competency frameworks -Other requirements Provide advice and practical assistance on request to social care professionals when needed Have a permanent base within Newcastle Expected usage: 487 adults are currently receiving a direct payment in Newcastle In the financial year 25/26 there were 315 people who used the service When this opportunity progresses, a Tender Notice will be published on the Central Digital Platform along with any relevant notices such as engagement.",
+        "tenderSummary": "Newcastle City Council is seeking to appoint an organisation to provide a Direct Payment Support Service to adults, children and carers who use, or are considering using, direct payments to purchase or arrange services. Direct payments can be used to purchase care and support service to meet the care and support needs of the person and carer. Direct payments do involve additional complexity and responsibility for the service user and therefore many need some support and/or advice. The Direct Payment Support Service Newcastle City Council are procuring will: -Information and Advice -Explain the benefits and responsibilities of direct payments to Service Users -Assist with budgeting and expenditure decisions -Provide information about the range of services that provide payroll, insurance and pensions and signpost direct payment users. -Employment Support -Provide advice on becoming an employer -Support payroll, tax, insurance and pensions -Supply employment templates -Assist recruitment and selection of Personal Assistants -Operate a matching service where appropriate -Assist with all aspects of pension auto-enrolment -Promote safer employment by encouraging and facilitating the completion of enhanced DBS -Safeguarding and Compliance -Promote safe recruitment -Support DBS applications -Attend safeguarding meetings when required -Report and escalate risks to vulnerable adults, children and public funds. -Workforce Development -Advise on training for Direct Payment users and Personal Assistants -Promote professional development and competency frameworks -Other requirements Provide advice and practical assistance on request to social care professionals when needed Have a permanent base within Newcastle Expected usage: 487 adults are currently receiving a direct payment in Newcastle In the financial year 25/26 there were 315 people who used the service When this opportunity progresses, a Tender Notice will be published on the Central Digital Platform along with any relevant notices such as engagement.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/113766-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKC22",
+        "cpv": "85000000",
+        "matchedKeywords": [
+          "safeguarding",
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
+        "demo": false
+      },
+      {
+        "id": "fts-113742-2026",
+        "title": "Direct Payment Support Service",
+        "authority": "Newcastle City Council",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "113742-2026",
+        "published": "2026-12-01",
+        "deadline": "2027-01-08",
+        "value": 661917,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          10,
+          0
+        ],
+        "description": "Newcastle City Council is seeking to appoint an organisation to provide a Direct Payment Support Service to adults, children and carers who use, or are considering using, direct payments to purchase or arrange services. Direct payments can be used to purchase care and support service to meet the care and support needs of the person and carer. Direct payments do involve additional complexity and responsibility for the service user and therefore many need some support and/or advice. The Direct Payment Support Service Newcastle City Council are procuring will: -Information and Advice -Explain the benefits and responsibilities of direct payments to Service Users -Assist with budgeting and expenditure decisions -Provide information about the range of services that provide payroll, insurance and pensions and signpost direct payment users. -Employment Support -Provide advice on becoming an employer -Support payroll, tax, insurance and pensions -Supply employment templates -Assist recruitment and selection of Personal Assistants -Operate a matching service where appropriate -Assist with all aspects of pension auto-enrolment -Promote safer employment by encouraging and facilitating the completion of enhanced DBS -Safeguarding and Compliance -Promote safe recruitment -Support DBS applications -Attend safeguarding meetings when required -Report and escalate risks to vulnerable adults, children and public funds. -Workforce Development -Advise on training for Direct Payment users and Personal Assistants -Promote professional development and competency frameworks -Other requirements Provide advice and practical assistance on request to social care professionals when needed Have a permanent base within Newcastle Expected usage: 487 adults are currently receiving a direct payment in Newcastle In the financial year 25/26 there were 315 people who used the service When this opportunity progresses, a Tender Notice will be published on the Central Digital Platform along with any relevant notices such as engagement.",
+        "tenderSummary": "Newcastle City Council is seeking to appoint an organisation to provide a Direct Payment Support Service to adults, children and carers who use, or are considering using, direct payments to purchase or arrange services. Direct payments can be used to purchase care and support service to meet the care and support needs of the person and carer. Direct payments do involve additional complexity and responsibility for the service user and therefore many need some support and/or advice. The Direct Payment Support Service Newcastle City Council are procuring will: -Information and Advice -Explain the benefits and responsibilities of direct payments to Service Users -Assist with budgeting and expenditure decisions -Provide information about the range of services that provide payroll, insurance and pensions and signpost direct payment users. -Employment Support -Provide advice on becoming an employer -Support payroll, tax, insurance and pensions -Supply employment templates -Assist recruitment and selection of Personal Assistants -Operate a matching service where appropriate -Assist with all aspects of pension auto-enrolment -Promote safer employment by encouraging and facilitating the completion of enhanced DBS -Safeguarding and Compliance -Promote safe recruitment -Support DBS applications -Attend safeguarding meetings when required -Report and escalate risks to vulnerable adults, children and public funds. -Workforce Development -Advise on training for Direct Payment users and Personal Assistants -Promote professional development and competency frameworks -Other requirements Provide advice and practical assistance on request to social care professionals when needed Have a permanent base within Newcastle Expected usage: 487 adults are currently receiving a direct payment in Newcastle In the financial year 25/26 there were 315 people who used the service When this opportunity progresses, a Tender Notice will be published on the Central Digital Platform along with any relevant notices such as engagement.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/113742-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKC22",
+        "cpv": "85000000",
+        "matchedKeywords": [
+          "safeguarding",
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
+        "demo": false
+      },
+      {
+        "id": "fts-113689-2026",
+        "title": "715933488 - In-Barracks Equipment Support (IBES) outputs for the Support Helicopter Force (SHF) and Commando Helicopter Force (CHF).",
+        "authority": "Ministry of Defence",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "113689-2026",
+        "published": "2026-12-01",
+        "deadline": "2027-01-08",
+        "value": 37610000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "There is an enduring requirement for contracted labour and personnel support across aviation engineering, logistics information systems, airworthiness records, supply and enabling functions at RAF Odiham, RAF Benson and RNAS Yeovilton. The Authority are seeking a Contractor who shall provide suitably qualified and experienced personnel (SQEP) to supplement Service personnel and deliver the defined outputs where military capacity is constrained. This is an output-based personnel support requirement; it does not prescribe fixed posts or transfer the Authority’s responsibility for directing and assuring Defence outputs. The requirement is informed by persistent Service workforce pressure across engineering, logistics and enabling functions. Workforce gap data may be used by the Authority to inform planning and prioritisation; however, such data is contextual only and shall not be interpreted as a fixed staffing requirement, guaranteed workload or commitment to any specific workforce construct. The requirement supports the Authority’s need to generate, sustain and recover SUPPORT HELICOPTER FORCE (SHF) and COMMANDO HELICOPTER FORCE (CHF) capability in support of Defence-directed tasks, readiness commitments, force generation activity, contingency response and wider operational outputs. Delivery shall contribute to aircraft availability, maintenance throughput, logistics resilience, airworthiness assurance and safe operating outputs across the SHF and CHF enterprises. The Contractor shall deliver support that enables the Authority to prioritise scarce engineering, logistics, supply and enabling resources against variable operational demand. Support shall remain responsive to flying programme requirements, maintenance activity, emergent tasking, readiness cycles, future capability transition and changes in workload across output groups, functions, locations and time. The Authority does not guarantee a fixed volume of tasking. Activity assumptions, historic data and annexed output schedules are indicative and shall not be interpreted as guaranteed workload, fixed workforce demand or a prescriptive staffing schedule.",
+        "tenderSummary": "There is an enduring requirement for contracted labour and personnel support across aviation engineering, logistics information systems, airworthiness records, supply and enabling functions at RAF Odiham, RAF Benson and RNAS Yeovilton. The Authority are seeking a Contractor who shall provide suitably qualified and experienced personnel (SQEP) to supplement Service personnel and deliver the defined outputs where military capacity is constrained. This is an output-based personnel support requirement; it does not prescribe fixed posts or transfer the Authority’s responsibility for directing and assuring Defence outputs. The requirement is informed by persistent Service workforce pressure across engineering, logistics and enabling functions. Workforce gap data may be used by the Authority to inform planning and prioritisation; however, such data is contextual only and shall not be interpreted as a fixed staffing requirement, guaranteed workload or commitment to any specific workforce construct. The requirement supports the Authority’s need to generate, sustain and recover SUPPORT HELICOPTER FORCE (SHF) and COMMANDO HELICOPTER FORCE (CHF) capability in support of Defence-directed tasks, readiness commitments, force generation activity, contingency response and wider operational outputs. Delivery shall contribute to aircraft availability, maintenance throughput, logistics resilience, airworthiness assurance and safe operating outputs across the SHF and CHF enterprises. The Contractor shall deliver support that enables the Authority to prioritise scarce engineering, logistics, supply and enabling resources against variable operational demand. Support shall remain responsive to flying programme requirements, maintenance activity, emergent tasking, readiness cycles, future capability transition and changes in workload across output groups, functions, locations and time. The Authority does not guarantee a fixed volume of tasking. Activity assumptions, historic data and annexed output schedules are indicative and shall not be interpreted as guaranteed workload, fixed workforce demand or a prescriptive staffing schedule.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/113689-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "50212000, 71336000, 71340000, 80412000, 80531000, 50211100, 50211200, 60445000, 79623000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000"
+        ],
+        "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
+        "demo": false
+      },
+      {
+        "id": "fts-113499-2026",
+        "title": "Accommodation Based Services - Domestic Abuse",
+        "authority": "London Borough of Hounslow",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "113499-2026",
+        "published": "2026-12-01",
+        "deadline": "2027-01-08",
+        "value": 963299.76,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          10,
+          0
+        ],
+        "description": "The London Borough of Hounslow is seeking to commission a specialist Domestic Abuse Safe Accommodation and Support Service for women aged 16 and over and their dependent children who are fleeing domestic abuse and require safe accommodation. The service will provide safe, secure and confidential accommodation alongside specialist support designed to help survivors achieve safety, recover from trauma, rebuild confidence and independence, and move on to sustainable housing solutions. Support must be provided to women and children as survivors in their own right and include risk assessment and management, safety planning, advocacy, emotional and practical support, safeguarding, support for children and young people, and resettlement assistance. The Provider will be expected to work collaboratively with statutory, voluntary and community sector partners to ensure survivors receive coordinated and effective support and that the service remains responsive to emerging local needs and best practice throughout the contract period. For further details please refer to the suite of tender documents that can be accessed via the London tenders portal https://procontract.due-north.com/Advert?advertId=e1064afd-eee8-f111-8142-6045bdf14b1f",
+        "tenderSummary": "The London Borough of Hounslow is seeking to commission a specialist Domestic Abuse Safe Accommodation and Support Service for women aged 16 and over and their dependent children who are fleeing domestic abuse and require safe accommodation. The service will provide safe, secure and confidential accommodation alongside specialist support designed to help survivors achieve safety, recover from trauma, rebuild confidence and independence, and move on to sustainable housing solutions. Support must be provided to women and children as survivors in their own right and include risk assessment and management, safety planning, advocacy, emotional and practical support, safeguarding, support for children and young people, and resettlement assistance. The Provider will be expected to work collaboratively with statutory, voluntary and community sector partners to ensure survivors receive coordinated and effective support and that the service remains responsive to emerging local needs and best practice throughout the contract period. For further details please refer to the suite of tender documents that can be accessed via the London tenders portal https://procontract.due-north.com/Advert?advertId=e1064afd-eee8-f111-8142-6045bdf14b1f",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/113499-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKI75",
+        "cpv": "85000000",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
+        "demo": false
+      },
+      {
+        "id": "fts-113323-2026",
+        "title": "Supporting Volunteering Service",
+        "authority": "London Borough of Hounslow",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "113323-2026",
+        "published": "2026-12-01",
+        "deadline": "2027-01-08",
+        "value": 300000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "The London Borough of Hounslow is seeking an experienced provider to deliver a Supporting Volunteering Service. People across the borough make a difference every day to the places they live in or the causes they believe in. They choose to volunteer for a variety of reasons: a chance to give something back to their community or an opportunity to develop new skills or to meet new people. Hounslow Council wants to support opportunities for social action and volunteering in its varied forms, with the benefits that this brings to volunteers themselves and the organisations and causes that they support. Through this service, we want to harness the energy brought by social action and volunteering, its impact on health and wellbeing, potential to reduce feelings of isolation and loneliness, to build community capacity and resilience, and to develop skills, networks and pathways into work. By investing in a Supporting Volunteering service we hope to: - Build the infrastructure and capacity within Hounslow's VCSE organisations to effectively recruit, retain and support volunteers, particularly smaller organisations without the staff or infrastructure needed to guarantee best practice. - Support VCSE organisations to develop good quality volunteer opportunities that meet the needs and motivations of residents and facilitate community cohesion and resilience. - Provide a supportive brokerage service which will effectively match potential volunteers to roles, targeting residents who may need additional support to volunteer and communities within our EDI cluster areas. - Support organisations to find volunteers with the right skills to meet their needs and to increase the diversity of volunteers within the borough. - Encourage businesses and public sector organisations to maximise their employee volunteering opportunities, connecting Hounslow's VCSE organisations to skilled support and expertise. - Ensure volunteering and the essential role played by volunteers is recognised across the borough. For further details please refer to the specification and tender documentation that can be accessed via the London tenders portal https://procontract.due-north.com/Advert?advertId=5e2452c5-1be8-f111-8142-6045bdf14b1f",
+        "tenderSummary": "The London Borough of Hounslow is seeking an experienced provider to deliver a Supporting Volunteering Service. People across the borough make a difference every day to the places they live in or the causes they believe in. They choose to volunteer for a variety of reasons: a chance to give something back to their community or an opportunity to develop new skills or to meet new people. Hounslow Council wants to support opportunities for social action and volunteering in its varied forms, with the benefits that this brings to volunteers themselves and the organisations and causes that they support. Through this service, we want to harness the energy brought by social action and volunteering, its impact on health and wellbeing, potential to reduce feelings of isolation and loneliness, to build community capacity and resilience, and to develop skills, networks and pathways into work. By investing in a Supporting Volunteering service we hope to: - Build the infrastructure and capacity within Hounslow's VCSE organisations to effectively recruit, retain and support volunteers, particularly smaller organisations without the staff or infrastructure needed to guarantee best practice. - Support VCSE organisations to develop good quality volunteer opportunities that meet the needs and motivations of residents and facilitate community cohesion and resilience. - Provide a supportive brokerage service which will effectively match potential volunteers to roles, targeting residents who may need additional support to volunteer and communities within our EDI cluster areas. - Support organisations to find volunteers with the right skills to meet their needs and to increase the diversity of volunteers within the borough. - Encourage businesses and public sector organisations to maximise their employee volunteering opportunities, connecting Hounslow's VCSE organisations to skilled support and expertise. - Ensure volunteering and the essential role played by volunteers is recognised across the borough. For further details please refer to the specification and tender documentation that can be accessed via the London tenders portal https://procontract.due-north.com/Advert?advertId=5e2452c5-1be8-f111-8142-6045bdf14b1f",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/113323-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKI75",
+        "cpv": "73000000, 98000000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
         "demo": false
       },
       {
@@ -11489,6 +11817,46 @@
         "updatedBuild": "2026-11-26T18:24:22.765Z-7335a9d8-77aa-4acc-98da-364fabcc6e95"
       },
       {
+        "id": "fts-113785-2026",
+        "title": "Direct Payment Support Service",
+        "authority": "Newcastle City Council",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "113785-2026",
+        "published": "2026-12-01",
+        "deadline": "2027-01-11",
+        "value": 662079,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          10,
+          0
+        ],
+        "description": "Newcastle City Council is seeking to appoint an organisation to provide a Direct Payment Support Service to adults, children and carers who use, or are considering using, direct payments to purchase or arrange services. Direct payments can be used to purchase care and support service to meet the care and support needs of the person and carer. Direct payments do involve additional complexity and responsibility for the service user and therefore many need some support and/or advice. The Direct Payment Support Service Newcastle City Council are procuring will: -Information and Advice -Explain the benefits and responsibilities of direct payments to Service Users -Assist with budgeting and expenditure decisions -Provide information about the range of services that provide payroll, insurance and pensions and signpost direct payment users. -Employment Support -Provide advice on becoming an employer -Support payroll, tax, insurance and pensions -Supply employment templates -Assist recruitment and selection of Personal Assistants -Operate a matching service where appropriate -Assist with all aspects of pension auto-enrolment -Promote safer employment by encouraging and facilitating the completion of enhanced DBS -Safeguarding and Compliance -Promote safe recruitment -Support DBS applications -Attend safeguarding meetings when required -Report and escalate risks to vulnerable adults, children and public funds. -Workforce Development -Advise on training for Direct Payment users and Personal Assistants -Promote professional development and competency frameworks -Other requirements Provide advice and practical assistance on request to social care professionals when needed Have a permanent base within Newcastle Expected usage: 487 adults are currently receiving a direct payment in Newcastle In the financial year 25/26 there were 315 people who used the service When this opportunity progresses, a Tender Notice will be published on the Central Digital Platform along with any relevant notices such as engagement.",
+        "tenderSummary": "Newcastle City Council is seeking to appoint an organisation to provide a Direct Payment Support Service to adults, children and carers who use, or are considering using, direct payments to purchase or arrange services. Direct payments can be used to purchase care and support service to meet the care and support needs of the person and carer. Direct payments do involve additional complexity and responsibility for the service user and therefore many need some support and/or advice. The Direct Payment Support Service Newcastle City Council are procuring will: -Information and Advice -Explain the benefits and responsibilities of direct payments to Service Users -Assist with budgeting and expenditure decisions -Provide information about the range of services that provide payroll, insurance and pensions and signpost direct payment users. -Employment Support -Provide advice on becoming an employer -Support payroll, tax, insurance and pensions -Supply employment templates -Assist recruitment and selection of Personal Assistants -Operate a matching service where appropriate -Assist with all aspects of pension auto-enrolment -Promote safer employment by encouraging and facilitating the completion of enhanced DBS -Safeguarding and Compliance -Promote safe recruitment -Support DBS applications -Attend safeguarding meetings when required -Report and escalate risks to vulnerable adults, children and public funds. -Workforce Development -Advise on training for Direct Payment users and Personal Assistants -Promote professional development and competency frameworks -Other requirements Provide advice and practical assistance on request to social care professionals when needed Have a permanent base within Newcastle Expected usage: 487 adults are currently receiving a direct payment in Newcastle In the financial year 25/26 there were 315 people who used the service When this opportunity progresses, a Tender Notice will be published on the Central Digital Platform along with any relevant notices such as engagement.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/113785-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKC22",
+        "cpv": "85000000",
+        "matchedKeywords": [
+          "safeguarding",
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
+        "demo": false
+      },
+      {
         "id": "fts-108135-2026",
         "title": "bpha - Active Fire Safety Systems and Remedial Works",
         "authority": "Bedford Pilgrims Housing Association (bpha)",
@@ -11567,6 +11935,47 @@
         "addedBuild": "2026-11-17T17:37:06.296Z-7afa8816-8d04-43c6-bb75-5097774b7146",
         "demo": false,
         "updatedBuild": "2026-11-18T17:14:09.766Z-0c1fc3e2-c3ad-490c-a29d-4bb038d138f8"
+      },
+      {
+        "id": "fts-113337-2026",
+        "title": "NRW 4x4 Training Framework 2027",
+        "authority": "Natural Resources Wales",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "113337-2026",
+        "published": "2026-12-01",
+        "deadline": "2027-01-12",
+        "value": 120000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          14,
+          10,
+          14,
+          0
+        ],
+        "description": "UK4 Tender Notice: Natural Resources Wales (NRW) is seeking to establish a Framework Agreement for the provision of 4x4 vehicle training services. The proposed framework will be divided into four geographical lots covering North Wales, Mid Wales, South West Wales and South East Wales. The requirement includes the delivery of basic and advanced 4x4 operator training with competency assessments & certification for NRW employees who operate four-wheel drive vehicles as part of their duties. Training must be delivered by suitably qualified, Lantra-approved instructors (or instructors holding an equivalent recognised industry accreditation), and be aligned with current industry standards.Suppliers will be required to provide suitable training venues and land within the geographical area of the lot(s) bid for. Training locations must support practical off-road driving exercises, be representative of the operational environments encountered by NRW staff, be appropriately insured and risk assessed, and provide suitable welfare facilities.The framework is for an initial period of two years, with options to extend for up to a further two years.",
+        "tenderSummary": "UK4 Tender Notice: Natural Resources Wales (NRW) is seeking to establish a Framework Agreement for the provision of 4x4 vehicle training services. The proposed framework will be divided into four geographical lots covering North Wales, Mid Wales, South West Wales and South East Wales. The requirement includes the delivery of basic and advanced 4x4 operator training with competency assessments & certification for NRW employees who operate four-wheel drive vehicles as part of their duties. Training must be delivered by suitably qualified, Lantra-approved instructors (or instructors holding an equivalent recognised industry accreditation), and be aligned with current industry standards.Suppliers will be required to provide suitable training venues and land within the geographical area of the lot(s) bid for. Training locations must support practical off-road driving exercises, be representative of the operational environments encountered by NRW staff, be appropriately insured and risk assessed, and provide suitable welfare facilities.The framework is for an initial period of two years, with options to extend for up to a further two years.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://etenderwales.ukp.app.jaggaer.com/web/login.shtml",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKL11, UKL12, UKL13, UKL23, UKL24, UKL14, UKL17, UKL18, UKL15, UKL16, UKL21, UKL22",
+        "cpv": "80550000, 79632000",
+        "matchedKeywords": [],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000",
+          "80550000"
+        ],
+        "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
+        "demo": false
       },
       {
         "id": "fts-109735-2026",
@@ -11687,7 +12096,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d"
       },
       {
         "id": "fts-105654-2026",
@@ -12006,6 +12416,45 @@
         "updatedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8"
       },
       {
+        "id": "fts-113391-2026",
+        "title": "Learning and Evaluation Partner for VRU's Tertiary Service and Safety Programme within Mayoral Youth Clubs",
+        "authority": "Mayor's Office for Policing and Crime",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "113391-2026",
+        "published": "2026-12-01",
+        "deadline": "2027-01-19",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "The London Violence Reduction Unit The London Violence Reduction Unit (VRU), hosted within the Mayor's Office for Policing and Crime (MOPAC), pioneers a partnership-based public health approach to tackling violence rooted in prevention and early intervention. Since 2019, the VRU has invested in over 550,000 targeted interventions for young people across London. The VRU invests in interventions at critical moments to keep young people safe in and out of school and at the key touchpoints that influence a young person’s journey; early years and families, education, positive opportunities, youth work, and communities and place. In London, working in partnership, we bring together services at a local level to better coordinate delivery of prevention. We build and support effective partnerships with government, local authorities, the NHS, education services, and the police. Our strength is in connection to London’s diverse communities and young people. We’ve made embedding the voice of young people, practitioner and communities a critical part of our approach and decision-making. You can read the VRU's strategy on our website and view the VRU’s outcomes framework, which measures our impact. Project Background As an evidence-based organisation, the VRU seeks to use research and analysis to help inform our decisions and work. Part of this involves commissioning evaluation research to help understand how commissioned services are working, and whether services are delivering the results we expect. The VRU takes a public health approach to violence reduction, recognising that prevention requires action at different stages. Primary prevention seeks to change the conditions that make violence more likely, strengthening protective factors before violence occurs. Secondary prevention responds when risk or violence is emerging, aiming to interrupt risk and prevent escalation. Tertiary prevention focuses on reducing the harm caused by violence, supporting recovery and reducing the likelihood of further violence. These approaches are complementary, forming part of a wider response to violence and exploitation. Children and young people affected by serious violence and exploitation can experience complex and interconnected needs, alongside significant barriers to accessing support. These may include safeguarding concerns, trauma, mental health needs, housing instability, disrupted relationships and difficulties accessing education, employment and other opportunities. Tertiary provision is therefore essential to provide tailored, coordinated support that addresses immediate safeguarding concerns, helps young people recover and improve their circumstances, and reduces the risk of further harm. Description of the service The VRU is commissioning a new pan-London tertiary service for young people aged 11-25 affected by violence, criminal exploitation, and sexual exploitation. The service provides intensive, trauma-informed, culturally responsive, and relationship-based support for young people experiencing established, escalating or entrenched harm. The model combines direct casework with specialist pathways and system-level activity designed to strengthen local safeguarding responses and improve partnership working. In addition, the VRU has commissioned the Safety Programme in Mayoral Youth Clubs, which provides additional resource to 33 youth clubs across London to identify and support children and young people who are affected by, or vulnerable to violence and/or exploitation. The Safety Programme will be delivered through a single delivery partner that will establish a pan-London network of Youth Practitioners and will maintain a minimum ratio of one Youth Practitioner to every two participating youth clubs, supporting the identification, engagement and referral of children and young people affected by, or vulnerable to, violence and exploitation. It is expected that the Safety Programme will refer children and young people, as appropriate to the Tertiary Service. The two programmes are intended to operate as complementary components of London’s wider violence reduction and safeguarding system. The Safety Programme in Mayoral Youth Clubs acts as an early identification, engagement and referral pathway for young people who may benefit from additional support, while the Tertiary service provides intensive, holistic and relationship-based support to those young people who have been affected by violence, exploitation and associated harms. Together, they provide a unique opportunity to examine how different components of an interconnected tertiary support ecosystem work together to identify need, facilitate access to support, strengthen safeguarding responses and improve outcomes for children and young people. The VRU is therefore seeking to commission an independent learning and evaluation partner to design and deliver a comprehensive evaluation of the Tertiary Service programme, including developmental exploration of the Safety Programme and wider tertiary support ecosystem. Scope of Delivery The primary focus of the commission will be to assess the implementation, effectiveness, impact and value for money of the Tertiary Service - including the efficacy of onwards referrals from the Safety Programme - to generate robust evidence regarding its contribution to outcomes for children and young people affected by violence and exploitation. As part of the comprehensive evaluation, the commission should also examine the role of the both the Tertiary Service and Safety Programme in the wider system, exploring barriers and opportunities for services, partnerships and wider support arrangements in tertiary prevention. The successful bidder will work alongside the Delivery Partner(s) and VRU, acting as a trusted critical friend and ensuring continuous learning, expert advice and capacity building over the duration of the contract. The below is related to the Main Programmes for which this contract will evaluate: VRU Pan London Tertiary Service https://www.find-tender.service.gov.uk/Notice/110238-2026 Maximum contract Value: £12.3 million excl VAT Contract length: 2 years + 1 year extension option - Mobilisation: March 2027-April 2027 - Service delivery: June 2027-March 2029 - Extension (if exercised): April 2029-June 2030 Intended reach: Approximately 125 children and young people per quarter (500 per year). Safety Programme in Mayoral Youth Clubs https://www.find-tender.service.gov.uk/Notice/098582-2026 Maximum contract Value: £4.3 million excl VAT Contract length: 2 years + 1 year extension option - Mobilisation: January 2027-February 2027 - Service delivery: March 2027-March 2029 - Extension (if exercised): April 2029-March 2030 Intended reach: Approximately 750 children and young people per quarter across funded Mayoral Youth Clubs. (3,000 per year). Timeframe and Budget The estimated maximum total contract value for this evaluation is up to £475,000, with up to £350,000 for an initial award over financial years 2027/28 and 2028/29 and an optional extension value of up to £125,000 in 2029/30 For more information about this opportunity, please visit the eSourcing portal at: https://www.delta-esourcing.com/tenders/UK-UK-London:-Research-and-development-services-and-related-consultancy-services./54UPPRPV9F To respond to this opportunity, please click here: https://www.delta-esourcing.com/respond/54UPPRPV9F",
+        "tenderSummary": "The London Violence Reduction Unit The London Violence Reduction Unit (VRU), hosted within the Mayor's Office for Policing and Crime (MOPAC), pioneers a partnership-based public health approach to tackling violence rooted in prevention and early intervention. Since 2019, the VRU has invested in over 550,000 targeted interventions for young people across London. The VRU invests in interventions at critical moments to keep young people safe in and out of school and at the key touchpoints that influence a young person’s journey; early years and families, education, positive opportunities, youth work, and communities and place. In London, working in partnership, we bring together services at a local level to better coordinate delivery of prevention. We build and support effective partnerships with government, local authorities, the NHS, education services, and the police. Our strength is in connection to London’s diverse communities and young people. We’ve made embedding the voice of young people, practitioner and communities a critical part of our approach and decision-making. You can read the VRU's strategy on our website and view the VRU’s outcomes framework, which measures our impact. Project Background As an evidence-based organisation, the VRU seeks to use research and analysis to help inform our decisions and work. Part of this involves commissioning evaluation research to help understand how commissioned services are working, and whether services are delivering the results we expect. The VRU takes a public health approach to violence reduction, recognising that prevention requires action at different stages. Primary prevention seeks to change the conditions that make violence more likely, strengthening protective factors before violence occurs. Secondary prevention responds when risk or violence is emerging, aiming to interrupt risk and prevent escalation. Tertiary prevention focuses on reducing the harm caused by violence, supporting recovery and reducing the likelihood of further violence. These approaches are complementary, forming part of a wider response to violence and exploitation. Children and young people affected by serious violence and exploitation can experience complex and interconnected needs, alongside significant barriers to accessing support. These may include safeguarding concerns, trauma, mental health needs, housing instability, disrupted relationships and difficulties accessing education, employment and other opportunities. Tertiary provision is therefore essential to provide tailored, coordinated support that addresses immediate safeguarding concerns, helps young people recover and improve their circumstances, and reduces the risk of further harm. Description of the service The VRU is commissioning a new pan-London tertiary service for young people aged 11-25 affected by violence, criminal exploitation, and sexual exploitation. The service provides intensive, trauma-informed, culturally responsive, and relationship-based support for young people experiencing established, escalating or entrenched harm. The model combines direct casework with specialist pathways and system-level activity designed to strengthen local safeguarding responses and improve partnership working. In addition, the VRU has commissioned the Safety Programme in Mayoral Youth Clubs, which provides additional resource to 33 youth clubs across London to identify and support children and young people who are affected by, or vulnerable to violence and/or exploitation. The Safety Programme will be delivered through a single delivery partner that will establish a pan-London network of Youth Practitioners and will maintain a minimum ratio of one Youth Practitioner to every two participating youth clubs, supporting the identification, engagement and referral of children and young people affected by, or vulnerable to, violence and exploitation. It is expected that the Safety Programme will refer children and young people, as appropriate to the Tertiary Service. The two programmes are intended to operate as complementary components of London’s wider violence reduction and safeguarding system. The Safety Programme in Mayoral Youth Clubs acts as an early identification, engagement and referral pathway for young people who may benefit from additional support, while the Tertiary service provides intensive, holistic and relationship-based support to those young people who have been affected by violence, exploitation and associated harms. Together, they provide a unique opportunity to examine how different components of an interconnected tertiary support ecosystem work together to identify need, facilitate access to support, strengthen safeguarding responses and improve outcomes for children and young people. The VRU is therefore seeking to commission an independent learning and evaluation partner to design and deliver a comprehensive evaluation of the Tertiary Service programme, including developmental exploration of the Safety Programme and wider tertiary support ecosystem. Scope of Delivery The primary focus of the commission will be to assess the implementation, effectiveness, impact and value for money of the Tertiary Service - including the efficacy of onwards referrals from the Safety Programme - to generate robust evidence regarding its contribution to outcomes for children and young people affected by violence and exploitation. As part of the comprehensive evaluation, the commission should also examine the role of the both the Tertiary Service and Safety Programme in the wider system, exploring barriers and opportunities for services, partnerships and wider support arrangements in tertiary prevention. The successful bidder will work alongside the Delivery Partner(s) and VRU, acting as a trusted critical friend and ensuring continuous learning, expert advice and capacity building over the duration of the contract. The below is related to the Main Programmes for which this contract will evaluate: VRU Pan London Tertiary Service https://www.find-tender.service.gov.uk/Notice/110238-2026 Maximum contract Value: £12.3 million excl VAT Contract length: 2 years + 1 year extension option - Mobilisation: March 2027-April 2027 - Service delivery: June 2027-March 2029 - Extension (if exercised): April 2029-June 2030 Intended reach: Approximately 125 children and young people per quarter (500 per year). Safety Programme in Mayoral Youth Clubs https://www.find-tender.service.gov.uk/Notice/098582-2026 Maximum contract Value: £4.3 million excl VAT Contract length: 2 years + 1 year extension option - Mobilisation: January 2027-February 2027 - Service delivery: March 2027-March 2029 - Extension (if exercised): April 2029-March 2030 Intended reach: Approximately 750 children and young people per quarter across funded Mayoral Youth Clubs. (3,000 per year). Timeframe and Budget The estimated maximum total contract value for this evaluation is up to £475,000, with up to £350,000 for an initial award over financial years 2027/28 and 2028/29 and an optional extension value of up to £125,000 in 2029/30 For more information about this opportunity, please visit the eSourcing portal at: https://www.delta-esourcing.com/tenders/UK-UK-London:-Research-and-development-services-and-related-consultancy-services./54UPPRPV9F To respond to this opportunity, please click here: https://www.delta-esourcing.com/respond/54UPPRPV9F",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/113391-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKI",
+        "cpv": "73000000, 79419000",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
+        "demo": false
+      },
+      {
         "id": "fts-111282-2026",
         "title": "Telemetry Engineering Support Services",
         "authority": "Scottish Water",
@@ -12082,7 +12531,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d"
       },
       {
         "id": "fts-104440-2026",
@@ -12401,42 +12851,42 @@
         "demo": false
       }
     ],
-    "lastPartialUpdate": "2026-11-30T21:23:47.396Z"
+    "lastPartialUpdate": "2026-12-02T05:45:27.500Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
-    "attemptedAt": "2026-11-30T21:23:47.396Z",
+    "attemptId": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
+    "attemptedAt": "2026-12-02T05:45:27.500Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-11-30T21:23:47.396Z",
-    "retrievedCount": 18,
-    "totalCount": 306,
+    "lastSuccessfulUpdate": "2026-12-02T05:45:27.500Z",
+    "retrievedCount": 19,
+    "totalCount": 317,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-11-30T21:23:47.396Z",
-        "lastSuccessfulUpdate": "2026-11-30T21:23:47.396Z",
-        "lastAttemptAt": "2026-11-30T21:23:47.396Z",
+        "watermark": "2026-12-02T05:45:27.500Z",
+        "lastSuccessfulUpdate": "2026-12-02T05:45:27.500Z",
+        "lastAttemptAt": "2026-12-02T05:45:27.500Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-11-26T18:10:14.975Z",
-          "to": "2026-11-30T21:23:47.396Z"
+          "from": "2026-11-29T21:23:47.396Z",
+          "to": "2026-12-02T05:45:27.500Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-11-30T21:23:47.396Z",
-        "lastSuccessfulUpdate": "2026-11-30T21:23:47.396Z",
-        "lastAttemptAt": "2026-11-30T21:23:47.396Z",
+        "watermark": "2026-12-02T05:45:27.500Z",
+        "lastSuccessfulUpdate": "2026-12-02T05:45:27.500Z",
+        "lastAttemptAt": "2026-12-02T05:45:27.500Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-11-26T18:10:14.975Z",
-          "to": "2026-11-30T21:23:47.396Z"
+          "from": "2026-11-29T21:23:47.396Z",
+          "to": "2026-12-02T05:45:27.500Z"
         }
       }
     }
