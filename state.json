@@ -2,44 +2,44 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-12-02T05:45:27.500Z",
-      "lastSuccessfulUpdate": "2026-12-02T05:45:27.500Z",
-      "lastAttemptAt": "2026-12-02T05:45:27.500Z",
+      "watermark": "2026-12-03T10:12:28.482Z",
+      "lastSuccessfulUpdate": "2026-12-03T10:12:28.482Z",
+      "lastAttemptAt": "2026-12-03T10:12:28.482Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-11-29T21:23:47.396Z",
-        "to": "2026-12-02T05:45:27.500Z"
+        "from": "2026-12-01T05:45:27.500Z",
+        "to": "2026-12-03T10:12:28.482Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-12-02T05:45:27.500Z",
-      "lastSuccessfulUpdate": "2026-12-02T05:45:27.500Z",
-      "lastAttemptAt": "2026-12-02T05:45:27.500Z",
+      "watermark": "2026-12-03T10:12:28.482Z",
+      "lastSuccessfulUpdate": "2026-12-03T10:12:28.482Z",
+      "lastAttemptAt": "2026-12-03T10:12:28.482Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-11-29T21:23:47.396Z",
-        "to": "2026-12-02T05:45:27.500Z"
+        "from": "2026-12-01T05:45:27.500Z",
+        "to": "2026-12-03T10:12:28.482Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
-    "lastSuccessfulUpdate": "2026-12-02T05:45:27.500Z",
+    "buildId": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5",
+    "lastSuccessfulUpdate": "2026-12-03T10:12:28.482Z",
     "interval": {
-      "from": "2026-11-29T21:23:47.396Z",
-      "to": "2026-12-02T05:45:27.500Z"
+      "from": "2026-12-01T05:45:27.500Z",
+      "to": "2026-12-03T10:12:28.482Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
-    "retrievedCount": 19,
-    "totalCount": 317,
+    "retrievedCount": 18,
+    "totalCount": 324,
     "sourceFailures": [],
     "records": [
       {
@@ -6907,7 +6907,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5"
       },
       {
         "id": "fts-104917-2026",
@@ -7448,6 +7449,48 @@
         "updatedBuild": "2026-11-23T20:11:41.256Z-2e89f789-cf91-4006-85b9-2ba6b93bcb19"
       },
       {
+        "id": "fts-114427-2026",
+        "title": "Procurement of Learning Management System (LMS)",
+        "authority": "Yeovil Town Council",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "114427-2026",
+        "published": "2026-12-03",
+        "deadline": "2026-12-08",
+        "value": 140000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "Yeovil Town Council is seeking to procure a secure, accessible and scalable cloud-based Learning Management System (LMS), including implementation, configuration, ongoing support, maintenance and account management, to support approximately 200 users comprising employees, elected members, temporary staff, volunteers and other authorised users. The system must provide a centralised platform for delivering, assigning, managing and monitoring mandatory compliance training, employee and councillor development, role-specific learning and Council-specific training content. It must include a comprehensive course library covering subjects such as Health and Safety, Fire Safety, Data Protection and GDPR, Cyber Security, Equality, Diversity and Inclusion, Safeguarding, Information Governance and governance training for elected members. The procurement includes the supply of the LMS as a Software as a Service (SaaS) solution, user licences, implementation and configuration, user setup and data migration support, administrator training, content management and authoring tools, reporting dashboards, automated notifications, policy acknowledgement functionality and integration with Microsoft 365, including Microsoft Entra ID Single Sign-On, Outlook and Microsoft Teams. The supplier must also provide helpdesk and technical support, platform maintenance and upgrades, account management, annual service reviews, performance reporting and agreed Service Level Agreement commitments. The system must comply with UK GDPR, meet WCAG 2.2 AA accessibility requirements, provide a minimum of 99.9% monthly availability and maintain appropriate information security, backup and disaster recovery arrangements. The initial contract term will be three years, with the option for two further extensions of 24 months each, giving a maximum potential contract duration of seven years. The contract is scheduled to commence on 1 February 2027, with implementation and configuration during February and March 2027 and a target go-live date of 1 April 2027. Suppliers must provide a full breakdown of implementation costs, annual licensing, support, maintenance and content library costs, together with any optional charges for additional users, bespoke content, consultancy and integrations. All prices must be exclusive of VAT and remain fixed throughout the initial three-year contract term.",
+        "tenderSummary": "Yeovil Town Council is seeking to procure a secure, accessible and scalable cloud-based Learning Management System (LMS), including implementation, configuration, ongoing support, maintenance and account management, to support approximately 200 users comprising employees, elected members, temporary staff, volunteers and other authorised users. The system must provide a centralised platform for delivering, assigning, managing and monitoring mandatory compliance training, employee and councillor development, role-specific learning and Council-specific training content. It must include a comprehensive course library covering subjects such as Health and Safety, Fire Safety, Data Protection and GDPR, Cyber Security, Equality, Diversity and Inclusion, Safeguarding, Information Governance and governance training for elected members. The procurement includes the supply of the LMS as a Software as a Service (SaaS) solution, user licences, implementation and configuration, user setup and data migration support, administrator training, content management and authoring tools, reporting dashboards, automated notifications, policy acknowledgement functionality and integration with Microsoft 365, including Microsoft Entra ID Single Sign-On, Outlook and Microsoft Teams. The supplier must also provide helpdesk and technical support, platform maintenance and upgrades, account management, annual service reviews, performance reporting and agreed Service Level Agreement commitments. The system must comply with UK GDPR, meet WCAG 2.2 AA accessibility requirements, provide a minimum of 99.9% monthly availability and maintain appropriate information security, backup and disaster recovery arrangements. The initial contract term will be three years, with the option for two further extensions of 24 months each, giving a maximum potential contract duration of seven years. The contract is scheduled to commence on 1 February 2027, with implementation and configuration during February and March 2027 and a target go-live date of 1 April 2027. Suppliers must provide a full breakdown of implementation costs, annual licensing, support, maintenance and content library costs, together with any optional charges for additional users, bespoke content, consultancy and integrations. All prices must be exclusive of VAT and remain fixed throughout the initial three-year contract term.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-25334",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "48190000, 48931000, 80420000",
+        "matchedKeywords": [
+          "safeguarding",
+          "fire safety"
+        ],
+        "matchedCpvCodes": [
+          "80000000"
+        ],
+        "addedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5",
+        "demo": false
+      },
+      {
         "id": "fts-106015-2026",
         "title": "Open Framework for Specialist Support and Therapies for Children and Young People with SEND",
         "authority": "London Borough of Hounslow",
@@ -7817,6 +7860,45 @@
         "addedBuild": "2026-11-26T18:24:22.765Z-7335a9d8-77aa-4acc-98da-364fabcc6e95",
         "demo": false,
         "updatedBuild": "2026-11-27T18:10:14.975Z-7b67b0f5-20e0-4e55-92fb-09512e378393"
+      },
+      {
+        "id": "cf-7c1cb99a-cfcf-4c81-90f3-fd2747f8b51b-923161",
+        "title": "Refurbishment and Reinstatement of Lynx Gymnastics",
+        "authority": "SDMC Consultants Ltd",
+        "category": "Fire safety",
+        "source": "Contracts Finder",
+        "noticeId": "7c1cb99a-cfcf-4c81-90f3-fd2747f8b51b-923161",
+        "published": "2026-12-02",
+        "deadline": "2026-12-09",
+        "value": 1000000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          18,
+          10,
+          0
+        ],
+        "description": "The proposed project involves the refurbishment and modernisation of the existing gymnastics training centre, owned and managed by Lynx Gymnastics. The proposal is to reinstate and restore the gym to a functional state, which requires substantial reinstatement and refurbishments to rectify the damages done by the fire incident that took place in May 2026. The scheme retains the original structure, including the façade, while the interior will be refurbished and re-planned. This includes minor internal structural alterations and improvements to accessibility. Scope of Works Includes: 1. Phase A: Make Safe, Security and Enabling Works 2. Phase B: Fire Damage Removal and Decontamination 3. Phase C: Structural Repair and Strengthening 4. Phase D: Restoration of Building Envelope and internal finishes and fabrics 5. Phase E: Installation of Gymnastics-specific equipment (to be provided by the client) 6. Phase F: M&E and Plumbing Services 7. Phase G: Fire Safety Compliance and regulatory Upgrades Additional information: As per the ITT this is a Prime Cost JCT Tender. Please submit costing based on target cost included within the ITT. Accompanied Site Visits: Site inspections at 70 Rabans Cl, Aylesbury HP19 8RS are strictly by prior appointment during the dates stipulated within the ITT. Contractors are strongly encouraged to inspect existing M&E incoming capacities, structural layouts, party-wall conditions, and external garden levels prior to submitting pricing. Unoccupied Site / DBS Exemption: The building is vacant and unoccupied; full site possession will transfer to the Principal Contractor under CDM Regulations 2015. Enhanced DBS clearance is NOT required for construction operatives. Clarifications (RFIs): All technical or commercial queries during the tender period must be submitted through this portal's messaging function or to the email address mentioned within the ITT.",
+        "tenderSummary": "The proposed project involves the refurbishment and modernisation of the existing gymnastics training centre, owned and managed by Lynx Gymnastics. The proposal is to reinstate and restore the gym to a functional state, which requires substantial reinstatement and refurbishments to rectify the damages done by the fire incident that took place in May 2026. The scheme retains the original structure, including the façade, while the interior will be refurbished and re-planned. This includes minor internal structural alterations and improvements to accessibility. Scope of Works Includes: 1. Phase A: Make Safe, Security and Enabling Works 2. Phase B: Fire Damage Removal and Decontamination 3. Phase C: Structural Repair and Strengthening 4. Phase D: Restoration of Building Envelope and internal finishes and fabrics 5. Phase E: Installation of Gymnastics-specific equipment (to be provided by the client) 6. Phase F: M&E and Plumbing Services 7. Phase G: Fire Safety Compliance and regulatory Upgrades Additional information: As per the ITT this is a Prime Cost JCT Tender. Please submit costing based on target cost included within the ITT. Accompanied Site Visits: Site inspections at 70 Rabans Cl, Aylesbury HP19 8RS are strictly by prior appointment during the dates stipulated within the ITT. Contractors are strongly encouraged to inspect existing M&E incoming capacities, structural layouts, party-wall conditions, and external garden levels prior to submitting pricing. Unoccupied Site / DBS Exemption: The building is vacant and unoccupied; full site possession will transfer to the Principal Contractor under CDM Regulations 2015. Enhanced DBS clearance is NOT required for construction operatives. Clarifications (RFIs): All technical or commercial queries during the tender period must be submitted through this portal's messaging function or to the email address mentioned within the ITT.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "2027-01-04 to 2027-06-30",
+        "url": "https://www.contractsfinder.service.gov.uk/Notice/7c1cb99a-cfcf-4c81-90f3-fd2747f8b51b",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "45213250, 45212000, 44115800, 44115000, 45210000, 45453100, 45453000",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5",
+        "demo": false
       },
       {
         "id": "fts-098200-2026",
@@ -10713,7 +10795,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5"
       },
       {
         "id": "fts-110419-2026",
@@ -10926,7 +11009,8 @@
           "80500000"
         ],
         "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5"
       },
       {
         "id": "fts-112445-2026",
@@ -10967,6 +11051,88 @@
         "addedBuild": "2026-11-27T18:10:14.975Z-7b67b0f5-20e0-4e55-92fb-09512e378393",
         "demo": false,
         "updatedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8"
+      },
+      {
+        "id": "fts-114363-2026",
+        "title": "P660 Westminster City Council - Cycle Training and Services",
+        "authority": "Westminster City Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "114363-2026",
+        "published": "2026-12-02",
+        "deadline": "2027-01-04",
+        "value": 2300000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          14,
+          10,
+          6,
+          0
+        ],
+        "description": "Westminster City Council (WCC) have a requriement to re-procure cycling training and services. The current contract is due to expire in May 2027. WCC are looking for comprehensive cycle training and services which meet, and aim to exceed, nationally recognised standards. Delivering high quality services to serve residents and visitors of the City, and to overcome any cycling barriers to all ages and abilities to encourage active travel. It must be noted that the advertised total estimate of £2,300,000 (exc. VAT) within the relevant documents represents the maximum potential value of the arrangement over its term and should not be interpreted as a commitment by the Council to spend that amount. The figure has been included to provide sufficient flexibility to accommodate future funding opportunities and changes in service delivery requirements. The Council does not guarantee any match funding or minimum level or volume of services and may flex, reduce, suspend or cease requirements in line with available funding. This opportunity and all tender documents are accessible via our City of Westminster Procurement and Contracts portal (\"the Portal\"), please visit https://wcc.ukp.app.jaggaer.com and register your account, then search for P660 Westminster City Council - Cycle Training and Services / ITT_30814 Please submit via the Portal by 10am (UK Time) on 14th December 2026.",
+        "tenderSummary": "Westminster City Council (WCC) have a requriement to re-procure cycling training and services. The current contract is due to expire in May 2027. WCC are looking for comprehensive cycle training and services which meet, and aim to exceed, nationally recognised standards. Delivering high quality services to serve residents and visitors of the City, and to overcome any cycling barriers to all ages and abilities to encourage active travel. It must be noted that the advertised total estimate of £2,300,000 (exc. VAT) within the relevant documents represents the maximum potential value of the arrangement over its term and should not be interpreted as a commitment by the Council to spend that amount. The figure has been included to provide sufficient flexibility to accommodate future funding opportunities and changes in service delivery requirements. The Council does not guarantee any match funding or minimum level or volume of services and may flex, reduce, suspend or cease requirements in line with available funding. This opportunity and all tender documents are accessible via our City of Westminster Procurement and Contracts portal (\"the Portal\"), please visit https://wcc.ukp.app.jaggaer.com and register your account, then search for P660 Westminster City Council - Cycle Training and Services / ITT_30814 Please submit via the Portal by 10am (UK Time) on 14th December 2026.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/114363-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKI32",
+        "cpv": "80000000, 63712000, 80500000, 80510000",
+        "matchedKeywords": [],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000",
+          "80510000"
+        ],
+        "addedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5",
+        "demo": false
+      },
+      {
+        "id": "fts-114316-2026",
+        "title": "P660 Westminster City Council - Cycle Training and Services",
+        "authority": "Westminster City Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "114316-2026",
+        "published": "2026-12-02",
+        "deadline": "2027-01-04",
+        "value": 2300000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          14,
+          10,
+          6,
+          0
+        ],
+        "description": "Westminster City Council (WCC) have a requriement to re-procure cycling training and services. The current contract is due to expire in May 2027. WCC are looking for comprehensive cycle training and services which meet, and aim to exceed, nationally recognised standards. Delivering high quality services to serve residents and visitors of the City, and to overcome any cycling barriers to all ages and abilities to encourage active travel. It must be noted that the advertised total estimate of £2,300,000 (exc. VAT) within the relevant documents represents the maximum potential value of the arrangement over its term and should not be interpreted as a commitment by the Council to spend that amount. The figure has been included to provide sufficient flexibility to accommodate future funding opportunities and changes in service delivery requirements. The Council does not guarantee any match funding or minimum level or volume of services and may flex, reduce, suspend or cease requirements in line with available funding. This opportunity and all tender documents are accessible via our City of Westminster Procurement and Contracts portal (\"the Portal\"), please visit https://wcc.ukp.app.jaggaer.com and register your account, then search for P660 Westminster City Council - Cycle Training and Services / ITT_30814 Please submit via the Portal by 10am (UK Time) on 14th December 2026.",
+        "tenderSummary": "Westminster City Council (WCC) have a requriement to re-procure cycling training and services. The current contract is due to expire in May 2027. WCC are looking for comprehensive cycle training and services which meet, and aim to exceed, nationally recognised standards. Delivering high quality services to serve residents and visitors of the City, and to overcome any cycling barriers to all ages and abilities to encourage active travel. It must be noted that the advertised total estimate of £2,300,000 (exc. VAT) within the relevant documents represents the maximum potential value of the arrangement over its term and should not be interpreted as a commitment by the Council to spend that amount. The figure has been included to provide sufficient flexibility to accommodate future funding opportunities and changes in service delivery requirements. The Council does not guarantee any match funding or minimum level or volume of services and may flex, reduce, suspend or cease requirements in line with available funding. This opportunity and all tender documents are accessible via our City of Westminster Procurement and Contracts portal (\"the Portal\"), please visit https://wcc.ukp.app.jaggaer.com and register your account, then search for P660 Westminster City Council - Cycle Training and Services / ITT_30814 Please submit via the Portal by 10am (UK Time) on 14th December 2026.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/114316-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKI32",
+        "cpv": "80000000, 63712000, 80500000, 80510000",
+        "matchedKeywords": [],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000",
+          "80510000"
+        ],
+        "addedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5",
+        "demo": false
       },
       {
         "id": "fts-107837-2026",
@@ -11572,7 +11738,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5"
       },
       {
         "id": "fts-113742-2026",
@@ -11612,7 +11779,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5"
       },
       {
         "id": "fts-113689-2026",
@@ -11654,7 +11822,8 @@
           "80500000"
         ],
         "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5"
       },
       {
         "id": "fts-113499-2026",
@@ -11693,7 +11862,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5"
       },
       {
         "id": "fts-113323-2026",
@@ -11732,7 +11902,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5"
       },
       {
         "id": "fts-102062-2026",
@@ -11854,7 +12025,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5"
       },
       {
         "id": "fts-108135-2026",
@@ -11975,7 +12147,8 @@
           "80550000"
         ],
         "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5"
       },
       {
         "id": "fts-109735-2026",
@@ -12098,6 +12271,47 @@
         "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
         "demo": false,
         "updatedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d"
+      },
+      {
+        "id": "fts-114153-2026",
+        "title": "Go! London Young Entrepreneurs",
+        "authority": "Greater London Authority (GLA)",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "114153-2026",
+        "published": "2026-12-02",
+        "deadline": "2027-01-14",
+        "value": 700000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          10,
+          0
+        ],
+        "description": "Transport for London (TfL) is procuring on behalf of the Greater London Authority (GLA), and invites suitably qualified suppliers to participate in, a Competitive Open Procedure for the delivery of services under the Go! London Young Entrepreneurs programme. The appointed supplier will be responsible for designing and delivering a programme that supports young people to explore entrepreneurship (social enterprises), develop enterprise knowledge and skills, and gain experience that contributes to their future education, training, employment, and business aspirations. The service provider will be expected to work collaboratively with the Greater London Authority and key programme stakeholders to: • Design and deliver the Go! London Young Entrepreneurs Programme. • Recruit, engage, and support eligible participants. • Deliver programme activities that develop entrepreneurial knowledge, skills, and confidence. • Provide appropriate mentoring, guidance, and support to participants. • Facilitate engagement with , entrepreneurs, enterprise organisations, sport sector and other relevant stakeholders where required. • Monitor programme delivery and participant outcomes. • Provide contract management information, performance reporting, and evaluation data as specified within the procurement documentation. Co-ordination of referrals, property nominations and allocations Full details of the service requirements, deliverables, performance measures, and reporting obligations are contained within the procurement documentation. Please note that the initial contract that will be shared as part of this tender is in draft form and there will be amendments made to it. The final contract will be available on SAP Ariba no later than 20 November 2026. This version will be the contract bidders will be required to accept as per of their tender submission.",
+        "tenderSummary": "Transport for London (TfL) is procuring on behalf of the Greater London Authority (GLA), and invites suitably qualified suppliers to participate in, a Competitive Open Procedure for the delivery of services under the Go! London Young Entrepreneurs programme. The appointed supplier will be responsible for designing and delivering a programme that supports young people to explore entrepreneurship (social enterprises), develop enterprise knowledge and skills, and gain experience that contributes to their future education, training, employment, and business aspirations. The service provider will be expected to work collaboratively with the Greater London Authority and key programme stakeholders to: • Design and deliver the Go! London Young Entrepreneurs Programme. • Recruit, engage, and support eligible participants. • Deliver programme activities that develop entrepreneurial knowledge, skills, and confidence. • Provide appropriate mentoring, guidance, and support to participants. • Facilitate engagement with , entrepreneurs, enterprise organisations, sport sector and other relevant stakeholders where required. • Monitor programme delivery and participant outcomes. • Provide contract management information, performance reporting, and evaluation data as specified within the procurement documentation. Co-ordination of referrals, property nominations and allocations Full details of the service requirements, deliverables, performance measures, and reporting obligations are contained within the procurement documentation. Please note that the initial contract that will be shared as part of this tender is in draft form and there will be amendments made to it. The final contract will be available on SAP Ariba no later than 20 November 2026. This version will be the contract bidders will be required to accept as per of their tender submission.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/114153-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "80310000, 85300000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [
+          "80000000"
+        ],
+        "addedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5",
+        "demo": false
       },
       {
         "id": "fts-105654-2026",
@@ -12336,6 +12550,45 @@
         "demo": false
       },
       {
+        "id": "fts-114225-2026",
+        "title": "Tier 3.5 Therapeutic Children's Home Provision: Innovation Partner",
+        "authority": "Bradford Children & Families Trust",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "114225-2026",
+        "published": "2026-12-02",
+        "deadline": "2027-01-15",
+        "value": 21728000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "Bradford Children and Families Trust is seeking an experienced provider, or consortium, to mobilise and operate two separate two-bed Tier 3.5 therapeutic children’s homes for children and young people with complex needs. The homes will provide small, highly supported and trauma-informed residential environments for children aged 8 to 18, subject to Ofsted registration. The service is intended for children whose needs cannot be safely met within mainstream residential care, including those stepping down from Tier 4 inpatient care or at risk of escalation to inpatient, secure or other restrictive provision. The successful provider will be responsible for securing and maintaining the required Ofsted registrations and operating both homes in accordance with the Children’s Homes (England) Regulations 2015 and associated Quality Standards. The provider must maintain a skilled workforce, deliver relationship-based therapeutic care and work effectively with social care, CAMHS, health, education and other partners. The provider will be provided with the properties through separate lease arrangements on a peppercorn-rent basis. The homes may open on a phased basis, subject to property readiness, Ofsted registration and mobilisation. The procurement will use the Light Touch Competitive Flexible Procedure under the Procurement Act 2023. Suppliers will submit a PSQ and full Tender. Following evaluation, the highest-ranked Supplier will become the provisional Preferred Bidder and participate in negotiation, open-book financial scrutiny, service development and contract finalisation before award. The proposed Contract term is six years, with an option to extend by up to two further years.",
+        "tenderSummary": "Bradford Children and Families Trust is seeking an experienced provider, or consortium, to mobilise and operate two separate two-bed Tier 3.5 therapeutic children’s homes for children and young people with complex needs. The homes will provide small, highly supported and trauma-informed residential environments for children aged 8 to 18, subject to Ofsted registration. The service is intended for children whose needs cannot be safely met within mainstream residential care, including those stepping down from Tier 4 inpatient care or at risk of escalation to inpatient, secure or other restrictive provision. The successful provider will be responsible for securing and maintaining the required Ofsted registrations and operating both homes in accordance with the Children’s Homes (England) Regulations 2015 and associated Quality Standards. The provider must maintain a skilled workforce, deliver relationship-based therapeutic care and work effectively with social care, CAMHS, health, education and other partners. The provider will be provided with the properties through separate lease arrangements on a peppercorn-rent basis. The homes may open on a phased basis, subject to property readiness, Ofsted registration and mobilisation. The procurement will use the Light Touch Competitive Flexible Procedure under the Procurement Act 2023. Suppliers will submit a PSQ and full Tender. Following evaluation, the highest-ranked Supplier will become the provisional Preferred Bidder and participate in negotiation, open-book financial scrutiny, service development and contract finalisation before award. The proposed Contract term is six years, with an option to extend by up to two further years.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/114225-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKE",
+        "cpv": "85311000, 85311300",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5",
+        "demo": false
+      },
+      {
         "id": "fts-112553-2026",
         "title": "UKRI-6071 Underground Gas Network & Associated Services",
         "authority": "UK Research & Innovation (UKRI)",
@@ -12416,6 +12669,45 @@
         "updatedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8"
       },
       {
+        "id": "fts-114221-2026",
+        "title": "Care and Support Services - Extra Care Housing",
+        "authority": "Westminster City Council",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "114221-2026",
+        "published": "2026-12-02",
+        "deadline": "2027-01-18",
+        "value": 19216121.95,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "Westminster City Council, acting on behalf of itself and the Royal Borough of Kensington and Chelsea, is seeking to appoint a suitably qualified and experienced provider to deliver Care and Support Services across three Extra Care Housing schemes within the Bi-Borough. The service will provide high-quality, person-centred and responsive care and support to enable residents to live as independently as possible within their own homes. The service will operate 24 hours a day, 365 days a year and will include planned personalised care and support alongside a universal on-site offer, with the flexibility to respond to changing needs, emergencies and unplanned care requirements. The service will support residents to maintain their independence, health and wellbeing, exercise choice and control over their care, reduce social isolation and remain connected to their local communities. Service delivery will include personal care, support with daily living, wellbeing and social inclusion, care planning, safeguarding, medication support and partnership working with housing, health, social care and community services. The provider will be required to be appropriately registered with the Care Quality Commission for the regulated activity of Personal Care and to deliver the services in accordance with the detailed requirements set out in the procurement documents. Please note - For evaluation purposes only, the total evaluated contract price for the A - Total Cost Fixed Hours tab of the Commercial Workbook includes an automatically applied annual inflation allowance of 3% from Year 2 onwards. This allowance is included so that the contract value published in the contract award notice makes provision for inflation. It does not constitute an agreed contractual uplift or confer any entitlement to a 3% annual increase. Any actual inflation adjustments will be determined and applied annually in accordance with the terms of the Contract. The total value of the contract used in this notice includes the 3% annual increase used for evaluation purposes only.",
+        "tenderSummary": "Westminster City Council, acting on behalf of itself and the Royal Borough of Kensington and Chelsea, is seeking to appoint a suitably qualified and experienced provider to deliver Care and Support Services across three Extra Care Housing schemes within the Bi-Borough. The service will provide high-quality, person-centred and responsive care and support to enable residents to live as independently as possible within their own homes. The service will operate 24 hours a day, 365 days a year and will include planned personalised care and support alongside a universal on-site offer, with the flexibility to respond to changing needs, emergencies and unplanned care requirements. The service will support residents to maintain their independence, health and wellbeing, exercise choice and control over their care, reduce social isolation and remain connected to their local communities. Service delivery will include personal care, support with daily living, wellbeing and social inclusion, care planning, safeguarding, medication support and partnership working with housing, health, social care and community services. The provider will be required to be appropriately registered with the Care Quality Commission for the regulated activity of Personal Care and to deliver the services in accordance with the detailed requirements set out in the procurement documents. Please note - For evaluation purposes only, the total evaluated contract price for the A - Total Cost Fixed Hours tab of the Commercial Workbook includes an automatically applied annual inflation allowance of 3% from Year 2 onwards. This allowance is included so that the contract value published in the contract award notice makes provision for inflation. It does not constitute an agreed contractual uplift or confer any entitlement to a 3% annual increase. Any actual inflation adjustments will be determined and applied annually in accordance with the terms of the Contract. The total value of the contract used in this notice includes the 3% annual increase used for evaluation purposes only.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/114221-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKI32, UKI33",
+        "cpv": "85312000",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5",
+        "demo": false
+      },
+      {
         "id": "fts-113391-2026",
         "title": "Learning and Evaluation Partner for VRU's Tertiary Service and Safety Programme within Mayoral Youth Clubs",
         "authority": "Mayor's Office for Policing and Crime",
@@ -12452,7 +12744,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5"
       },
       {
         "id": "fts-111282-2026",
@@ -12851,42 +13144,42 @@
         "demo": false
       }
     ],
-    "lastPartialUpdate": "2026-12-02T05:45:27.500Z"
+    "lastPartialUpdate": "2026-12-03T10:12:28.482Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
-    "attemptedAt": "2026-12-02T05:45:27.500Z",
+    "attemptId": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5",
+    "attemptedAt": "2026-12-03T10:12:28.482Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-12-02T05:45:27.500Z",
-    "retrievedCount": 19,
-    "totalCount": 317,
+    "lastSuccessfulUpdate": "2026-12-03T10:12:28.482Z",
+    "retrievedCount": 18,
+    "totalCount": 324,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-12-02T05:45:27.500Z",
-        "lastSuccessfulUpdate": "2026-12-02T05:45:27.500Z",
-        "lastAttemptAt": "2026-12-02T05:45:27.500Z",
+        "watermark": "2026-12-03T10:12:28.482Z",
+        "lastSuccessfulUpdate": "2026-12-03T10:12:28.482Z",
+        "lastAttemptAt": "2026-12-03T10:12:28.482Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-11-29T21:23:47.396Z",
-          "to": "2026-12-02T05:45:27.500Z"
+          "from": "2026-12-01T05:45:27.500Z",
+          "to": "2026-12-03T10:12:28.482Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-12-02T05:45:27.500Z",
-        "lastSuccessfulUpdate": "2026-12-02T05:45:27.500Z",
-        "lastAttemptAt": "2026-12-02T05:45:27.500Z",
+        "watermark": "2026-12-03T10:12:28.482Z",
+        "lastSuccessfulUpdate": "2026-12-03T10:12:28.482Z",
+        "lastAttemptAt": "2026-12-03T10:12:28.482Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-11-29T21:23:47.396Z",
-          "to": "2026-12-02T05:45:27.500Z"
+          "from": "2026-12-01T05:45:27.500Z",
+          "to": "2026-12-03T10:12:28.482Z"
         }
       }
     }
