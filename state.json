@@ -4,43 +4,45 @@
     "FTS": {
       "watermark": "2026-12-03T10:12:28.482Z",
       "lastSuccessfulUpdate": "2026-12-03T10:12:28.482Z",
-      "lastAttemptAt": "2026-12-03T10:12:28.482Z",
-      "ok": true,
-      "error": null,
+      "lastAttemptAt": "2026-12-04T16:58:28.043Z",
+      "ok": false,
+      "error": "FTS: request failed after retries",
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-01T05:45:27.500Z",
-        "to": "2026-12-03T10:12:28.482Z"
+        "from": "2026-12-02T10:12:28.482Z",
+        "to": "2026-12-04T16:58:28.043Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-12-03T10:12:28.482Z",
-      "lastSuccessfulUpdate": "2026-12-03T10:12:28.482Z",
-      "lastAttemptAt": "2026-12-03T10:12:28.482Z",
+      "watermark": "2026-12-04T16:58:28.043Z",
+      "lastSuccessfulUpdate": "2026-12-04T16:58:28.043Z",
+      "lastAttemptAt": "2026-12-04T16:58:28.043Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-01T05:45:27.500Z",
-        "to": "2026-12-03T10:12:28.482Z"
+        "from": "2026-12-02T10:12:28.482Z",
+        "to": "2026-12-04T16:58:28.043Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5",
+    "buildId": "2026-12-04T16:58:28.043Z-ec89e24f-25b8-496d-b36e-74683d030f96",
     "lastSuccessfulUpdate": "2026-12-03T10:12:28.482Z",
     "interval": {
-      "from": "2026-12-01T05:45:27.500Z",
-      "to": "2026-12-03T10:12:28.482Z"
+      "from": "2026-12-02T10:12:28.482Z",
+      "to": "2026-12-04T16:58:28.043Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
-    "retrievedCount": 18,
-    "totalCount": 324,
-    "sourceFailures": [],
+    "retrievedCount": 2,
+    "totalCount": 325,
+    "sourceFailures": [
+      "FTS: FTS: request failed after retries"
+    ],
     "records": [
       {
         "id": "cf-65d37d59-0e16-40da-8764-dd1730188075-922860",
@@ -7898,7 +7900,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-04T16:58:28.043Z-ec89e24f-25b8-496d-b36e-74683d030f96"
       },
       {
         "id": "fts-098200-2026",
@@ -8425,6 +8428,45 @@
         "addedBuild": "2026-11-27T18:10:14.975Z-7b67b0f5-20e0-4e55-92fb-09512e378393",
         "demo": false,
         "updatedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8"
+      },
+      {
+        "id": "cf-7e327ed7-0e06-49db-b197-a2a46073f209-923335",
+        "title": "Procurement of Individual First Aid Kits and Pre-Hospital Emergency Medical Supplies",
+        "authority": "Chemonics International, Inc.",
+        "category": "First aid",
+        "source": "Contracts Finder",
+        "noticeId": "7e327ed7-0e06-49db-b197-a2a46073f209-923335",
+        "published": "2026-12-03",
+        "deadline": "2026-12-11",
+        "value": 1,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office. As part of its project activities, PFRU-2 is seeking an organization to supply the Individual First Aid Kits and Pre-Hospital Emergency Medical Supplies. Please note the following important tender provisions: • the deadline for submitting proposals is December 11, 2026, at 15:00 Kyiv time; • all questions regarding the tender conditions must be submitted no later than December 04, 2026, at 18:00 Kyiv time; • Price proposals must be submitted either in Ukrainian or English; • All tender-related communication must be conducted exclusively in writing via email at pfruprocurement@chemonics.com; • The PFRU-2 project is exempt from taxes, fees, and VAT in the partner country. Therefore, PFRU-2 will make payments for services excluding VAT; • Email for submitting proposals: pfruprocurement@chemonics.com; • When sending proposals or inquiries via email, it is mandatory to include the tender number PFRU2-2025-869 in the email subject line. Proposal Submission Instructions: ITT_PFRU2-2025-869 - review the tender conditions; Volume 3_Terms of Reference - complete the document  sign the original scan/convert to PDF and sign electronically  submit the completed Excel file and the signed document as part of the proposal. Annex 1 - complete either the English or Ukrainian version and sign the original and scan/convert to PDF and sign electronically and include it in the proposal submission. Registration documents that follow the laws of your country must be part of the proposal.",
+        "tenderSummary": "Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office. As part of its project activities, PFRU-2 is seeking an organization to supply the Individual First Aid Kits and Pre-Hospital Emergency Medical Supplies. Please note the following important tender provisions: • the deadline for submitting proposals is December 11, 2026, at 15:00 Kyiv time; • all questions regarding the tender conditions must be submitted no later than December 04, 2026, at 18:00 Kyiv time; • Price proposals must be submitted either in Ukrainian or English; • All tender-related communication must be conducted exclusively in writing via email at pfruprocurement@chemonics.com; • The PFRU-2 project is exempt from taxes, fees, and VAT in the partner country. Therefore, PFRU-2 will make payments for services excluding VAT; • Email for submitting proposals: pfruprocurement@chemonics.com; • When sending proposals or inquiries via email, it is mandatory to include the tender number PFRU2-2025-869 in the email subject line. Proposal Submission Instructions: ITT_PFRU2-2025-869 - review the tender conditions; Volume 3_Terms of Reference - complete the document  sign the original scan/convert to PDF and sign electronically  submit the completed Excel file and the signed document as part of the proposal. Annex 1 - complete either the English or Ukrainian version and sign the original and scan/convert to PDF and sign electronically and include it in the proposal submission. Registration documents that follow the laws of your country must be part of the proposal.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "2027-01-10 to 2028-01-11",
+        "url": "https://www.contractsfinder.service.gov.uk/Notice/7e327ed7-0e06-49db-b197-a2a46073f209",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "33140000",
+        "matchedKeywords": [
+          "first aid"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-04T16:58:28.043Z-ec89e24f-25b8-496d-b36e-74683d030f96",
+        "demo": false
       },
       {
         "id": "fts-108812-2026",
@@ -13144,42 +13186,44 @@
         "demo": false
       }
     ],
-    "lastPartialUpdate": "2026-12-03T10:12:28.482Z"
+    "lastPartialUpdate": "2026-12-04T16:58:28.043Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5",
-    "attemptedAt": "2026-12-03T10:12:28.482Z",
-    "ok": true,
-    "status": "healthy",
-    "degraded": false,
+    "attemptId": "2026-12-04T16:58:28.043Z-ec89e24f-25b8-496d-b36e-74683d030f96",
+    "attemptedAt": "2026-12-04T16:58:28.043Z",
+    "ok": false,
+    "status": "degraded",
+    "degraded": true,
     "lastSuccessfulUpdate": "2026-12-03T10:12:28.482Z",
-    "retrievedCount": 18,
-    "totalCount": 324,
-    "sourceFailures": [],
+    "retrievedCount": 2,
+    "totalCount": 325,
+    "sourceFailures": [
+      "FTS: FTS: request failed after retries"
+    ],
     "sourceState": {
       "FTS": {
         "watermark": "2026-12-03T10:12:28.482Z",
         "lastSuccessfulUpdate": "2026-12-03T10:12:28.482Z",
-        "lastAttemptAt": "2026-12-03T10:12:28.482Z",
-        "ok": true,
-        "error": null,
+        "lastAttemptAt": "2026-12-04T16:58:28.043Z",
+        "ok": false,
+        "error": "FTS: request failed after retries",
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-01T05:45:27.500Z",
-          "to": "2026-12-03T10:12:28.482Z"
+          "from": "2026-12-02T10:12:28.482Z",
+          "to": "2026-12-04T16:58:28.043Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-12-03T10:12:28.482Z",
-        "lastSuccessfulUpdate": "2026-12-03T10:12:28.482Z",
-        "lastAttemptAt": "2026-12-03T10:12:28.482Z",
+        "watermark": "2026-12-04T16:58:28.043Z",
+        "lastSuccessfulUpdate": "2026-12-04T16:58:28.043Z",
+        "lastAttemptAt": "2026-12-04T16:58:28.043Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-01T05:45:27.500Z",
-          "to": "2026-12-03T10:12:28.482Z"
+          "from": "2026-12-02T10:12:28.482Z",
+          "to": "2026-12-04T16:58:28.043Z"
         }
       }
     }
