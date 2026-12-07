@@ -2,47 +2,45 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-12-03T10:12:28.482Z",
-      "lastSuccessfulUpdate": "2026-12-03T10:12:28.482Z",
-      "lastAttemptAt": "2026-12-04T16:58:28.043Z",
-      "ok": false,
-      "error": "FTS: request failed after retries",
-      "retryNotBefore": null,
-      "interval": {
-        "from": "2026-12-02T10:12:28.482Z",
-        "to": "2026-12-04T16:58:28.043Z"
-      }
-    },
-    "Contracts Finder": {
-      "watermark": "2026-12-04T16:58:28.043Z",
-      "lastSuccessfulUpdate": "2026-12-04T16:58:28.043Z",
-      "lastAttemptAt": "2026-12-04T16:58:28.043Z",
+      "watermark": "2026-12-07T21:50:37.371Z",
+      "lastSuccessfulUpdate": "2026-12-07T21:50:37.371Z",
+      "lastAttemptAt": "2026-12-07T21:50:37.371Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
         "from": "2026-12-02T10:12:28.482Z",
-        "to": "2026-12-04T16:58:28.043Z"
+        "to": "2026-12-07T21:50:37.371Z"
+      }
+    },
+    "Contracts Finder": {
+      "watermark": "2026-12-07T21:50:37.371Z",
+      "lastSuccessfulUpdate": "2026-12-07T21:50:37.371Z",
+      "lastAttemptAt": "2026-12-07T21:50:37.371Z",
+      "ok": true,
+      "error": null,
+      "retryNotBefore": null,
+      "interval": {
+        "from": "2026-12-03T16:58:28.043Z",
+        "to": "2026-12-07T21:50:37.371Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-04T16:58:28.043Z-ec89e24f-25b8-496d-b36e-74683d030f96",
-    "lastSuccessfulUpdate": "2026-12-03T10:12:28.482Z",
+    "buildId": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+    "lastSuccessfulUpdate": "2026-12-07T21:50:37.371Z",
     "interval": {
       "from": "2026-12-02T10:12:28.482Z",
-      "to": "2026-12-04T16:58:28.043Z"
+      "to": "2026-12-07T21:50:37.371Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
-    "retrievedCount": 2,
-    "totalCount": 325,
-    "sourceFailures": [
-      "FTS: FTS: request failed after retries"
-    ],
+    "retrievedCount": 37,
+    "totalCount": 356,
+    "sourceFailures": [],
     "records": [
       {
         "id": "cf-65d37d59-0e16-40da-8764-dd1730188075-922860",
@@ -83,6 +81,45 @@
         "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
         "demo": false,
         "updatedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d"
+      },
+      {
+        "id": "cf-de882fa4-bbff-489c-9c3d-07b2e1a61469-923792",
+        "title": "Refurbishment of Nunnery Square Supertram Depot - Stage 1",
+        "authority": "SOUTH YORKSHIRE MAYORAL COMBINED AUTHORITY",
+        "category": "Learning & development",
+        "source": "Contracts Finder",
+        "noticeId": "de882fa4-bbff-489c-9c3d-07b2e1a61469-923792",
+        "published": "2026-12-07",
+        "deadline": "2026-07-02",
+        "value": 14954792.75,
+        "currency": "GBP",
+        "stage": "Recently closed",
+        "scores": [
+          8,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "SYMCA are seeking a suitably experienced contractor to carry out the stage 1 refurbishment of the Supertram depot at Nunnery Square, Sheffield S9 3LS. The aim of this procurement is to achieve the following objectives: - To appoint an experienced single contractor via a two-stage design and build award to the requirements set out in the performance specification. - The single contractor will be responsible for the supply and installation of all specialist plant and equipment. The proposed modifications which form the specification include; - Extension of, or provision of, a plant room that houses the Wash Plant equipment. - Relocation and renewal of the Wash Plant including associated civil works. - Relocation and renewal of the Sand Plant and associated equipment and civil works. - Installation of a wheel measurement device. - Replacement and Installation of a new underfloor wheel lathe and associated civil works. - Reconfiguration and refurbishment of the internal office and welfare portion of the Maintenance Workshop Building to modern regulations and to achieve an extended design life of an additional 30 years. - Upgrading of the existing Maintenance Workshop Building roof cladding to improve building energy efficiency. - Replacement of all mechanical, electrical and plumbing (MEP) services within the Maintenance Workshop Building. - New Workforce Protection System / Depot Protection System. The depot will remain in operation throughout the construction phase. Design solutions should look for solutions to minimise disruption and facilitate appropriate phasing and implementation strategies to provide for the continued operation of the depot. This is a further competition via YPO Civil Engineering Works and Services DPS, Reference 1154 - Category 2. 2 stage Design and Build - stage 1 awarded, option to extend into works programme for an estimated 12 months programme.",
+        "tenderSummary": "SYMCA are seeking a suitably experienced contractor to carry out the stage 1 refurbishment of the Supertram depot at Nunnery Square, Sheffield S9 3LS. The aim of this procurement is to achieve the following objectives: - To appoint an experienced single contractor via a two-stage design and build award to the requirements set out in the performance specification. - The single contractor will be responsible for the supply and installation of all specialist plant and equipment. The proposed modifications which form the specification include; - Extension of, or provision of, a plant room that houses the Wash Plant equipment. - Relocation and renewal of the Wash Plant including associated civil works. - Relocation and renewal of the Sand Plant and associated equipment and civil works. - Installation of a wheel measurement device. - Replacement and Installation of a new underfloor wheel lathe and associated civil works. - Reconfiguration and refurbishment of the internal office and welfare portion of the Maintenance Workshop Building to modern regulations and to achieve an extended design life of an additional 30 years. - Upgrading of the existing Maintenance Workshop Building roof cladding to improve building energy efficiency. - Replacement of all mechanical, electrical and plumbing (MEP) services within the Maintenance Workshop Building. - New Workforce Protection System / Depot Protection System. The depot will remain in operation throughout the construction phase. Design solutions should look for solutions to minimise disruption and facilitate appropriate phasing and implementation strategies to provide for the continued operation of the depot. This is a further competition via YPO Civil Engineering Works and Services DPS, Reference 1154 - Category 2. 2 stage Design and Build - stage 1 awarded, option to extend into works programme for an estimated 12 months programme.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "2026-11-19 to 2027-05-20",
+        "url": "https://www.contractsfinder.service.gov.uk/Notice/de882fa4-bbff-489c-9c3d-07b2e1a61469",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "Yorkshire and the Humber",
+        "cpv": "45200000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
       },
       {
         "id": "cf-0517bf68-0a3f-4e09-8353-3a6e97560ef9-920373",
@@ -7490,6 +7527,46 @@
           "80000000"
         ],
         "addedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5",
+        "demo": false,
+        "updatedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160"
+      },
+      {
+        "id": "fts-115392-2026",
+        "title": "Skills Celebrations Sponsorship Services",
+        "authority": "Department for Work & Pensions",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "115392-2026",
+        "published": "2026-12-07",
+        "deadline": "2026-12-08",
+        "value": 300000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "The Department for Work and Pensions is seeking a Supplier to provide sponsorship acquisition, Sponsor relationship management, Ticket Sales support and associated financial, reporting and administrative services for the Skills Celebrations programme. The programme comprises the National Apprenticeship and Skills Awards, Top Apprenticeship Employers and the Apprenticeship Ambassadors Network annual conference. The Supplier will be required to develop and deliver a sponsorship strategy, identify and secure suitable Sponsors, negotiate and administer Sponsorship Agreements, manage Sponsor rights and relationships, support relevant events and Ticket Sales, maintain accurate financial and performance records and work collaboratively with DWP and its other Delivery Suppliers. The Contract will have an initial term of two years, covering the 2027 and 2028 Awards Cycles, with the option for one or more extensions up to a maximum aggregate period of 12 months. The intended Contract Start Date is 1 January 2027.",
+        "tenderSummary": "The Department for Work and Pensions is seeking a Supplier to provide sponsorship acquisition, Sponsor relationship management, Ticket Sales support and associated financial, reporting and administrative services for the Skills Celebrations programme. The programme comprises the National Apprenticeship and Skills Awards, Top Apprenticeship Employers and the Apprenticeship Ambassadors Network annual conference. The Supplier will be required to develop and deliver a sponsorship strategy, identify and secure suitable Sponsors, negotiate and administer Sponsorship Agreements, manage Sponsor rights and relationships, support relevant events and Ticket Sales, maintain accurate financial and performance records and work collaboratively with DWP and its other Delivery Suppliers. The Contract will have an initial term of two years, covering the 2027 and 2028 Awards Cycles, with the option for one or more extensions up to a maximum aggregate period of 12 months. The intended Contract Start Date is 1 January 2027.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/115392-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKC, UKD, UKE, UKF, UKG, UKH, UKI, UKJ, UKK",
+        "cpv": "79952000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
         "demo": false
       },
       {
@@ -8466,6 +8543,45 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-04T16:58:28.043Z-ec89e24f-25b8-496d-b36e-74683d030f96",
+        "demo": false
+      },
+      {
+        "id": "cf-7e327ed7-0e06-49db-b197-a2a46073f209-923562",
+        "title": "Procurement of Individual First Aid Kits and Pre-Hospital Emergency Medical Supplies",
+        "authority": "Chemonics International, Inc.",
+        "category": "First aid",
+        "source": "Contracts Finder",
+        "noticeId": "7e327ed7-0e06-49db-b197-a2a46073f209-923562",
+        "published": "2026-12-07",
+        "deadline": "2026-12-11",
+        "value": 1,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office. As part of its project activities, PFRU-2 is seeking an organization to supply the Individual First Aid Kits and Pre-Hospital Emergency Medical Supplies. Please note the following important tender provisions: • the deadline for submitting proposals is December 11, 2026, at 15:00 Kyiv time; • all questions regarding the tender conditions must be submitted no later than December 04, 2026, at 18:00 Kyiv time; • Price proposals must be submitted either in Ukrainian or English; • All tender-related communication must be conducted exclusively in writing via email at pfruprocurement@chemonics.com; • The PFRU-2 project is exempt from taxes, fees, and VAT in the partner country. Therefore, PFRU-2 will make payments for services excluding VAT; • Email for submitting proposals: pfruprocurement@chemonics.com; • When sending proposals or inquiries via email, it is mandatory to include the tender number PFRU2-2025-869 in the email subject line. Proposal Submission Instructions: ITT_PFRU2-2025-869 - review the tender conditions; Volume 3_Terms of Reference - complete the document  sign the original scan/convert to PDF and sign electronically  submit the completed Excel file and the signed document as part of the proposal. Annex 1 - complete either the English or Ukrainian version and sign the original and scan/convert to PDF and sign electronically and include it in the proposal submission. Registration documents that follow the laws of your country must be part of the proposal.",
+        "tenderSummary": "Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office. As part of its project activities, PFRU-2 is seeking an organization to supply the Individual First Aid Kits and Pre-Hospital Emergency Medical Supplies. Please note the following important tender provisions: • the deadline for submitting proposals is December 11, 2026, at 15:00 Kyiv time; • all questions regarding the tender conditions must be submitted no later than December 04, 2026, at 18:00 Kyiv time; • Price proposals must be submitted either in Ukrainian or English; • All tender-related communication must be conducted exclusively in writing via email at pfruprocurement@chemonics.com; • The PFRU-2 project is exempt from taxes, fees, and VAT in the partner country. Therefore, PFRU-2 will make payments for services excluding VAT; • Email for submitting proposals: pfruprocurement@chemonics.com; • When sending proposals or inquiries via email, it is mandatory to include the tender number PFRU2-2025-869 in the email subject line. Proposal Submission Instructions: ITT_PFRU2-2025-869 - review the tender conditions; Volume 3_Terms of Reference - complete the document  sign the original scan/convert to PDF and sign electronically  submit the completed Excel file and the signed document as part of the proposal. Annex 1 - complete either the English or Ukrainian version and sign the original and scan/convert to PDF and sign electronically and include it in the proposal submission. Registration documents that follow the laws of your country must be part of the proposal.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "2027-01-10 to 2028-01-11",
+        "url": "https://www.contractsfinder.service.gov.uk/Notice/7e327ed7-0e06-49db-b197-a2a46073f209",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "33140000",
+        "matchedKeywords": [
+          "first aid"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
         "demo": false
       },
       {
@@ -10147,6 +10263,164 @@
         "updatedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d"
       },
       {
+        "id": "fts-115347-2026",
+        "title": "Defence Munitions – Resource and Initiative Training",
+        "authority": "Defence Equipment and Support",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "115347-2026",
+        "published": "2026-12-04",
+        "deadline": "2026-12-18",
+        "value": 38000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          14,
+          10,
+          14,
+          0
+        ],
+        "description": "Resource & Initiative Training, for Defence Munitions Team. Below Threshold Procurement. NAD Group, MOD",
+        "tenderSummary": "Resource & Initiative Training, for Defence Munitions Team. Below Threshold Procurement. NAD Group, MOD",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/115347-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "80500000, 79632000, 80511000",
+        "matchedKeywords": [],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000",
+          "80510000"
+        ],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-115324-2026",
+        "title": "LGA Local Government Reorganisation (LGR) Aggregation & Disaggregation Lessons Learned Programme",
+        "authority": "Improvement and Development Agency for Local Government (IDeA)",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "115324-2026",
+        "published": "2026-12-04",
+        "deadline": "2026-12-20",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "Local Government Reorganisation (LGR) represents the most significant change to council structures in decades, with the Government asking councils in two-tier areas and some neighbouring unitary authorities to create new unitary councils. While much of the focus to date has been on designing future governance and organisational structures, councils are now increasingly moving into implementation. A key challenge is managing the complex process of disaggregating existing services and assets from current organisations and aggregating them into new unitary authorities. This work covers a wide range of areas, including workforce arrangements, contracts, commissioning, systems, assets, liabilities, governance, services and data, all while maintaining continuity of service delivery. To support councils through this transition, the LGA has engaged with authorities, professional networks and subject matter experts to identify where practical assistance is most needed. Feedback has highlighted strong demand for implementation-focused learning and guidance, particularly from councils already undertaking aggregation and disaggregation work, as well as areas that have previously experienced local government reorganisation. The LGA is therefore seeking a provider to undertake a lessons learned review and develop practical resources that capture real-world experience, helping councils prepare for and successfully deliver complex implementation activity during the reorganisation process. The scope of this project is to research, analyse and capture lessons learned from aggregation and disaggregation activity associated with Local Government Reorganisation and develop practical guidance, tools, templates and case studies for councils.",
+        "tenderSummary": "Local Government Reorganisation (LGR) represents the most significant change to council structures in decades, with the Government asking councils in two-tier areas and some neighbouring unitary authorities to create new unitary councils. While much of the focus to date has been on designing future governance and organisational structures, councils are now increasingly moving into implementation. A key challenge is managing the complex process of disaggregating existing services and assets from current organisations and aggregating them into new unitary authorities. This work covers a wide range of areas, including workforce arrangements, contracts, commissioning, systems, assets, liabilities, governance, services and data, all while maintaining continuity of service delivery. To support councils through this transition, the LGA has engaged with authorities, professional networks and subject matter experts to identify where practical assistance is most needed. Feedback has highlighted strong demand for implementation-focused learning and guidance, particularly from councils already undertaking aggregation and disaggregation work, as well as areas that have previously experienced local government reorganisation. The LGA is therefore seeking a provider to undertake a lessons learned review and develop practical resources that capture real-world experience, helping councils prepare for and successfully deliver complex implementation activity during the reorganisation process. The scope of this project is to research, analyse and capture lessons learned from aggregation and disaggregation activity associated with Local Government Reorganisation and develop practical guidance, tools, templates and case studies for councils.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/115324-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "73300000, 73200000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-115322-2026",
+        "title": "LGA Local Government Reorganisation (LGR) Aggregation & Disaggregation Lessons Learned Programme",
+        "authority": "Improvement and Development Agency for Local Government (IDeA)",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "115322-2026",
+        "published": "2026-12-04",
+        "deadline": "2026-12-20",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "Local Government Reorganisation (LGR) represents the most significant change to council structures in decades, with the Government asking councils in two-tier areas and some neighbouring unitary authorities to create new unitary councils. While much of the focus to date has been on designing future governance and organisational structures, councils are now increasingly moving into implementation. A key challenge is managing the complex process of disaggregating existing services and assets from current organisations and aggregating them into new unitary authorities. This work covers a wide range of areas, including workforce arrangements, contracts, commissioning, systems, assets, liabilities, governance, services and data, all while maintaining continuity of service delivery. To support councils through this transition, the LGA has engaged with authorities, professional networks and subject matter experts to identify where practical assistance is most needed. Feedback has highlighted strong demand for implementation-focused learning and guidance, particularly from councils already undertaking aggregation and disaggregation work, as well as areas that have previously experienced local government reorganisation. The LGA is therefore seeking a provider to undertake a lessons learned review and develop practical resources that capture real-world experience, helping councils prepare for and successfully deliver complex implementation activity during the reorganisation process. The scope of this project is to research, analyse and capture lessons learned from aggregation and disaggregation activity associated with Local Government Reorganisation and develop practical guidance, tools, templates and case studies for councils.",
+        "tenderSummary": "Local Government Reorganisation (LGR) represents the most significant change to council structures in decades, with the Government asking councils in two-tier areas and some neighbouring unitary authorities to create new unitary councils. While much of the focus to date has been on designing future governance and organisational structures, councils are now increasingly moving into implementation. A key challenge is managing the complex process of disaggregating existing services and assets from current organisations and aggregating them into new unitary authorities. This work covers a wide range of areas, including workforce arrangements, contracts, commissioning, systems, assets, liabilities, governance, services and data, all while maintaining continuity of service delivery. To support councils through this transition, the LGA has engaged with authorities, professional networks and subject matter experts to identify where practical assistance is most needed. Feedback has highlighted strong demand for implementation-focused learning and guidance, particularly from councils already undertaking aggregation and disaggregation work, as well as areas that have previously experienced local government reorganisation. The LGA is therefore seeking a provider to undertake a lessons learned review and develop practical resources that capture real-world experience, helping councils prepare for and successfully deliver complex implementation activity during the reorganisation process. The scope of this project is to research, analyse and capture lessons learned from aggregation and disaggregation activity associated with Local Government Reorganisation and develop practical guidance, tools, templates and case studies for councils.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/115322-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "73300000, 73200000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-115321-2026",
+        "title": "LGA Local Government Reorganisation (LGR) Aggregation & Disaggregation Lessons Learned Programme",
+        "authority": "Improvement and Development Agency for Local Government (IDeA)",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "115321-2026",
+        "published": "2026-12-04",
+        "deadline": "2026-12-20",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "Local Government Reorganisation (LGR) represents the most significant change to council structures in decades, with the Government asking councils in two-tier areas and some neighbouring unitary authorities to create new unitary councils. While much of the focus to date has been on designing future governance and organisational structures, councils are now increasingly moving into implementation. A key challenge is managing the complex process of disaggregating existing services and assets from current organisations and aggregating them into new unitary authorities. This work covers a wide range of areas, including workforce arrangements, contracts, commissioning, systems, assets, liabilities, governance, services and data, all while maintaining continuity of service delivery. To support councils through this transition, the LGA has engaged with authorities, professional networks and subject matter experts to identify where practical assistance is most needed. Feedback has highlighted strong demand for implementation-focused learning and guidance, particularly from councils already undertaking aggregation and disaggregation work, as well as areas that have previously experienced local government reorganisation. The LGA is therefore seeking a provider to undertake a lessons learned review and develop practical resources that capture real-world experience, helping councils prepare for and successfully deliver complex implementation activity during the reorganisation process. The scope of this project is to research, analyse and capture lessons learned from aggregation and disaggregation activity associated with Local Government Reorganisation and develop practical guidance, tools, templates and case studies for councils.",
+        "tenderSummary": "Local Government Reorganisation (LGR) represents the most significant change to council structures in decades, with the Government asking councils in two-tier areas and some neighbouring unitary authorities to create new unitary councils. While much of the focus to date has been on designing future governance and organisational structures, councils are now increasingly moving into implementation. A key challenge is managing the complex process of disaggregating existing services and assets from current organisations and aggregating them into new unitary authorities. This work covers a wide range of areas, including workforce arrangements, contracts, commissioning, systems, assets, liabilities, governance, services and data, all while maintaining continuity of service delivery. To support councils through this transition, the LGA has engaged with authorities, professional networks and subject matter experts to identify where practical assistance is most needed. Feedback has highlighted strong demand for implementation-focused learning and guidance, particularly from councils already undertaking aggregation and disaggregation work, as well as areas that have previously experienced local government reorganisation. The LGA is therefore seeking a provider to undertake a lessons learned review and develop practical resources that capture real-world experience, helping councils prepare for and successfully deliver complex implementation activity during the reorganisation process. The scope of this project is to research, analyse and capture lessons learned from aggregation and disaggregation activity associated with Local Government Reorganisation and develop practical guidance, tools, templates and case studies for councils.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/115321-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "73300000, 73200000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
         "id": "fts-105109-2026",
         "title": "Shropshire 0-25 Public Health Nursing Service (PHNS)",
         "authority": "Shropshire Council",
@@ -11133,7 +11407,8 @@
           "80510000"
         ],
         "addedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160"
       },
       {
         "id": "fts-114316-2026",
@@ -11174,6 +11449,204 @@
           "80510000"
         ],
         "addedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5",
+        "demo": false,
+        "updatedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160"
+      },
+      {
+        "id": "fts-115784-2026",
+        "title": "T26-182BUS Development and Delivery of a Science Pathway Programme for DSLMP",
+        "authority": "Derry City and Strabane District Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "115784-2026",
+        "published": "2026-12-07",
+        "deadline": "2027-01-04",
+        "value": 26000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "This is an invitation to tender for the development and delivery of a Science Pathway Programme on behalf of Derry City and Strabane District Council's Labour Market Partnership, hereby known as DSLMP. The 2026/27 DSLMP Action Plan strives to improve employability outcomes and / or labour market conditions locally. DSLMP are seeking tenders from organisations who have the required experience, expertise, and qualifications in delivering and managing employment academies / programmes within the science or similar industry. Insufficient work experience, lack of core skills, localised skills gaps and high levels of deprivation within the Derry City and Strabane District Council area are just some of the issues evidencing the need for interventions. To address the undersupply of qualified labour it has become necessary for employers to align current talent with workplace needs i.e. upskilling residents to match current vacancies. NI Water are seeking to upskill residents of Derry City and Strabane District Council through a Science Pathway Programme to enable them to enter employment in a role which would normally require a degree level qualification. Your submission must be submitted via eTendersNI, via this CFT. No other method of submissions will be accepted. Please refer to the CfT documents for further detail.",
+        "tenderSummary": "This is an invitation to tender for the development and delivery of a Science Pathway Programme on behalf of Derry City and Strabane District Council's Labour Market Partnership, hereby known as DSLMP. The 2026/27 DSLMP Action Plan strives to improve employability outcomes and / or labour market conditions locally. DSLMP are seeking tenders from organisations who have the required experience, expertise, and qualifications in delivering and managing employment academies / programmes within the science or similar industry. Insufficient work experience, lack of core skills, localised skills gaps and high levels of deprivation within the Derry City and Strabane District Council area are just some of the issues evidencing the need for interventions. To address the undersupply of qualified labour it has become necessary for employers to align current talent with workplace needs i.e. upskilling residents to match current vacancies. NI Water are seeking to upskill residents of Derry City and Strabane District Council through a Science Pathway Programme to enable them to enter employment in a role which would normally require a degree level qualification. Your submission must be submitted via eTendersNI, via this CFT. No other method of submissions will be accepted. Please refer to the CfT documents for further detail.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/115784-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKN0A",
+        "cpv": "80000000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [
+          "80000000"
+        ],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-115614-2026",
+        "title": "PRJ_31056 Void Repairs Procurement",
+        "authority": "Westminster City Council",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "115614-2026",
+        "published": "2026-12-07",
+        "deadline": "2027-01-04",
+        "value": 95000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "Westminster City Council is seeking a suitably qualified and experienced contractor to provide responsive void property repairs, security and clearance services across its corporate property portfolio in Westminster. Services will include lawful support for the removal of unauthorised occupants, emergency property securing, temporary fencing and hoarding, waste and debris clearance, minor repairs, cleaning and reinstatement works. The contract will operate on a call-off basis, with individual work orders issued as requirements arise. The initial contract duration is 12 months, with a maximum aggregate value of £95,000 excluding VAT. The contractor must provide emergency and urgent response capabilities and comply with applicable health and safety, safeguarding and waste-disposal requirements.",
+        "tenderSummary": "Westminster City Council is seeking a suitably qualified and experienced contractor to provide responsive void property repairs, security and clearance services across its corporate property portfolio in Westminster. Services will include lawful support for the removal of unauthorised occupants, emergency property securing, temporary fencing and hoarding, waste and debris clearance, minor repairs, cleaning and reinstatement works. The contract will operate on a call-off basis, with individual work orders issued as requirements arise. The initial contract duration is 12 months, with a maximum aggregate value of £95,000 excluding VAT. The contractor must provide emergency and urgent response capabilities and comply with applicable health and safety, safeguarding and waste-disposal requirements.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/115614-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKI",
+        "cpv": "70332000",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-115311-2026",
+        "title": "Unlocking Social Value for Digital Inclusion: Research and Practical Guidance for English Councils",
+        "authority": "Improvement and Development Agency for Local Government (IDeA)",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "115311-2026",
+        "published": "2026-12-04",
+        "deadline": "2027-01-04",
+        "value": 37500,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "Digital inclusion (DI) is a cross cutting enabler for outcomes in health, skills and employment, poverty alleviation, housing, and access to digital first public services. National ambitions for digital integration, growth and transformation depend on councils having the capacity and capability to deliver inclusive digital approaches. Councils are well placed to convene local systems and lead coordinated action due to their strategic community and place-shaping role, statutory responsibilities, local partnerships, and their role as a commissioner of local services. The LGA has previously published a paper exploring local government and digital inclusion. The LGA seeks a supplier to: • research the extent to which, and how, councils are currently using social value commitments to further DI; and • produce a practical support resource to help authorities make stronger connections between DI, procurement, equalities, commissioning and service delivery.",
+        "tenderSummary": "Digital inclusion (DI) is a cross cutting enabler for outcomes in health, skills and employment, poverty alleviation, housing, and access to digital first public services. National ambitions for digital integration, growth and transformation depend on councils having the capacity and capability to deliver inclusive digital approaches. Councils are well placed to convene local systems and lead coordinated action due to their strategic community and place-shaping role, statutory responsibilities, local partnerships, and their role as a commissioner of local services. The LGA has previously published a paper exploring local government and digital inclusion. The LGA seeks a supplier to: • research the extent to which, and how, councils are currently using social value commitments to further DI; and • produce a practical support resource to help authorities make stronger connections between DI, procurement, equalities, commissioning and service delivery.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-26953",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "73000000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-115279-2026",
+        "title": "Unlocking Social Value for Digital Inclusion: Research and Practical Guidance for English Councils",
+        "authority": "Improvement and Development Agency for Local Government (IDeA)",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "115279-2026",
+        "published": "2026-12-04",
+        "deadline": "2027-01-04",
+        "value": 37500,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "Digital inclusion (DI) is a cross cutting enabler for outcomes in health, skills and employment, poverty alleviation, housing, and access to digital first public services. National ambitions for digital integration, growth and transformation depend on councils having the capacity and capability to deliver inclusive digital approaches. Councils are well placed to convene local systems and lead coordinated action due to their strategic community and place-shaping role, statutory responsibilities, local partnerships, and their role as a commissioner of local services. The LGA has previously published a paper exploring local government and digital inclusion. The LGA seeks a supplier to: • research the extent to which, and how, councils are currently using social value commitments to further DI; and • produce a practical support resource to help authorities make stronger connections between DI, procurement, equalities, commissioning and service delivery.",
+        "tenderSummary": "Digital inclusion (DI) is a cross cutting enabler for outcomes in health, skills and employment, poverty alleviation, housing, and access to digital first public services. National ambitions for digital integration, growth and transformation depend on councils having the capacity and capability to deliver inclusive digital approaches. Councils are well placed to convene local systems and lead coordinated action due to their strategic community and place-shaping role, statutory responsibilities, local partnerships, and their role as a commissioner of local services. The LGA has previously published a paper exploring local government and digital inclusion. The LGA seeks a supplier to: • research the extent to which, and how, councils are currently using social value commitments to further DI; and • produce a practical support resource to help authorities make stronger connections between DI, procurement, equalities, commissioning and service delivery.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-26950",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "73000000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-114496-2026",
+        "title": "Provision of Speech and Language Therapy (SaLT) Service",
+        "authority": "Manchester City Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "114496-2026",
+        "published": "2026-12-03",
+        "deadline": "2027-01-04",
+        "value": 6320064,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "The Council is using the e-business portal known as the Chest. Applicants will need to register their details at the following link www.the-chest.org.uk . Once registered, applicants will be emailed a log-in and password which will allow them to gain access to the documentation relating to this opportunity. Manchester City Council is seeking to appoint a suitably qualified and experienced provider to deliver an integrated, city-wide Speech and Language Therapy (SaLT) Service for children and young people in Manchester. The service will provide a coordinated, evidence-based approach to improving speech, language and communication outcomes through universal, targeted and specialist provision, with a particular focus on early identification, prevention and early intervention. The service will support children and young people across education and community settings and will work with families and the wider children's workforce to strengthen capacity to identify and respond to speech, language and communication needs. The service will bring together four key delivery areas: Early Help, Education, Community Outreach Services and Youth Justice, delivered through a single coordinated service model. Provision will include workforce training and development, advice and consultation, communication-friendly approaches, targeted and specialist interventions, support for the Flying Start programme and Experts at Hand offer, and appropriate assessment and direct Speech and Language Therapy support. The service will work collaboratively with education, health, SEND, social care, Youth Justice, Best Start Family Hubs and other partner services to provide clear and accessible pathways and improve outcomes for children, young people and families across Manchester. The proposed contract period is 1 April 2027 to 31 March 2029, with an option to extend for a further 24 months.",
+        "tenderSummary": "The Council is using the e-business portal known as the Chest. Applicants will need to register their details at the following link www.the-chest.org.uk . Once registered, applicants will be emailed a log-in and password which will allow them to gain access to the documentation relating to this opportunity. Manchester City Council is seeking to appoint a suitably qualified and experienced provider to deliver an integrated, city-wide Speech and Language Therapy (SaLT) Service for children and young people in Manchester. The service will provide a coordinated, evidence-based approach to improving speech, language and communication outcomes through universal, targeted and specialist provision, with a particular focus on early identification, prevention and early intervention. The service will support children and young people across education and community settings and will work with families and the wider children's workforce to strengthen capacity to identify and respond to speech, language and communication needs. The service will bring together four key delivery areas: Early Help, Education, Community Outreach Services and Youth Justice, delivered through a single coordinated service model. Provision will include workforce training and development, advice and consultation, communication-friendly approaches, targeted and specialist interventions, support for the Flying Start programme and Experts at Hand offer, and appropriate assessment and direct Speech and Language Therapy support. The service will work collaboratively with education, health, SEND, social care, Youth Justice, Best Start Family Hubs and other partner services to provide clear and accessible pathways and improve outcomes for children, young people and families across Manchester. The proposed contract period is 1 April 2027 to 31 March 2029, with an option to extend for a further 24 months.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://procontract.due-north.com/Procurer/Advert/AdvertSummary?projectId=72741733-77ee-f111-8142-6045bdf14b1f&projectStepId=f5a30452-77ee-f111-8142-6045bdf14b1f",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKD3",
+        "cpv": "85140000, 85323000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
         "demo": false
       },
       {
@@ -11340,6 +11813,48 @@
         "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
         "demo": false,
         "updatedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d"
+      },
+      {
+        "id": "fts-114673-2026",
+        "title": "Apprenticeship Training Providers",
+        "authority": "Trafford Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "114673-2026",
+        "published": "2026-12-03",
+        "deadline": "2027-01-05",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "Trafford Council is seeking to appoint apprenticeship training providers across a number of lots to deliver apprenticeship programmes for Trafford Council employees and employees of Trafford schools. The lots cover Digital and Data, Social Care, Management & Leadership Apprenticeships and Social Work and Teaching and Schools apprenticeship provision. The Council anticipates significant apprenticeship levy expenditure in these areas over the coming years due to forecast learner volumes and the value of the apprenticeship standards required. The contract will enable access to high-quality apprenticeship training and support workforce development objectives across the Council and Trafford schools.",
+        "tenderSummary": "Trafford Council is seeking to appoint apprenticeship training providers across a number of lots to deliver apprenticeship programmes for Trafford Council employees and employees of Trafford schools. The lots cover Digital and Data, Social Care, Management & Leadership Apprenticeships and Social Work and Teaching and Schools apprenticeship provision. The Council anticipates significant apprenticeship levy expenditure in these areas over the coming years due to forecast learner volumes and the value of the apprenticeship standards required. The contract will enable access to high-quality apprenticeship training and support workforce development objectives across the Council and Trafford schools.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/114673-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKD3",
+        "cpv": "80530000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000"
+        ],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
       },
       {
         "id": "fts-106845-2026",
@@ -11948,6 +12463,162 @@
         "updatedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5"
       },
       {
+        "id": "fts-115251-2026",
+        "title": "Commercial Advertising, Sponsorship and Income Generation Delivery Partner",
+        "authority": "West Northamptonshire Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "115251-2026",
+        "published": "2026-12-04",
+        "deadline": "2027-01-08",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "West Northamptonshire Council is seeking to appoint an experienced commercial advertising, sponsorship and income generation consultant or Delivery Partner to support the Council in developing, procuring and implementing new income-generating opportunities from its assets, communications channels, services, programmes and public realm. The Council requires a specialist Commercial Advertising, Sponsorship and Income Generation Partner to provide expert commercial advice, market intelligence, business case development, procurement support and implementation advice to maximise sustainable income from Council assets and activities. The appointed partner will provide specialist expertise and delivery support to Council officers but will not act as the programme owner, decision-maker or contracting authority. The Council will retain responsibility for governance, procurement decisions, approvals, legal arrangements, planning matters, policy decisions and ongoing ownership of commercial contracts. The appointed partner will identify and develop commercial opportunities, working collaboratively with Council officers to prioritise initiatives, support the delivery of approved projects, and build the Council’s internal knowledge, skills and capabilities throughout the contract term.",
+        "tenderSummary": "West Northamptonshire Council is seeking to appoint an experienced commercial advertising, sponsorship and income generation consultant or Delivery Partner to support the Council in developing, procuring and implementing new income-generating opportunities from its assets, communications channels, services, programmes and public realm. The Council requires a specialist Commercial Advertising, Sponsorship and Income Generation Partner to provide expert commercial advice, market intelligence, business case development, procurement support and implementation advice to maximise sustainable income from Council assets and activities. The appointed partner will provide specialist expertise and delivery support to Council officers but will not act as the programme owner, decision-maker or contracting authority. The Council will retain responsibility for governance, procurement decisions, approvals, legal arrangements, planning matters, policy decisions and ongoing ownership of commercial contracts. The appointed partner will identify and develop commercial opportunities, working collaboratively with Council officers to prioritise initiatives, support the delivery of approved projects, and build the Council’s internal knowledge, skills and capabilities throughout the contract term.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://supplier.in-tend.co.uk/wnc/home",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "79340000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-115248-2026",
+        "title": "Commercial Advertising, Sponsorship and Income Generation Delivery Partner",
+        "authority": "West Northamptonshire Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "115248-2026",
+        "published": "2026-12-04",
+        "deadline": "2027-01-08",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "West Northamptonshire Council is seeking to appoint an experienced commercial advertising, sponsorship and income generation consultant or Delivery Partner to support the Council in developing, procuring and implementing new income-generating opportunities from its assets, communications channels, services, programmes and public realm. The Council requires a specialist Commercial Advertising, Sponsorship and Income Generation Partner to provide expert commercial advice, market intelligence, business case development, procurement support and implementation advice to maximise sustainable income from Council assets and activities. The appointed partner will provide specialist expertise and delivery support to Council officers but will not act as the programme owner, decision-maker or contracting authority. The Council will retain responsibility for governance, procurement decisions, approvals, legal arrangements, planning matters, policy decisions and ongoing ownership of commercial contracts. The appointed partner will identify and develop commercial opportunities, working collaboratively with Council officers to prioritise initiatives, support the delivery of approved projects, and build the Council’s internal knowledge, skills and capabilities throughout the contract term.",
+        "tenderSummary": "West Northamptonshire Council is seeking to appoint an experienced commercial advertising, sponsorship and income generation consultant or Delivery Partner to support the Council in developing, procuring and implementing new income-generating opportunities from its assets, communications channels, services, programmes and public realm. The Council requires a specialist Commercial Advertising, Sponsorship and Income Generation Partner to provide expert commercial advice, market intelligence, business case development, procurement support and implementation advice to maximise sustainable income from Council assets and activities. The appointed partner will provide specialist expertise and delivery support to Council officers but will not act as the programme owner, decision-maker or contracting authority. The Council will retain responsibility for governance, procurement decisions, approvals, legal arrangements, planning matters, policy decisions and ongoing ownership of commercial contracts. The appointed partner will identify and develop commercial opportunities, working collaboratively with Council officers to prioritise initiatives, support the delivery of approved projects, and build the Council’s internal knowledge, skills and capabilities throughout the contract term.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://supplier.in-tend.co.uk/wnc/home",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "79340000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-114655-2026",
+        "title": "Camelford Accessible Play Project",
+        "authority": "Camelford Town Council",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "114655-2026",
+        "published": "2026-12-03",
+        "deadline": "2027-01-08",
+        "value": 115000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "Camelford Accessible Play Project - Supply, Installation and Improvement of Inclusive Play Facilities at Enfield Park, Camelford, Cornwall Camelford Town Council is seeking to procure the supply, delivery, installation and associated construction works required to upgrade and enhance the existing play facilities at Enfield Park, Camelford, Cornwall, PL32 9PB. The project aims to create a modern, safe, fully accessible and inclusive play area suitable for children of different ages and abilities, responding to increased demand arising from recent housing developments within the town. The contract will include the design, supply, delivery and installation of a suitable range of modern, high-quality and inclusive play equipment. The contractor will be invited to propose an appropriate combination of play equipment, features and configurations that maximise play value, accessibility and inclusivity within the available site area and project budget. The proposed equipment should: - Provide a varied and stimulating play experience for children of different ages and abilities. - Incorporate inclusive and accessible play opportunities, including facilities suitable for wheelchair users and children with additional needs. - Offer a range of physical, sensory, social and imaginative play opportunities. - Encourage interaction and shared play between children with differing abilities. - Be robust, durable, low-maintenance and suitable for a public park environment. - Be designed and positioned to make effective use of the available space while maintaining appropriate safety clearances and accessible circulation routes. The Council welcomes alternative equipment proposals, innovative designs and different combinations of play features. Specific manufacturers, models or equipment types are not prescribed, and tenderers should demonstrate how their proposals will deliver the project's objectives and provide best value for money. All proposed equipment must be suitable for public play provision and comply with relevant playground safety standards and applicable regulations. In addition to the supply and installation of play equipment, the contractor will be required to undertake the associated site improvement and construction works, including: - Removal and appropriate disposal of existing play equipment. - Installation of the new play equipment, including all necessary foundations, fixings and associated installation works. - Removal and replacement of existing play area perimeter fencing, including associated gates. - Construction and installation of a new level, hard-surfaced footpath to provide accessible access to the play area. - Removal and replacement/upgrading of the existing play area flooring and safety surfacing. - All associated labour, materials, groundwork and finishing works necessary to complete the project. The contractor will be responsible for managing and coordinating the works, ensuring that all equipment and installations are suitable for public play provision, accessible and inclusive, and comply with relevant safety standards and applicable regulations. All works must be undertaken safely and efficiently, with appropriate consideration given to the continued operation of Enfield Park, public safety, site safeguarding and the protection of park users during the construction period. Estimated contract value: £115,000 (excluding VAT), comprising approximately £45,000 for play equipment and £70,000 for associated labour, materials and installation works. Location of delivery: Enfield Park, Camelford, Cornwall, PL32 9PB. Anticipated delivery programme: Works are expected to commence in March 2027, with completion and final handover anticipated by late May/early June 2027. The anticipated programme allows for an estimated 12-week lead-in period, followed by approximately 4-6 weeks for completion of the works. The contractor will be required to provide all equipment, materials, labour, transport, installation, project management and associated services necessary to deliver a complete, operational and safe inclusive play facility, ready for public use upon completion and formal handover to Camelford Town Council.",
+        "tenderSummary": "Camelford Accessible Play Project - Supply, Installation and Improvement of Inclusive Play Facilities at Enfield Park, Camelford, Cornwall Camelford Town Council is seeking to procure the supply, delivery, installation and associated construction works required to upgrade and enhance the existing play facilities at Enfield Park, Camelford, Cornwall, PL32 9PB. The project aims to create a modern, safe, fully accessible and inclusive play area suitable for children of different ages and abilities, responding to increased demand arising from recent housing developments within the town. The contract will include the design, supply, delivery and installation of a suitable range of modern, high-quality and inclusive play equipment. The contractor will be invited to propose an appropriate combination of play equipment, features and configurations that maximise play value, accessibility and inclusivity within the available site area and project budget. The proposed equipment should: - Provide a varied and stimulating play experience for children of different ages and abilities. - Incorporate inclusive and accessible play opportunities, including facilities suitable for wheelchair users and children with additional needs. - Offer a range of physical, sensory, social and imaginative play opportunities. - Encourage interaction and shared play between children with differing abilities. - Be robust, durable, low-maintenance and suitable for a public park environment. - Be designed and positioned to make effective use of the available space while maintaining appropriate safety clearances and accessible circulation routes. The Council welcomes alternative equipment proposals, innovative designs and different combinations of play features. Specific manufacturers, models or equipment types are not prescribed, and tenderers should demonstrate how their proposals will deliver the project's objectives and provide best value for money. All proposed equipment must be suitable for public play provision and comply with relevant playground safety standards and applicable regulations. In addition to the supply and installation of play equipment, the contractor will be required to undertake the associated site improvement and construction works, including: - Removal and appropriate disposal of existing play equipment. - Installation of the new play equipment, including all necessary foundations, fixings and associated installation works. - Removal and replacement of existing play area perimeter fencing, including associated gates. - Construction and installation of a new level, hard-surfaced footpath to provide accessible access to the play area. - Removal and replacement/upgrading of the existing play area flooring and safety surfacing. - All associated labour, materials, groundwork and finishing works necessary to complete the project. The contractor will be responsible for managing and coordinating the works, ensuring that all equipment and installations are suitable for public play provision, accessible and inclusive, and comply with relevant safety standards and applicable regulations. All works must be undertaken safely and efficiently, with appropriate consideration given to the continued operation of Enfield Park, public safety, site safeguarding and the protection of park users during the construction period. Estimated contract value: £115,000 (excluding VAT), comprising approximately £45,000 for play equipment and £70,000 for associated labour, materials and installation works. Location of delivery: Enfield Park, Camelford, Cornwall, PL32 9PB. Anticipated delivery programme: Works are expected to commence in March 2027, with completion and final handover anticipated by late May/early June 2027. The anticipated programme allows for an estimated 12-week lead-in period, followed by approximately 4-6 weeks for completion of the works. The contractor will be required to provide all equipment, materials, labour, transport, installation, project management and associated services necessary to deliver a complete, operational and safe inclusive play facility, ready for public use upon completion and formal handover to Camelford Town Council.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/114655-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKK3",
+        "cpv": "37535200, 43325000, 45112723",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-114519-2026",
+        "title": "Thematic Safeguarding Adult Review",
+        "authority": "South Tyneside Borough Council",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "114519-2026",
+        "published": "2026-12-03",
+        "deadline": "2027-01-08",
+        "value": 10000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "South Tyneside Safeguarding Adults Board is seeking an experienced Lead Independent Reviewer to undertake a four-case thematic Safeguarding Adult Review. The review will retain proportionate individual consideration of each adult while examining common professional, organisational and system conditions. Central question: Why do practitioners and services recognise self-neglect and increasing or cumulative risk, but not always translate that recognition into coordinated action, clear ownership, escalation and review? The review will consider cumulative risk, self-neglect, mental capacity, non-engagement, multi-agency coordination, professional accountability, statutory responsibilities and whether previous learning has influenced practice. It will connect with existing CARM, trauma-informed practice, Multiple Disadvantage, Team Around the Person, Mental Capacity Act and assurance work without duplicating these arrangements. Cost of the Thematic Safeguarding Adult Review is capped at £10,000 Net.",
+        "tenderSummary": "South Tyneside Safeguarding Adults Board is seeking an experienced Lead Independent Reviewer to undertake a four-case thematic Safeguarding Adult Review. The review will retain proportionate individual consideration of each adult while examining common professional, organisational and system conditions. Central question: Why do practitioners and services recognise self-neglect and increasing or cumulative risk, but not always translate that recognition into coordinated action, clear ownership, escalation and review? The review will consider cumulative risk, self-neglect, mental capacity, non-engagement, multi-agency coordination, professional accountability, statutory responsibilities and whether previous learning has influenced practice. It will connect with existing CARM, trauma-informed practice, Multiple Disadvantage, Team Around the Person, Mental Capacity Act and assurance work without duplicating these arrangements. Cost of the Thematic Safeguarding Adult Review is capped at £10,000 Net.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/114519-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKC22",
+        "cpv": "79000000, 85000000",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
         "id": "fts-102062-2026",
         "title": "Passive Fire Safety Remedial works",
         "authority": "Southern Housing",
@@ -12069,6 +12740,84 @@
         "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
         "demo": false,
         "updatedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5"
+      },
+      {
+        "id": "fts-115349-2026",
+        "title": "Design & Delivery of Suicide Prevention Measures at York Road, Leapale Road & Farnham Road MSCPs",
+        "authority": "Guildford Borough Council",
+        "category": "Mental health",
+        "source": "FTS",
+        "noticeId": "115349-2026",
+        "published": "2026-12-04",
+        "deadline": "2027-01-11",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "Guildford Borough Council is seeking to appoint a suitably qualified and experienced multi-disciplinary consultancy team to provide the professional services required to develop permanent suicide prevention measures across the Council's multi-storey car parks. In view of the confidential nature of the information contained within the procurement documents, the full tender pack will only be released to suppliers upon receipt of a completed and signed Confidential Agreement. No access to the tender documentation will be provided until the Confidential Agreement has been received and accepted by the Authority.",
+        "tenderSummary": "Guildford Borough Council is seeking to appoint a suitably qualified and experienced multi-disciplinary consultancy team to provide the professional services required to develop permanent suicide prevention measures across the Council's multi-storey car parks. In view of the confidential nature of the information contained within the procurement documents, the full tender pack will only be released to suppliers upon receipt of a completed and signed Confidential Agreement. No access to the tender documentation will be provided until the Confidential Agreement has been received and accepted by the Authority.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/115349-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKJ25",
+        "cpv": "71311000, 71311300, 71312000, 79417000, 98351100",
+        "matchedKeywords": [
+          "suicide prevention"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-114856-2026",
+        "title": "ITT for Multi Storey Development Single Building Assessments",
+        "authority": "Dundee City Council",
+        "category": "Fire safety",
+        "source": "FTS",
+        "noticeId": "114856-2026",
+        "published": "2026-12-03",
+        "deadline": "2027-01-11",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "Dundee City Council requires the appointment of a suitably qualified and experienced consultant to undertake Single Building Assessments (SBAs) for the Council's Multi-Storey Development portfolio. The assessments shall be undertaken in accordance with the Scottish Government's Cladding Remediation Programme, the Housing (Cladding Remediation) (Scotland) Act 2024, and all associated guidance and standards. The purpose of the assessment is to establish whether the buildings present any fire safety risks associated with the external wall systems and to identify any mitigation or remediation measures required.",
+        "tenderSummary": "Dundee City Council requires the appointment of a suitably qualified and experienced consultant to undertake Single Building Assessments (SBAs) for the Council's Multi-Storey Development portfolio. The assessments shall be undertaken in accordance with the Scottish Government's Cladding Remediation Programme, the Housing (Cladding Remediation) (Scotland) Act 2024, and all associated guidance and standards. The purpose of the assessment is to establish whether the buildings present any fire safety risks associated with the external wall systems and to identify any mitigation or remediation measures required.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/114856-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKM71",
+        "cpv": "71315300, 71312000, 71315400, 71630000, 71250000",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
       },
       {
         "id": "fts-108135-2026",
@@ -12353,7 +13102,8 @@
           "80000000"
         ],
         "addedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160"
       },
       {
         "id": "fts-105654-2026",
@@ -12628,6 +13378,202 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5",
+        "demo": false,
+        "updatedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160"
+      },
+      {
+        "id": "fts-115475-2026",
+        "title": "SCC WT Additional Wellbeing Provision for Operational Firefighters",
+        "authority": "Surrey County Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "115475-2026",
+        "published": "2026-12-07",
+        "deadline": "2027-01-15",
+        "value": 255000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "Surrey County Council are carrying out an Open Tender process to identify a provider to deliver an Additional Wellbeing Provision for Operational Firefighters, that is tailored to the needs of its firefighter workforce. SCC are looking to identify a provider to deliver a healthcare benefit scheme for eligible operational firefighters employed by Surrey Fire and Rescue Service, including control room staff, irrespective of their home address. The estimated eligible population is approximately 570 employees; however, this figure is indicative and may fluctuate during the contract term. The service should enhance staff wellbeing and ensure employees, particularly those operating in physically and mentally demanding roles, are supported to remain fit for duty and operationally ready. The service should also support fitness for duty decision-making, provide rapid access to clinical advice and treatment, reduce downtime for staff and integrate with existing occupational health provision. The contract will commence on 3 March 2027 and will be in place for a period of 3 years with no further extension periods available.",
+        "tenderSummary": "Surrey County Council are carrying out an Open Tender process to identify a provider to deliver an Additional Wellbeing Provision for Operational Firefighters, that is tailored to the needs of its firefighter workforce. SCC are looking to identify a provider to deliver a healthcare benefit scheme for eligible operational firefighters employed by Surrey Fire and Rescue Service, including control room staff, irrespective of their home address. The estimated eligible population is approximately 570 employees; however, this figure is indicative and may fluctuate during the contract term. The service should enhance staff wellbeing and ensure employees, particularly those operating in physically and mentally demanding roles, are supported to remain fit for duty and operationally ready. The service should also support fitness for duty decision-making, provide rapid access to clinical advice and treatment, reduce downtime for staff and integrate with existing occupational health provision. The contract will commence on 3 March 2027 and will be in place for a period of 3 years with no further extension periods available.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/115475-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKJ25, UKJ26",
+        "cpv": "85000000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-115363-2026",
+        "title": "North Northamptonshire Council Cleaning & Clearance Contract to Void Council Dwellings",
+        "authority": "North Northamptonshire Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "115363-2026",
+        "published": "2026-12-04",
+        "deadline": "2027-01-15",
+        "value": 450000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "North Northamptonshire Council (here after referred to as 'the Council') require a single contractor to complete large clearances, environmental cleans & clearances and removal of \"sharps\" in void properties. The Council carries out the work required in void properties using in-house resources except for specialist areas or where the training, skill or equipment are not available. The Council requires a specialist contractor to carry out environmental cleans & large clearances, large garden cut back including shrubs and trees which are skills not available in-house. The extent of these activities will be determined upon inspection by the Council, on a case-by-case basis, once a property becomes a 'void'. The Intention is then to call upon a preferred contractor to carry out our requirements within a limited timescale to ensure the Council minimises the 'void' status. The Council is utilising an electronic tendering tool to manage this procurement process. All documents and communications issued by the Council Procurement Team will be sent via the Council's e-Procurement portal, ProContract, which is provided by PROACTIS. The Council require any potential organisation to submit their interest via the Council's e-procurement portal, ProContract, located at https://procontract.due-north.com/Login All interested organisations must have a free ProContract account to be able to access this procurement.",
+        "tenderSummary": "North Northamptonshire Council (here after referred to as 'the Council') require a single contractor to complete large clearances, environmental cleans & clearances and removal of \"sharps\" in void properties. The Council carries out the work required in void properties using in-house resources except for specialist areas or where the training, skill or equipment are not available. The Council requires a specialist contractor to carry out environmental cleans & large clearances, large garden cut back including shrubs and trees which are skills not available in-house. The extent of these activities will be determined upon inspection by the Council, on a case-by-case basis, once a property becomes a 'void'. The Intention is then to call upon a preferred contractor to carry out our requirements within a limited timescale to ensure the Council minimises the 'void' status. The Council is utilising an electronic tendering tool to manage this procurement process. All documents and communications issued by the Council Procurement Team will be sent via the Council's e-Procurement portal, ProContract, which is provided by PROACTIS. The Council require any potential organisation to submit their interest via the Council's e-procurement portal, ProContract, located at https://procontract.due-north.com/Login All interested organisations must have a free ProContract account to be able to access this procurement.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/115363-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKF2",
+        "cpv": "45111213, 90510000, 90911100, 90911200",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-115275-2026",
+        "title": "Tender for Statutory Compliance and Planned Preventative Maintenance Services on Fire Safety Equipment",
+        "authority": "University of Chester",
+        "category": "Fire safety",
+        "source": "FTS",
+        "noticeId": "115275-2026",
+        "published": "2026-12-04",
+        "deadline": "2027-01-15",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "This Invitation to Tender is for the Provision of Statutory Compliance and Planned Preventative Maintenance Services on Fire Safety Equipment throughout the University. It is planned to award one contract for the co-ordination, management, administration and completion of these works along with the potential for subsequent Remedial / Recommended Works. Full details are outlined in the 5 specification documents and additional information documents contained in the tender document set available via the University's In-Tend portal. This is a re-tender of tender reference 2026-Apr-03 which was awarded in July 2026 and follows the awarded supplier having to withdraw from the contract. The tender Technical Questions, weightings, requirements and tender documents have been significantly revised for the new tender.",
+        "tenderSummary": "This Invitation to Tender is for the Provision of Statutory Compliance and Planned Preventative Maintenance Services on Fire Safety Equipment throughout the University. It is planned to award one contract for the co-ordination, management, administration and completion of these works along with the potential for subsequent Remedial / Recommended Works. Full details are outlined in the 5 specification documents and additional information documents contained in the tender document set available via the University's In-Tend portal. This is a re-tender of tender reference 2026-Apr-03 which was awarded in July 2026 and follows the awarded supplier having to withdraw from the contract. The tender Technical Questions, weightings, requirements and tender documents have been significantly revised for the new tender.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/115275-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKD",
+        "cpv": "31625000, 35111300, 50413200",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-115244-2026",
+        "title": "Careers Management and Employability Platform",
+        "authority": "York St John University",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "115244-2026",
+        "published": "2026-12-04",
+        "deadline": "2027-01-15",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "York St John University (YSJ) is preparing to procure a Careers Management and Employability Platform to support student employability, careers engagement, employer interaction, placement administration, work-related experiential learning and graduate outcomes. The University is exploring a range of potential delivery models and is seeking market engagement to inform the development of a future procurement. Potential approaches may include specialist careers management platforms, Microsoft/Dataverse-based solutions delivered by implementation partners, or hybrid approaches which combine specialist platform capability with wider institutional systems and services. The University has not predetermined the technical solution and is seeking market insight to better understand current market capability, delivery approaches and innovation. The future solution is expected to provide a unified experience for students, graduates, employers, academic staff and careers professionals, whilst supporting integration with the University's wider digital, data and reporting environment. This pre-market engagement exercise is intended to inform the development of the full procurement and ensure that any future Invitation to Tender (ITT) reflects current best practice, innovation and market capability. Total value (estimated) £250,000 Contract dates (estimated) - Contract term anticipated to be 3-5 years with potential extension options. - Market engagement period anticipated to be two weeks. - Procurement timetable to be determined following completion of market engagement activities. - Project delivery anticipated to begin January 2027, with a September 2027 go live target. Engagement process description Careers Management and Employability Platform The University's objective is to establish a modern, integrated and scalable solution that supports the entire employability journey, from prospective students and current students through to graduates and alumni. The platform is expected to improve engagement between students, employers, academics and careers professionals whilst enabling evidence-based employability development, improved access to opportunities and enhanced graduate outcomes. This includes strengthening the University's ability to: - Deliver personalised employability support and career development journeys. - Connect students and graduates with employers, placements, internships, volunteering opportunities and graduate vacancies. - Support the creation and ongoing development of employability profiles, skills records and evidence portfolios. - Manage careers appointments, events, employer engagement activities and work-related experiential learning opportunities. - Enable data-driven decision making through reporting, analytics and integration with institutional data platforms. - Support academic engagement with student employability development and employability-related activity. The University is seeking market insight to inform how this requirement can best be delivered, including solution architectures, commercial models, implementation approaches and innovations aligned to the Higher Education sector. Indicative scope of requirement While requirements continue to be refined, the University anticipates that the future solution may be required to support some or all of the following capabilities: Student Engagement and Employability Development - Personal employability profiles and digital skills records. - Skills audits and graduate attribute assessment. - Goal setting, action planning and career development pathways. - CV development and feedback workflows. - Multimedia evidence portfolios. - Continued access for graduates and alumni. - Post delivery maintenance Careers Service Operations - Appointment booking and management. - Online and hybrid appointments. - Microsoft Teams integration. - Automated communications and reminders. - Attendance and engagement tracking. - Operational reporting and service dashboards. Employer Engagement - Employer onboarding and profile management. - Vacancy and opportunity management. - Placement, internship and volunteering administration. - Careers fairs and employer events. - Opportunity matching and targeted communications. Placement and Work-Related Experiential Learning - Placement administration workflows. - Compliance and due diligence monitoring. - Student participation tracking. - Employer feedback collection. - Work-related experiential learning administration. Academic Engagement - Academic and tutor access to student employability profiles. - Feedback and review capability. - Monitoring of student progression and employability activity. Data, Reporting and Integration The University is particularly interested in understanding market capability relating to: - Microsoft Entra ID and Single Sign-On. - Outlook and Microsoft Teams integration. - Moodle integration. - SITS student record integration. - Power BI integration. - Data warehouse integration. - Student-to-alumni lifecycle management. - Open APIs, interoperability and institutional data architecture. Security and Compliance The University anticipates that any future procurement will include assessment of: - ISO 27001 certification. - Cyber Essentials or Cyber Essentials Plus. - UK GDPR compliance. - Data residency and hosting arrangements. - Secure software development practices. - Vulnerability management processes. - Role-based access controls and audit capability. - Business continuity and disaster recovery arrangements. Purpose of this engagement This pre-market engagement exercise is designed to: - Test the University's current assumptions regarding scope, solution design and procurement approach. - Understand how similar requirements are being addressed across the Higher Education sector. - Explore the relative merits of specialist careers management platforms, Microsoft ecosystem solutions and hybrid delivery models. - Better understand implementation complexity, integration requirements and resource implications. - Identify innovative approaches, emerging functionality and service models available within the market. - Understand indicative implementation timescales and whole-life cost considerations. - Ensure any future procurement reflects practical, deliverable and market-aligned requirements. - Inform future decisions regarding procurement strategy, commercial structure and contract design. Insights gathered will directly inform the final specification and procurement approach. During the engagement period, the University may: - Invite suppliers to submit written responses and capability statements. - Hold market engagement sessions or one-to-one discussions. - Seek feedback on draft requirements and procurement options. - Request demonstrations of relevant platforms and delivery approaches. - Explore examples of comparable Higher Education implementations and case studies. Participation is entirely voluntary and will not influence any future procurement evaluation. For more information about this opportunity, please visit the eSourcing portal at: https://neupc.delta-esourcing.com/tenders/UK-UK-York:-Software-package-and-information-systems./B7FZGBQX9Y To respond to this opportunity, please click here: https://neupc.delta-esourcing.com/respond/B7FZGBQX9Y",
+        "tenderSummary": "York St John University (YSJ) is preparing to procure a Careers Management and Employability Platform to support student employability, careers engagement, employer interaction, placement administration, work-related experiential learning and graduate outcomes. The University is exploring a range of potential delivery models and is seeking market engagement to inform the development of a future procurement. Potential approaches may include specialist careers management platforms, Microsoft/Dataverse-based solutions delivered by implementation partners, or hybrid approaches which combine specialist platform capability with wider institutional systems and services. The University has not predetermined the technical solution and is seeking market insight to better understand current market capability, delivery approaches and innovation. The future solution is expected to provide a unified experience for students, graduates, employers, academic staff and careers professionals, whilst supporting integration with the University's wider digital, data and reporting environment. This pre-market engagement exercise is intended to inform the development of the full procurement and ensure that any future Invitation to Tender (ITT) reflects current best practice, innovation and market capability. Total value (estimated) £250,000 Contract dates (estimated) - Contract term anticipated to be 3-5 years with potential extension options. - Market engagement period anticipated to be two weeks. - Procurement timetable to be determined following completion of market engagement activities. - Project delivery anticipated to begin January 2027, with a September 2027 go live target. Engagement process description Careers Management and Employability Platform The University's objective is to establish a modern, integrated and scalable solution that supports the entire employability journey, from prospective students and current students through to graduates and alumni. The platform is expected to improve engagement between students, employers, academics and careers professionals whilst enabling evidence-based employability development, improved access to opportunities and enhanced graduate outcomes. This includes strengthening the University's ability to: - Deliver personalised employability support and career development journeys. - Connect students and graduates with employers, placements, internships, volunteering opportunities and graduate vacancies. - Support the creation and ongoing development of employability profiles, skills records and evidence portfolios. - Manage careers appointments, events, employer engagement activities and work-related experiential learning opportunities. - Enable data-driven decision making through reporting, analytics and integration with institutional data platforms. - Support academic engagement with student employability development and employability-related activity. The University is seeking market insight to inform how this requirement can best be delivered, including solution architectures, commercial models, implementation approaches and innovations aligned to the Higher Education sector. Indicative scope of requirement While requirements continue to be refined, the University anticipates that the future solution may be required to support some or all of the following capabilities: Student Engagement and Employability Development - Personal employability profiles and digital skills records. - Skills audits and graduate attribute assessment. - Goal setting, action planning and career development pathways. - CV development and feedback workflows. - Multimedia evidence portfolios. - Continued access for graduates and alumni. - Post delivery maintenance Careers Service Operations - Appointment booking and management. - Online and hybrid appointments. - Microsoft Teams integration. - Automated communications and reminders. - Attendance and engagement tracking. - Operational reporting and service dashboards. Employer Engagement - Employer onboarding and profile management. - Vacancy and opportunity management. - Placement, internship and volunteering administration. - Careers fairs and employer events. - Opportunity matching and targeted communications. Placement and Work-Related Experiential Learning - Placement administration workflows. - Compliance and due diligence monitoring. - Student participation tracking. - Employer feedback collection. - Work-related experiential learning administration. Academic Engagement - Academic and tutor access to student employability profiles. - Feedback and review capability. - Monitoring of student progression and employability activity. Data, Reporting and Integration The University is particularly interested in understanding market capability relating to: - Microsoft Entra ID and Single Sign-On. - Outlook and Microsoft Teams integration. - Moodle integration. - SITS student record integration. - Power BI integration. - Data warehouse integration. - Student-to-alumni lifecycle management. - Open APIs, interoperability and institutional data architecture. Security and Compliance The University anticipates that any future procurement will include assessment of: - ISO 27001 certification. - Cyber Essentials or Cyber Essentials Plus. - UK GDPR compliance. - Data residency and hosting arrangements. - Secure software development practices. - Vulnerability management processes. - Role-based access controls and audit capability. - Business continuity and disaster recovery arrangements. Purpose of this engagement This pre-market engagement exercise is designed to: - Test the University's current assumptions regarding scope, solution design and procurement approach. - Understand how similar requirements are being addressed across the Higher Education sector. - Explore the relative merits of specialist careers management platforms, Microsoft ecosystem solutions and hybrid delivery models. - Better understand implementation complexity, integration requirements and resource implications. - Identify innovative approaches, emerging functionality and service models available within the market. - Understand indicative implementation timescales and whole-life cost considerations. - Ensure any future procurement reflects practical, deliverable and market-aligned requirements. - Inform future decisions regarding procurement strategy, commercial structure and contract design. Insights gathered will directly inform the final specification and procurement approach. During the engagement period, the University may: - Invite suppliers to submit written responses and capability statements. - Hold market engagement sessions or one-to-one discussions. - Seek feedback on draft requirements and procurement options. - Request demonstrations of relevant platforms and delivery approaches. - Explore examples of comparable Higher Education implementations and case studies. Participation is entirely voluntary and will not influence any future procurement evaluation. For more information about this opportunity, please visit the eSourcing portal at: https://neupc.delta-esourcing.com/tenders/UK-UK-York:-Software-package-and-information-systems./B7FZGBQX9Y To respond to this opportunity, please click here: https://neupc.delta-esourcing.com/respond/B7FZGBQX9Y",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/115244-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKE21",
+        "cpv": "48000000, 72212190, 72222300, 72263000, 72267100",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-115089-2026",
+        "title": "Fire Risk Assessments",
+        "authority": "GREENSQUAREACCORD LIMITED",
+        "category": "Fire safety",
+        "source": "FTS",
+        "noticeId": "115089-2026",
+        "published": "2026-12-04",
+        "deadline": "2027-01-15",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "To provide a Fire Risk Consultancy Service which includes completing Enhanced Type 1, Type 3, Type 2 and Type 4 fire risk assessments to all buildings for which GSA is the Responsible Person. A consultancy / fire engineering service shall also be included. This is to include the provision of Fire Safety Risk Management Software to enable live management of FRA actions, performance data, customer FRA function and ability to connect to GSA systems via an API.",
+        "tenderSummary": "To provide a Fire Risk Consultancy Service which includes completing Enhanced Type 1, Type 3, Type 2 and Type 4 fire risk assessments to all buildings for which GSA is the Responsible Person. A consultancy / fire engineering service shall also be included. This is to include the provision of Fire Safety Risk Management Software to enable live management of FRA actions, performance data, customer FRA function and ability to connect to GSA systems via an API.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/115089-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKC, UKD, UKE, UKF, UKG, UKH, UKI, UKJ, UKK",
+        "cpv": "90711100",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
         "demo": false
       },
       {
@@ -12747,7 +13693,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160"
       },
       {
         "id": "fts-113391-2026",
@@ -12868,6 +13815,45 @@
         "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
         "demo": false,
         "updatedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d"
+      },
+      {
+        "id": "fts-115711-2026",
+        "title": "Learning and Evaluation Partner for VRU's Tertiary Service and Safety Programme within Mayoral Youth Clubs",
+        "authority": "Mayor's Office for Policing and Crime",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "115711-2026",
+        "published": "2026-12-07",
+        "deadline": "2027-01-26",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "The London Violence Reduction Unit The London Violence Reduction Unit (VRU), hosted within the Mayor's Office for Policing and Crime (MOPAC), pioneers a partnership-based public health approach to tackling violence rooted in prevention and early intervention. Since 2019, the VRU has invested in over 550,000 targeted interventions for young people across London. The VRU invests in interventions at critical moments to keep young people safe in and out of school and at the key touchpoints that influence a young person’s journey; early years and families, education, positive opportunities, youth work, and communities and place. In London, working in partnership, we bring together services at a local level to better coordinate delivery of prevention. We build and support effective partnerships with government, local authorities, the NHS, education services, and the police. Our strength is in connection to London’s diverse communities and young people. We’ve made embedding the voice of young people, practitioner and communities a critical part of our approach and decision-making. You can read the VRU's strategy on our website and view the VRU’s outcomes framework, which measures our impact. Project Background As an evidence-based organisation, the VRU seeks to use research and analysis to help inform our decisions and work. Part of this involves commissioning evaluation research to help understand how commissioned services are working, and whether services are delivering the results we expect. The VRU takes a public health approach to violence reduction, recognising that prevention requires action at different stages. Primary prevention seeks to change the conditions that make violence more likely, strengthening protective factors before violence occurs. Secondary prevention responds when risk or violence is emerging, aiming to interrupt risk and prevent escalation. Tertiary prevention focuses on reducing the harm caused by violence, supporting recovery and reducing the likelihood of further violence. These approaches are complementary, forming part of a wider response to violence and exploitation. Children and young people affected by serious violence and exploitation can experience complex and interconnected needs, alongside significant barriers to accessing support. These may include safeguarding concerns, trauma, mental health needs, housing instability, disrupted relationships and difficulties accessing education, employment and other opportunities. Tertiary provision is therefore essential to provide tailored, coordinated support that addresses immediate safeguarding concerns, helps young people recover and improve their circumstances, and reduces the risk of further harm. Description of the service The VRU is commissioning a new pan-London tertiary service for young people aged 11-25 affected by violence, criminal exploitation, and sexual exploitation. The service provides intensive, trauma-informed, culturally responsive, and relationship-based support for young people experiencing established, escalating or entrenched harm. The model combines direct casework with specialist pathways and system-level activity designed to strengthen local safeguarding responses and improve partnership working. In addition, the VRU has commissioned the Safety Programme in Mayoral Youth Clubs, which provides additional resource to 33 youth clubs across London to identify and support children and young people who are affected by, or vulnerable to violence and/or exploitation. The Safety Programme will be delivered through a single delivery partner that will establish a pan-London network of Youth Practitioners and will maintain a minimum ratio of one Youth Practitioner to every two participating youth clubs, supporting the identification, engagement and referral of children and young people affected by, or vulnerable to, violence and exploitation. It is expected that the Safety Programme will refer children and young people, as appropriate to the Tertiary Service. The two programmes are intended to operate as complementary components of London’s wider violence reduction and safeguarding system. The Safety Programme in Mayoral Youth Clubs acts as an early identification, engagement and referral pathway for young people who may benefit from additional support, while the Tertiary service provides intensive, holistic and relationship-based support to those young people who have been affected by violence, exploitation and associated harms. Together, they provide a unique opportunity to examine how different components of an interconnected tertiary support ecosystem work together to identify need, facilitate access to support, strengthen safeguarding responses and improve outcomes for children and young people. The VRU is therefore seeking to commission an independent learning and evaluation partner to design and deliver a comprehensive evaluation of the Tertiary Service programme, including developmental exploration of the Safety Programme and wider tertiary support ecosystem. Scope of Delivery The primary focus of the commission will be to assess the implementation, effectiveness, impact and value for money of the Tertiary Service - including the efficacy of onwards referrals from the Safety Programme - to generate robust evidence regarding its contribution to outcomes for children and young people affected by violence and exploitation. As part of the comprehensive evaluation, the commission should also examine the role of the both the Tertiary Service and Safety Programme in the wider system, exploring barriers and opportunities for services, partnerships and wider support arrangements in tertiary prevention. The successful bidder will work alongside the Delivery Partner(s) and VRU, acting as a trusted critical friend and ensuring continuous learning, expert advice and capacity building over the duration of the contract. The below is related to the Main Programmes for which this contract will evaluate: VRU Pan London Tertiary Service https://www.find-tender.service.gov.uk/Notice/110238-2026 Maximum contract Value: £12.3 million excl VAT Contract length: 2 years + 1 year extension option - Mobilisation: March 2027-April 2027 - Service delivery: June 2027-March 2029 - Extension (if exercised): April 2029-June 2030 Intended reach: Approximately 125 children and young people per quarter (500 per year). Safety Programme in Mayoral Youth Clubs https://www.find-tender.service.gov.uk/Notice/098582-2026 Maximum contract Value: £4.3 million excl VAT Contract length: 2 years + 1 year extension option - Mobilisation: January 2027-February 2027 - Service delivery: March 2027-March 2029 - Extension (if exercised): April 2029-March 2030 Intended reach: Approximately 750 children and young people per quarter across funded Mayoral Youth Clubs. (3,000 per year). Timeframe and Budget The estimated maximum total contract value for this evaluation is up to £475,000, with up to £350,000 for an initial award over financial years 2027/28 and 2028/29 and an optional extension value of up to £125,000 in 2029/30",
+        "tenderSummary": "The London Violence Reduction Unit The London Violence Reduction Unit (VRU), hosted within the Mayor's Office for Policing and Crime (MOPAC), pioneers a partnership-based public health approach to tackling violence rooted in prevention and early intervention. Since 2019, the VRU has invested in over 550,000 targeted interventions for young people across London. The VRU invests in interventions at critical moments to keep young people safe in and out of school and at the key touchpoints that influence a young person’s journey; early years and families, education, positive opportunities, youth work, and communities and place. In London, working in partnership, we bring together services at a local level to better coordinate delivery of prevention. We build and support effective partnerships with government, local authorities, the NHS, education services, and the police. Our strength is in connection to London’s diverse communities and young people. We’ve made embedding the voice of young people, practitioner and communities a critical part of our approach and decision-making. You can read the VRU's strategy on our website and view the VRU’s outcomes framework, which measures our impact. Project Background As an evidence-based organisation, the VRU seeks to use research and analysis to help inform our decisions and work. Part of this involves commissioning evaluation research to help understand how commissioned services are working, and whether services are delivering the results we expect. The VRU takes a public health approach to violence reduction, recognising that prevention requires action at different stages. Primary prevention seeks to change the conditions that make violence more likely, strengthening protective factors before violence occurs. Secondary prevention responds when risk or violence is emerging, aiming to interrupt risk and prevent escalation. Tertiary prevention focuses on reducing the harm caused by violence, supporting recovery and reducing the likelihood of further violence. These approaches are complementary, forming part of a wider response to violence and exploitation. Children and young people affected by serious violence and exploitation can experience complex and interconnected needs, alongside significant barriers to accessing support. These may include safeguarding concerns, trauma, mental health needs, housing instability, disrupted relationships and difficulties accessing education, employment and other opportunities. Tertiary provision is therefore essential to provide tailored, coordinated support that addresses immediate safeguarding concerns, helps young people recover and improve their circumstances, and reduces the risk of further harm. Description of the service The VRU is commissioning a new pan-London tertiary service for young people aged 11-25 affected by violence, criminal exploitation, and sexual exploitation. The service provides intensive, trauma-informed, culturally responsive, and relationship-based support for young people experiencing established, escalating or entrenched harm. The model combines direct casework with specialist pathways and system-level activity designed to strengthen local safeguarding responses and improve partnership working. In addition, the VRU has commissioned the Safety Programme in Mayoral Youth Clubs, which provides additional resource to 33 youth clubs across London to identify and support children and young people who are affected by, or vulnerable to violence and/or exploitation. The Safety Programme will be delivered through a single delivery partner that will establish a pan-London network of Youth Practitioners and will maintain a minimum ratio of one Youth Practitioner to every two participating youth clubs, supporting the identification, engagement and referral of children and young people affected by, or vulnerable to, violence and exploitation. It is expected that the Safety Programme will refer children and young people, as appropriate to the Tertiary Service. The two programmes are intended to operate as complementary components of London’s wider violence reduction and safeguarding system. The Safety Programme in Mayoral Youth Clubs acts as an early identification, engagement and referral pathway for young people who may benefit from additional support, while the Tertiary service provides intensive, holistic and relationship-based support to those young people who have been affected by violence, exploitation and associated harms. Together, they provide a unique opportunity to examine how different components of an interconnected tertiary support ecosystem work together to identify need, facilitate access to support, strengthen safeguarding responses and improve outcomes for children and young people. The VRU is therefore seeking to commission an independent learning and evaluation partner to design and deliver a comprehensive evaluation of the Tertiary Service programme, including developmental exploration of the Safety Programme and wider tertiary support ecosystem. Scope of Delivery The primary focus of the commission will be to assess the implementation, effectiveness, impact and value for money of the Tertiary Service - including the efficacy of onwards referrals from the Safety Programme - to generate robust evidence regarding its contribution to outcomes for children and young people affected by violence and exploitation. As part of the comprehensive evaluation, the commission should also examine the role of the both the Tertiary Service and Safety Programme in the wider system, exploring barriers and opportunities for services, partnerships and wider support arrangements in tertiary prevention. The successful bidder will work alongside the Delivery Partner(s) and VRU, acting as a trusted critical friend and ensuring continuous learning, expert advice and capacity building over the duration of the contract. The below is related to the Main Programmes for which this contract will evaluate: VRU Pan London Tertiary Service https://www.find-tender.service.gov.uk/Notice/110238-2026 Maximum contract Value: £12.3 million excl VAT Contract length: 2 years + 1 year extension option - Mobilisation: March 2027-April 2027 - Service delivery: June 2027-March 2029 - Extension (if exercised): April 2029-June 2030 Intended reach: Approximately 125 children and young people per quarter (500 per year). Safety Programme in Mayoral Youth Clubs https://www.find-tender.service.gov.uk/Notice/098582-2026 Maximum contract Value: £4.3 million excl VAT Contract length: 2 years + 1 year extension option - Mobilisation: January 2027-February 2027 - Service delivery: March 2027-March 2029 - Extension (if exercised): April 2029-March 2030 Intended reach: Approximately 750 children and young people per quarter across funded Mayoral Youth Clubs. (3,000 per year). Timeframe and Budget The estimated maximum total contract value for this evaluation is up to £475,000, with up to £350,000 for an initial award over financial years 2027/28 and 2028/29 and an optional extension value of up to £125,000 in 2029/30",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/115711-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKI",
+        "cpv": "73000000, 79419000",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
       },
       {
         "id": "fts-104440-2026",
@@ -13028,6 +14014,249 @@
         "updatedBuild": "2026-11-26T18:24:22.765Z-7335a9d8-77aa-4acc-98da-364fabcc6e95"
       },
       {
+        "id": "fts-115722-2026",
+        "title": "Camelford Accessible Play Project",
+        "authority": "Camelford Town Council",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "115722-2026",
+        "published": "2026-12-07",
+        "deadline": "2027-01-29",
+        "value": 115000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "Camelford Accessible Play Project - Supply, Installation and Improvement of Inclusive Play Facilities at Enfield Park, Camelford, Cornwall Camelford Town Council is seeking to procure the supply, delivery, installation and associated construction works required to upgrade and enhance the existing play facilities at Enfield Park, Camelford, Cornwall, PL32 9PB. The project aims to create a modern, safe, fully accessible and inclusive play area suitable for children of different ages and abilities, responding to increased demand arising from recent housing developments within the town. The contract will include the design, supply, delivery and installation of a suitable range of modern, high-quality and inclusive play equipment. The contractor will be invited to propose an appropriate combination of play equipment, features and configurations that maximise play value, accessibility and inclusivity within the available site area and project budget. The proposed equipment should: - Provide a varied and stimulating play experience for children of different ages and abilities. - Incorporate inclusive and accessible play opportunities, including facilities suitable for wheelchair users and children with additional needs. - Offer a range of physical, sensory, social and imaginative play opportunities. - Encourage interaction and shared play between children with differing abilities. - Be robust, durable, low-maintenance and suitable for a public park environment. - Be designed and positioned to make effective use of the available space while maintaining appropriate safety clearances and accessible circulation routes. The Council welcomes alternative equipment proposals, innovative designs and different combinations of play features. Specific manufacturers, models or equipment types are not prescribed, and tenderers should demonstrate how their proposals will deliver the project's objectives and provide best value for money. All proposed equipment must be suitable for public play provision and comply with relevant playground safety standards and applicable regulations. In addition to the supply and installation of play equipment, the contractor will be required to undertake the associated site improvement and construction works, including: - Removal and appropriate disposal of existing play equipment. - Installation of the new play equipment, including all necessary foundations, fixings and associated installation works. - Removal and replacement of existing play area perimeter fencing, totaling approximately 120m, including three access gates. - Construction and installation of a new level, hard-surfaced footpath to provide accessible access to the play area. - Removal and replacement/upgrading of the existing play area flooring and safety surfacing. - All associated labour, materials, groundwork and finishing works necessary to complete the project. Site access: Tenderers should note that access to the play area is through an existing archway measuring approximately 3 metres wide by 3 metres high. This restriction must be taken into account when planning the delivery of equipment, materials, plant and machinery. The contractor will be responsible for managing and coordinating the works, ensuring that all equipment and installations are suitable for public play provision, accessible and inclusive, and comply with relevant safety standards and applicable regulations. All works must be undertaken safely and efficiently, with appropriate consideration given to the continued operation of Enfield Park, public safety, site safeguarding and the protection of park users during the construction period. Estimated contract value: £115,000 (excluding VAT), comprising approximately £45,000 for play equipment and £70,000 for associated labour, materials and installation works. Location of delivery: Enfield Park, Camelford, Cornwall, PL32 9PB. Anticipated delivery programme: Works are expected to commence in April 2027, with completion and final handover anticipated by 22 May 2027. The anticipated programme allows for an estimated 8-week lead-in period, followed by approximately 4-6 weeks for completion of the works. The contractor will be required to provide all equipment, materials, labour, transport, installation, project management and associated services necessary to deliver a complete, operational and safe inclusive play facility, ready for public use upon completion and formal handover to Camelford Town Council.",
+        "tenderSummary": "Camelford Accessible Play Project - Supply, Installation and Improvement of Inclusive Play Facilities at Enfield Park, Camelford, Cornwall Camelford Town Council is seeking to procure the supply, delivery, installation and associated construction works required to upgrade and enhance the existing play facilities at Enfield Park, Camelford, Cornwall, PL32 9PB. The project aims to create a modern, safe, fully accessible and inclusive play area suitable for children of different ages and abilities, responding to increased demand arising from recent housing developments within the town. The contract will include the design, supply, delivery and installation of a suitable range of modern, high-quality and inclusive play equipment. The contractor will be invited to propose an appropriate combination of play equipment, features and configurations that maximise play value, accessibility and inclusivity within the available site area and project budget. The proposed equipment should: - Provide a varied and stimulating play experience for children of different ages and abilities. - Incorporate inclusive and accessible play opportunities, including facilities suitable for wheelchair users and children with additional needs. - Offer a range of physical, sensory, social and imaginative play opportunities. - Encourage interaction and shared play between children with differing abilities. - Be robust, durable, low-maintenance and suitable for a public park environment. - Be designed and positioned to make effective use of the available space while maintaining appropriate safety clearances and accessible circulation routes. The Council welcomes alternative equipment proposals, innovative designs and different combinations of play features. Specific manufacturers, models or equipment types are not prescribed, and tenderers should demonstrate how their proposals will deliver the project's objectives and provide best value for money. All proposed equipment must be suitable for public play provision and comply with relevant playground safety standards and applicable regulations. In addition to the supply and installation of play equipment, the contractor will be required to undertake the associated site improvement and construction works, including: - Removal and appropriate disposal of existing play equipment. - Installation of the new play equipment, including all necessary foundations, fixings and associated installation works. - Removal and replacement of existing play area perimeter fencing, totaling approximately 120m, including three access gates. - Construction and installation of a new level, hard-surfaced footpath to provide accessible access to the play area. - Removal and replacement/upgrading of the existing play area flooring and safety surfacing. - All associated labour, materials, groundwork and finishing works necessary to complete the project. Site access: Tenderers should note that access to the play area is through an existing archway measuring approximately 3 metres wide by 3 metres high. This restriction must be taken into account when planning the delivery of equipment, materials, plant and machinery. The contractor will be responsible for managing and coordinating the works, ensuring that all equipment and installations are suitable for public play provision, accessible and inclusive, and comply with relevant safety standards and applicable regulations. All works must be undertaken safely and efficiently, with appropriate consideration given to the continued operation of Enfield Park, public safety, site safeguarding and the protection of park users during the construction period. Estimated contract value: £115,000 (excluding VAT), comprising approximately £45,000 for play equipment and £70,000 for associated labour, materials and installation works. Location of delivery: Enfield Park, Camelford, Cornwall, PL32 9PB. Anticipated delivery programme: Works are expected to commence in April 2027, with completion and final handover anticipated by 22 May 2027. The anticipated programme allows for an estimated 8-week lead-in period, followed by approximately 4-6 weeks for completion of the works. The contractor will be required to provide all equipment, materials, labour, transport, installation, project management and associated services necessary to deliver a complete, operational and safe inclusive play facility, ready for public use upon completion and formal handover to Camelford Town Council.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27009",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKK3",
+        "cpv": "37535200, 43325000, 45112723",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-115601-2026",
+        "title": "HCC - 11/26 - The Provision of a Consultancy Framework for Hertfordshire Futures",
+        "authority": "Hertfordshire County Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "115601-2026",
+        "published": "2026-12-07",
+        "deadline": "2027-01-29",
+        "value": 1000000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          10,
+          0
+        ],
+        "description": "Hertfordshire County Council is currently out to procurement for the Provision of a Consultancy Framework for Hertfordshire Futures Hertfordshire Futures is focused on helping to drive forward sustainable economic growth – with local business, education providers, the third sector and the public sector working together to achieve this. We help to foster the relationships for partnership working to flourish. Our vision is that by 2036, Hertfordshire will be recognised as the UK’s innovation heartland – a high-value, productive and sustainable economy where businesses and people thrive, and everyone will feel that life is tangibly better. Innovation sits at the heart of our vision. It touches every aspect of how people live their everyday live- from getting around the county, going to work and caring for loved ones, to accessing health and social care, learning new skills and connecting with their communities. Hertfordshire is already powering innovation through globally significant strengths in life sciences, advanced manufacturing, creative industries, clean energy and digital technology, positioning the county as a place where high-value businesses and people thrive. The current consultancy framework has been in place since 2022, however following the integration of Hertfordshire Futures into Hertfordshire County Council in 2024 and the future anticipated changes due to Local Government Reform and Devolution, we are procuring a new consultancy framework to reflect the changes in priorities for the Hertfordshire Futures, including the Hertfordshire Enterprise Zone (Herts IQ). The Framework will be split into three lots as outlined below and we are looking to appoint a single Contractor for each individual Lot. The total value of the contract is £1,000,000.00 for up to the maximum period of four years across all three Lots. There is no guaranteed spend per Lot and work will be allocated as and when required through an order form. Lot number Lot Title Lot 1 Economic Development Strategy and Economic Research Lot 2 Project Development and Feasibility Lot 3 Project Appraisal, Monitoring and Evaluation Full details are in the Instructions to Tenderers and Specification, Schedule 1 of the Framework Agreement This procurement is an open process. Organisations wishing to take part in this project are invited to ‘express an interest’ and also ‘opt in’ which will give access to the full procurement documents in the e-tendering system. To be considered as a Tenderer you must complete and submit a Tender by the deadline of 12 noon on the 29th January 2027. Please allow sufficient time to make your return, as Tender submissions cannot be uploaded and submitted after this return deadline. Please ensure that where possible documents are uploaded as a PDF and that file names are succinct. Any questions relating to this procurement must be made via correspondence on the website, in accordance with the procurement documents, and can be addressed to the main contact as shown in the details above. Tenderers should be aware that due to the nature of the Services provided, any Framework formed as a result of this procurement process shall be executed as a deed. Tenderers should seek independent legal advice on the implications of this prior to submitting their Tender, where appropriate. Please note that the Framework requirements will be subject to available financial resources, supplier performance and flexibility to meet changing demands. The Council reserves the right at any time to cease the procurement process and not award the Framework or to award only part of the opportunity described in this notice. If the Council takes up this right, then they will not be responsible for or pay the expenses or losses, which may be incurred by any organisation or tenderer as a result. To access this opportunity please visit https://in-tendhost.co.uk/supplyhertfordshire/aspx/Home",
+        "tenderSummary": "Hertfordshire County Council is currently out to procurement for the Provision of a Consultancy Framework for Hertfordshire Futures Hertfordshire Futures is focused on helping to drive forward sustainable economic growth – with local business, education providers, the third sector and the public sector working together to achieve this. We help to foster the relationships for partnership working to flourish. Our vision is that by 2036, Hertfordshire will be recognised as the UK’s innovation heartland – a high-value, productive and sustainable economy where businesses and people thrive, and everyone will feel that life is tangibly better. Innovation sits at the heart of our vision. It touches every aspect of how people live their everyday live- from getting around the county, going to work and caring for loved ones, to accessing health and social care, learning new skills and connecting with their communities. Hertfordshire is already powering innovation through globally significant strengths in life sciences, advanced manufacturing, creative industries, clean energy and digital technology, positioning the county as a place where high-value businesses and people thrive. The current consultancy framework has been in place since 2022, however following the integration of Hertfordshire Futures into Hertfordshire County Council in 2024 and the future anticipated changes due to Local Government Reform and Devolution, we are procuring a new consultancy framework to reflect the changes in priorities for the Hertfordshire Futures, including the Hertfordshire Enterprise Zone (Herts IQ). The Framework will be split into three lots as outlined below and we are looking to appoint a single Contractor for each individual Lot. The total value of the contract is £1,000,000.00 for up to the maximum period of four years across all three Lots. There is no guaranteed spend per Lot and work will be allocated as and when required through an order form. Lot number Lot Title Lot 1 Economic Development Strategy and Economic Research Lot 2 Project Development and Feasibility Lot 3 Project Appraisal, Monitoring and Evaluation Full details are in the Instructions to Tenderers and Specification, Schedule 1 of the Framework Agreement This procurement is an open process. Organisations wishing to take part in this project are invited to ‘express an interest’ and also ‘opt in’ which will give access to the full procurement documents in the e-tendering system. To be considered as a Tenderer you must complete and submit a Tender by the deadline of 12 noon on the 29th January 2027. Please allow sufficient time to make your return, as Tender submissions cannot be uploaded and submitted after this return deadline. Please ensure that where possible documents are uploaded as a PDF and that file names are succinct. Any questions relating to this procurement must be made via correspondence on the website, in accordance with the procurement documents, and can be addressed to the main contact as shown in the details above. Tenderers should be aware that due to the nature of the Services provided, any Framework formed as a result of this procurement process shall be executed as a deed. Tenderers should seek independent legal advice on the implications of this prior to submitting their Tender, where appropriate. Please note that the Framework requirements will be subject to available financial resources, supplier performance and flexibility to meet changing demands. The Council reserves the right at any time to cease the procurement process and not award the Framework or to award only part of the opportunity described in this notice. If the Council takes up this right, then they will not be responsible for or pay the expenses or losses, which may be incurred by any organisation or tenderer as a result. To access this opportunity please visit https://in-tendhost.co.uk/supplyhertfordshire/aspx/Home",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://in-tendhost.co.uk/supplyhertfordshire",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKH23",
+        "cpv": "72221000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-115569-2026",
+        "title": "Camelford Accessible Play Project",
+        "authority": "Camelford Town Council",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "115569-2026",
+        "published": "2026-12-07",
+        "deadline": "2027-01-29",
+        "value": 115000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "Camelford Accessible Play Project - Supply, Installation and Improvement of Inclusive Play Facilities at Enfield Park, Camelford, Cornwall Camelford Town Council is seeking to procure the supply, delivery, installation and associated construction works required to upgrade and enhance the existing play facilities at Enfield Park, Camelford, Cornwall, PL32 9PB. The project aims to create a modern, safe, fully accessible and inclusive play area suitable for children of different ages and abilities, responding to increased demand arising from recent housing developments within the town. The contract will include the design, supply, delivery and installation of a suitable range of modern, high-quality and inclusive play equipment. The contractor will be invited to propose an appropriate combination of play equipment, features and configurations that maximise play value, accessibility and inclusivity within the available site area and project budget. The proposed equipment should: - Provide a varied and stimulating play experience for children of different ages and abilities. - Incorporate inclusive and accessible play opportunities, including facilities suitable for wheelchair users and children with additional needs. - Offer a range of physical, sensory, social and imaginative play opportunities. - Encourage interaction and shared play between children with differing abilities. - Be robust, durable, low-maintenance and suitable for a public park environment. - Be designed and positioned to make effective use of the available space while maintaining appropriate safety clearances and accessible circulation routes. The Council welcomes alternative equipment proposals, innovative designs and different combinations of play features. Specific manufacturers, models or equipment types are not prescribed, and tenderers should demonstrate how their proposals will deliver the project's objectives and provide best value for money. All proposed equipment must be suitable for public play provision and comply with relevant playground safety standards and applicable regulations. In addition to the supply and installation of play equipment, the contractor will be required to undertake the associated site improvement and construction works, including: - Removal and appropriate disposal of existing play equipment. - Installation of the new play equipment, including all necessary foundations, fixings and associated installation works. - Removal and replacement of existing play area perimeter fencing, including associated gates. - Construction and installation of a new level, hard-surfaced footpath to provide accessible access to the play area. - Removal and replacement/upgrading of the existing play area flooring and safety surfacing. - All associated labour, materials, groundwork and finishing works necessary to complete the project. The contractor will be responsible for managing and coordinating the works, ensuring that all equipment and installations are suitable for public play provision, accessible and inclusive, and comply with relevant safety standards and applicable regulations. All works must be undertaken safely and efficiently, with appropriate consideration given to the continued operation of Enfield Park, public safety, site safeguarding and the protection of park users during the construction period. Estimated contract value: £115,000 (excluding VAT), comprising approximately £45,000 for play equipment and £70,000 for associated labour, materials and installation works. Location of delivery: Enfield Park, Camelford, Cornwall, PL32 9PB. Anticipated delivery programme: Works are expected to commence in April 2027, with completion and final handover anticipated by 22 May 2027. The anticipated programme allows for an estimated 8-week lead-in period, followed by approximately 4-6 weeks for completion of the works. The contractor will be required to provide all equipment, materials, labour, transport, installation, project management and associated services necessary to deliver a complete, operational and safe inclusive play facility, ready for public use upon completion and formal handover to Camelford Town Council.",
+        "tenderSummary": "Camelford Accessible Play Project - Supply, Installation and Improvement of Inclusive Play Facilities at Enfield Park, Camelford, Cornwall Camelford Town Council is seeking to procure the supply, delivery, installation and associated construction works required to upgrade and enhance the existing play facilities at Enfield Park, Camelford, Cornwall, PL32 9PB. The project aims to create a modern, safe, fully accessible and inclusive play area suitable for children of different ages and abilities, responding to increased demand arising from recent housing developments within the town. The contract will include the design, supply, delivery and installation of a suitable range of modern, high-quality and inclusive play equipment. The contractor will be invited to propose an appropriate combination of play equipment, features and configurations that maximise play value, accessibility and inclusivity within the available site area and project budget. The proposed equipment should: - Provide a varied and stimulating play experience for children of different ages and abilities. - Incorporate inclusive and accessible play opportunities, including facilities suitable for wheelchair users and children with additional needs. - Offer a range of physical, sensory, social and imaginative play opportunities. - Encourage interaction and shared play between children with differing abilities. - Be robust, durable, low-maintenance and suitable for a public park environment. - Be designed and positioned to make effective use of the available space while maintaining appropriate safety clearances and accessible circulation routes. The Council welcomes alternative equipment proposals, innovative designs and different combinations of play features. Specific manufacturers, models or equipment types are not prescribed, and tenderers should demonstrate how their proposals will deliver the project's objectives and provide best value for money. All proposed equipment must be suitable for public play provision and comply with relevant playground safety standards and applicable regulations. In addition to the supply and installation of play equipment, the contractor will be required to undertake the associated site improvement and construction works, including: - Removal and appropriate disposal of existing play equipment. - Installation of the new play equipment, including all necessary foundations, fixings and associated installation works. - Removal and replacement of existing play area perimeter fencing, including associated gates. - Construction and installation of a new level, hard-surfaced footpath to provide accessible access to the play area. - Removal and replacement/upgrading of the existing play area flooring and safety surfacing. - All associated labour, materials, groundwork and finishing works necessary to complete the project. The contractor will be responsible for managing and coordinating the works, ensuring that all equipment and installations are suitable for public play provision, accessible and inclusive, and comply with relevant safety standards and applicable regulations. All works must be undertaken safely and efficiently, with appropriate consideration given to the continued operation of Enfield Park, public safety, site safeguarding and the protection of park users during the construction period. Estimated contract value: £115,000 (excluding VAT), comprising approximately £45,000 for play equipment and £70,000 for associated labour, materials and installation works. Location of delivery: Enfield Park, Camelford, Cornwall, PL32 9PB. Anticipated delivery programme: Works are expected to commence in April 2027, with completion and final handover anticipated by 22 May 2027. The anticipated programme allows for an estimated 8-week lead-in period, followed by approximately 4-6 weeks for completion of the works. The contractor will be required to provide all equipment, materials, labour, transport, installation, project management and associated services necessary to deliver a complete, operational and safe inclusive play facility, ready for public use upon completion and formal handover to Camelford Town Council.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/115569-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKK3",
+        "cpv": "37535200, 43325000, 45112723",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-115232-2026",
+        "title": "Youth Services Framework",
+        "authority": "Birmingham City Council",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "115232-2026",
+        "published": "2026-12-04",
+        "deadline": "2027-01-29",
+        "value": 660000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          10,
+          0
+        ],
+        "description": "The proposed procurement will establish a framework of providers to deliver a range of youth services interventions aimed at preventing and reducing serious violence. Services will focus on early intervention, targeted support and specialist provision targeted at safeguarding children and young people from harm. This will be an Open Framework under PA23.",
+        "tenderSummary": "The proposed procurement will establish a framework of providers to deliver a range of youth services interventions aimed at preventing and reducing serious violence. Services will focus on early intervention, targeted support and specialist provision targeted at safeguarding children and young people from harm. This will be an Open Framework under PA23.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/115232-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKG31",
+        "cpv": "73220000, 75200000, 80310000, 85322000, 98000000, 98133110",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [
+          "80000000"
+        ],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-114796-2026",
+        "title": "Bikeability Contract",
+        "authority": "North Northamptonshire Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "114796-2026",
+        "published": "2026-12-03",
+        "deadline": "2027-02-03",
+        "value": 1500000,
+        "currency": "GBP",
+        "stage": "Pipeline",
+        "scores": [
+          14,
+          18,
+          10,
+          10,
+          0
+        ],
+        "description": "Bikeability is 'cycling proficiency' for the 21st century, designed to give the next generation the skills and confidence to ride their bikes on today's roads. It is a national scheme, funded by the Department for Transport and run to national standards. There are three Bikeability levels, with each level designed to help improve children's cycling skills, no matter what they know already. The three Levels take trainees on a journey from the basics of balance and control, all the way through to planning and making a journey by themselves on busier roads. Children will typically start Bikeability lessons once they have learnt to ride a bike:  Level 1 will help new riders to control their bikes  Level 2 will help develop on-road skills and is usually tackled by children in Years 5 or 6, before leaving primary school  Level 3 teaches trainees how to ride in different and more challenging traffic situations and is usually completed by children of secondary school age North Northamptonshire Council offers Bikeability to all North Northamptonshire schools, including independents and youth groups (cubs, scouts, brownies, guides, etc.). North Northamptonshire Council (hereafter referred to as the \"Council\") intends to undertake an Open Procedure in accordance with the Procurement Act 2023 to appoint a suitably qualified and experienced provider to deliver the Bikeability cycle training programme across North Northamptonshire. The contract will be funded through Bikeability grant funding awarded by the Department for Transport.",
+        "tenderSummary": "Bikeability is 'cycling proficiency' for the 21st century, designed to give the next generation the skills and confidence to ride their bikes on today's roads. It is a national scheme, funded by the Department for Transport and run to national standards. There are three Bikeability levels, with each level designed to help improve children's cycling skills, no matter what they know already. The three Levels take trainees on a journey from the basics of balance and control, all the way through to planning and making a journey by themselves on busier roads. Children will typically start Bikeability lessons once they have learnt to ride a bike:  Level 1 will help new riders to control their bikes  Level 2 will help develop on-road skills and is usually tackled by children in Years 5 or 6, before leaving primary school  Level 3 teaches trainees how to ride in different and more challenging traffic situations and is usually completed by children of secondary school age North Northamptonshire Council offers Bikeability to all North Northamptonshire schools, including independents and youth groups (cubs, scouts, brownies, guides, etc.). North Northamptonshire Council (hereafter referred to as the \"Council\") intends to undertake an Open Procedure in accordance with the Procurement Act 2023 to appoint a suitably qualified and experienced provider to deliver the Bikeability cycle training programme across North Northamptonshire. The contract will be funded through Bikeability grant funding awarded by the Department for Transport.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/114796-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKF25",
+        "cpv": "80500000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000"
+        ],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-115029-2026",
+        "title": "The care leaver rough sleeping prevention programme – PA training",
+        "authority": "Department for Education",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "115029-2026",
+        "published": "2026-12-04",
+        "deadline": "2027-02-05",
+        "value": 565000,
+        "currency": "GBP",
+        "stage": "Pipeline",
+        "scores": [
+          14,
+          18,
+          10,
+          10,
+          0
+        ],
+        "description": "Care leavers face disproportionately high levels of homelessness and poorer life outcomes. Preventing care leaver homelessness is a key government priority, supporting DfE’s ambition to break the link between background and life chances, the Care Leaver Homelessness Reduction Action Plan and the commitment to end rough sleeping. The Action Plan aims to halve homelessness among care leavers under 25 by the end of this Parliament. Strengthening the Personal Adviser (PA) workforce is critical to sustainable prevention. We wish to procure a specialist provider to develop and deliver a PA training module focused on housing and homelessness prevention. Targeted training will strengthen their ability to: • Identify and address housing risks before crisis point. • Navigate housing systems and provide effective advice. • Improve joint working between children's services and housing authorities. • Support tenancy sustainment, independence and enduring relationships. This notice: • Does not signify the commencement of a competitive procurement • Does not constitute any commitment by the Department for Education to procure services • Does not create any obligation on the Department • Any funding estimates referenced are indicative only, are subject to DfE and HMT approval. The Department makes no commitment at this stage to the final scope or funding envelope of any future contractual activity. Cost estimates and contract length included are indicative and subject to change. The DfE is keen to maximise opportunities to participate in procurement for Small to Medium-sized Enterprises (SMEs) and Voluntary, Community and Social Enterprises (VCSEs). Consideration will also be given to consortia and collaborative bids from all forms of organisations.",
+        "tenderSummary": "Care leavers face disproportionately high levels of homelessness and poorer life outcomes. Preventing care leaver homelessness is a key government priority, supporting DfE’s ambition to break the link between background and life chances, the Care Leaver Homelessness Reduction Action Plan and the commitment to end rough sleeping. The Action Plan aims to halve homelessness among care leavers under 25 by the end of this Parliament. Strengthening the Personal Adviser (PA) workforce is critical to sustainable prevention. We wish to procure a specialist provider to develop and deliver a PA training module focused on housing and homelessness prevention. Targeted training will strengthen their ability to: • Identify and address housing risks before crisis point. • Navigate housing systems and provide effective advice. • Improve joint working between children's services and housing authorities. • Support tenancy sustainment, independence and enduring relationships. This notice: • Does not signify the commencement of a competitive procurement • Does not constitute any commitment by the Department for Education to procure services • Does not create any obligation on the Department • Any funding estimates referenced are indicative only, are subject to DfE and HMT approval. The Department makes no commitment at this stage to the final scope or funding envelope of any future contractual activity. Cost estimates and contract length included are indicative and subject to change. The DfE is keen to maximise opportunities to participate in procurement for Small to Medium-sized Enterprises (SMEs) and Voluntary, Community and Social Enterprises (VCSEs). Consideration will also be given to consortia and collaborative bids from all forms of organisations.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/115029-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "80510000, 80000000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000",
+          "80510000"
+        ],
+        "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
         "id": "fts-107124-2026",
         "title": "Maintenance and Replacement of Compressors and Driers across the London Underground Estate",
         "authority": "Transport for London",
@@ -13186,44 +14415,42 @@
         "demo": false
       }
     ],
-    "lastPartialUpdate": "2026-12-04T16:58:28.043Z"
+    "lastPartialUpdate": "2026-12-07T21:50:37.371Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-04T16:58:28.043Z-ec89e24f-25b8-496d-b36e-74683d030f96",
-    "attemptedAt": "2026-12-04T16:58:28.043Z",
-    "ok": false,
-    "status": "degraded",
-    "degraded": true,
-    "lastSuccessfulUpdate": "2026-12-03T10:12:28.482Z",
-    "retrievedCount": 2,
-    "totalCount": 325,
-    "sourceFailures": [
-      "FTS: FTS: request failed after retries"
-    ],
+    "attemptId": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+    "attemptedAt": "2026-12-07T21:50:37.371Z",
+    "ok": true,
+    "status": "healthy",
+    "degraded": false,
+    "lastSuccessfulUpdate": "2026-12-07T21:50:37.371Z",
+    "retrievedCount": 37,
+    "totalCount": 356,
+    "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-12-03T10:12:28.482Z",
-        "lastSuccessfulUpdate": "2026-12-03T10:12:28.482Z",
-        "lastAttemptAt": "2026-12-04T16:58:28.043Z",
-        "ok": false,
-        "error": "FTS: request failed after retries",
-        "retryNotBefore": null,
-        "interval": {
-          "from": "2026-12-02T10:12:28.482Z",
-          "to": "2026-12-04T16:58:28.043Z"
-        }
-      },
-      "Contracts Finder": {
-        "watermark": "2026-12-04T16:58:28.043Z",
-        "lastSuccessfulUpdate": "2026-12-04T16:58:28.043Z",
-        "lastAttemptAt": "2026-12-04T16:58:28.043Z",
+        "watermark": "2026-12-07T21:50:37.371Z",
+        "lastSuccessfulUpdate": "2026-12-07T21:50:37.371Z",
+        "lastAttemptAt": "2026-12-07T21:50:37.371Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
           "from": "2026-12-02T10:12:28.482Z",
-          "to": "2026-12-04T16:58:28.043Z"
+          "to": "2026-12-07T21:50:37.371Z"
+        }
+      },
+      "Contracts Finder": {
+        "watermark": "2026-12-07T21:50:37.371Z",
+        "lastSuccessfulUpdate": "2026-12-07T21:50:37.371Z",
+        "lastAttemptAt": "2026-12-07T21:50:37.371Z",
+        "ok": true,
+        "error": null,
+        "retryNotBefore": null,
+        "interval": {
+          "from": "2026-12-03T16:58:28.043Z",
+          "to": "2026-12-07T21:50:37.371Z"
         }
       }
     }
