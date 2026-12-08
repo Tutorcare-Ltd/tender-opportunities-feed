@@ -2,44 +2,44 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-12-07T21:50:37.371Z",
-      "lastSuccessfulUpdate": "2026-12-07T21:50:37.371Z",
-      "lastAttemptAt": "2026-12-07T21:50:37.371Z",
+      "watermark": "2026-12-08T20:22:58.238Z",
+      "lastSuccessfulUpdate": "2026-12-08T20:22:58.238Z",
+      "lastAttemptAt": "2026-12-08T20:22:58.238Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-02T10:12:28.482Z",
-        "to": "2026-12-07T21:50:37.371Z"
+        "from": "2026-12-06T21:50:37.371Z",
+        "to": "2026-12-08T20:22:58.238Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-12-07T21:50:37.371Z",
-      "lastSuccessfulUpdate": "2026-12-07T21:50:37.371Z",
-      "lastAttemptAt": "2026-12-07T21:50:37.371Z",
+      "watermark": "2026-12-08T20:22:58.238Z",
+      "lastSuccessfulUpdate": "2026-12-08T20:22:58.238Z",
+      "lastAttemptAt": "2026-12-08T20:22:58.238Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-03T16:58:28.043Z",
-        "to": "2026-12-07T21:50:37.371Z"
+        "from": "2026-12-06T21:50:37.371Z",
+        "to": "2026-12-08T20:22:58.238Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
-    "lastSuccessfulUpdate": "2026-12-07T21:50:37.371Z",
+    "buildId": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633",
+    "lastSuccessfulUpdate": "2026-12-08T20:22:58.238Z",
     "interval": {
-      "from": "2026-12-02T10:12:28.482Z",
-      "to": "2026-12-07T21:50:37.371Z"
+      "from": "2026-12-06T21:50:37.371Z",
+      "to": "2026-12-08T20:22:58.238Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
-    "retrievedCount": 37,
-    "totalCount": 356,
+    "retrievedCount": 16,
+    "totalCount": 362,
     "sourceFailures": [],
     "records": [
       {
@@ -119,7 +119,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633"
       },
       {
         "id": "cf-0517bf68-0a3f-4e09-8353-3a6e97560ef9-920373",
@@ -7567,7 +7568,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633"
       },
       {
         "id": "fts-106015-2026",
@@ -8582,6 +8584,49 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false,
+        "updatedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633"
+      },
+      {
+        "id": "fts-116330-2026",
+        "title": "Open Framework for Specialist Support and Therapies for Children and Young People with SEND",
+        "authority": "London Borough of Hounslow",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "116330-2026",
+        "published": "2026-12-08",
+        "deadline": "2026-12-11",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "The London Borough of Hounslow is seeking experienced providers for an open framework to provide Specialist Support and Therapies for Children and Young People with SEND. This open framework is established by the London Borough of Hounslow for use by the Authority, named Local Authorities and Educational Institutions, including all maintained schools, academies, free schools, special schools, pupil referral units, alternative provision settings, further education colleges, specialist post-16 institutions and other educational establishments within Greater London and the additional geographical areas specified in this notice. The Framework provides a compliant, quality-assured route for the Authority, schools, education settings, out of borough settings and other authorised Customers to purchase support from NHS, independent, voluntary and community sector and public service Providers. The open framework supports Section F delivery and may support assessment, advice, early intervention, graduated response, consultation, workforce development and AP outreach where an authorised call-off is made. It does not transfer or dilute any statutory duty held by the Authority, an education setting, an ICB, the NHS or another public body. • The Framework provides a compliant, quality-assured route for the Authority, schools, education settings, out of borough settings and other authorised Customers to purchase support from NHS, independent, voluntary and community sector and public service Providers. • The Framework supports Section F delivery and may support assessment, advice, early intervention, graduated response, consultation, workforce development and AP outreach where an authorised call-off is made. It does not transfer or dilute any statutory duty held by the Authority, an education setting, an ICB, the NHS or another public body. Hounslow is a diverse and mobile borough. The February 2025 SEND and AP Strategic Improvement Plan records a population of about 291,000, 188 languages, 79 schools serving around 48,000 pupils and more than 5,000 in-year school admissions. The same baseline records 3,100 active EHCPs in January 2024, equal to 4.5% of the school population, and SEN Support at 14.5% in 2023/24. • Demand is variable across the academic year and is affected by EHCP activity, annual reviews, statutory assessment, transitions, mid-year admissions, placement change, AP and attendance pressures, tribunal activity, out of borough placements and national SEND reform. No historic or forecast figure is a guaranteed call-off volume. • The Framework supports the SEND and AP Strategic Improvement Plan, One Hounslow needs-led funding, the developing Experts at Hand model and the requirement to strengthen oversight of therapy funding allocated to education settings. • The Framework principles are: Child-centred - The child's voice, aspirations, communication and lived experience shape plans, delivery and review. Timely and flexible -Customers can access suitable capacity, specialisms and delivery models without avoidable delay. Inclusive and preventative -Support strengthens participation, early intervention and mainstream inclusion without weakening statutory provision. Choice and continuity -Call-offs can consider need, family preference, continuity, location, capacity, quality and value. Transparent and comparable -Common standards, maximum prices and evidence requirements reduce unjustified variation and duplicate payment. Sustainable market -The open structure supports SMEs, sole practitioners, VCS, NHS and larger Providers through proportionate requirements. One system - Education, health, care and commissioned services work together with clear responsibilities and escalation routes. • Providers must comply with all legislation, statutory guidance, professional requirements and local procedures in force during the Framework and each call-off. References below include any successor or updated requirement.  Children Act 1989 and Children Act 2004.  Education Act 1996, including section 19, and Education Act 2002, including safeguarding duties.  Children and Families Act 2014, SEND Regulations 2014 and SEND Code of Practice.  Equality Act 2010, Human Rights Act 1998 and Mental Capacity Act 2005 where applicable.  Data Protection Act 2018, UK GDPR, common law confidentiality and records management requirements.  Health and Safety at Work etc. Act 1974 and associated regulations.  Procurement Act 2023 and Procurement Regulations 2024 where relevant to Framework and call-off awards.  Working Together to Safeguard Children 2026 and Keeping Children Safe in Education 2026.  DfE guidance on arranging AP, school attendance and non-school AP standards.  HCPC, RCSLT, RCOT, BPS, DECP, NICE and other competent-body requirements applicable to the ordered service. Appointment to the open framework gives no guaranteed work, expenditure, volume or exclusivity for any of the 4 lots. For further details please refer to the suite of tender documents available on the following link",
+        "tenderSummary": "The London Borough of Hounslow is seeking experienced providers for an open framework to provide Specialist Support and Therapies for Children and Young People with SEND. This open framework is established by the London Borough of Hounslow for use by the Authority, named Local Authorities and Educational Institutions, including all maintained schools, academies, free schools, special schools, pupil referral units, alternative provision settings, further education colleges, specialist post-16 institutions and other educational establishments within Greater London and the additional geographical areas specified in this notice. The Framework provides a compliant, quality-assured route for the Authority, schools, education settings, out of borough settings and other authorised Customers to purchase support from NHS, independent, voluntary and community sector and public service Providers. The open framework supports Section F delivery and may support assessment, advice, early intervention, graduated response, consultation, workforce development and AP outreach where an authorised call-off is made. It does not transfer or dilute any statutory duty held by the Authority, an education setting, an ICB, the NHS or another public body. • The Framework provides a compliant, quality-assured route for the Authority, schools, education settings, out of borough settings and other authorised Customers to purchase support from NHS, independent, voluntary and community sector and public service Providers. • The Framework supports Section F delivery and may support assessment, advice, early intervention, graduated response, consultation, workforce development and AP outreach where an authorised call-off is made. It does not transfer or dilute any statutory duty held by the Authority, an education setting, an ICB, the NHS or another public body. Hounslow is a diverse and mobile borough. The February 2025 SEND and AP Strategic Improvement Plan records a population of about 291,000, 188 languages, 79 schools serving around 48,000 pupils and more than 5,000 in-year school admissions. The same baseline records 3,100 active EHCPs in January 2024, equal to 4.5% of the school population, and SEN Support at 14.5% in 2023/24. • Demand is variable across the academic year and is affected by EHCP activity, annual reviews, statutory assessment, transitions, mid-year admissions, placement change, AP and attendance pressures, tribunal activity, out of borough placements and national SEND reform. No historic or forecast figure is a guaranteed call-off volume. • The Framework supports the SEND and AP Strategic Improvement Plan, One Hounslow needs-led funding, the developing Experts at Hand model and the requirement to strengthen oversight of therapy funding allocated to education settings. • The Framework principles are: Child-centred - The child's voice, aspirations, communication and lived experience shape plans, delivery and review. Timely and flexible -Customers can access suitable capacity, specialisms and delivery models without avoidable delay. Inclusive and preventative -Support strengthens participation, early intervention and mainstream inclusion without weakening statutory provision. Choice and continuity -Call-offs can consider need, family preference, continuity, location, capacity, quality and value. Transparent and comparable -Common standards, maximum prices and evidence requirements reduce unjustified variation and duplicate payment. Sustainable market -The open structure supports SMEs, sole practitioners, VCS, NHS and larger Providers through proportionate requirements. One system - Education, health, care and commissioned services work together with clear responsibilities and escalation routes. • Providers must comply with all legislation, statutory guidance, professional requirements and local procedures in force during the Framework and each call-off. References below include any successor or updated requirement.  Children Act 1989 and Children Act 2004.  Education Act 1996, including section 19, and Education Act 2002, including safeguarding duties.  Children and Families Act 2014, SEND Regulations 2014 and SEND Code of Practice.  Equality Act 2010, Human Rights Act 1998 and Mental Capacity Act 2005 where applicable.  Data Protection Act 2018, UK GDPR, common law confidentiality and records management requirements.  Health and Safety at Work etc. Act 1974 and associated regulations.  Procurement Act 2023 and Procurement Regulations 2024 where relevant to Framework and call-off awards.  Working Together to Safeguard Children 2026 and Keeping Children Safe in Education 2026.  DfE guidance on arranging AP, school attendance and non-school AP standards.  HCPC, RCSLT, RCOT, BPS, DECP, NICE and other competent-body requirements applicable to the ordered service. Appointment to the open framework gives no guaranteed work, expenditure, volume or exclusivity for any of the 4 lots. For further details please refer to the suite of tender documents available on the following link",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/116330-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKD1, UKF1, UKG12, UKG24, UKH23, UKH3, UKI, UKJ1, UKJ2, UKJ3, UKJ4, UKK25, UKL22",
+        "cpv": "80000000, 85000000",
+        "matchedKeywords": [
+          "safeguarding",
+          "workforce"
+        ],
+        "matchedCpvCodes": [
+          "80000000"
+        ],
+        "addedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633",
         "demo": false
       },
       {
@@ -11491,7 +11536,8 @@
           "80000000"
         ],
         "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633"
       },
       {
         "id": "fts-115614-2026",
@@ -11530,7 +11576,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633"
       },
       {
         "id": "fts-115311-2026",
@@ -11977,6 +12024,45 @@
         "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
         "demo": false,
         "updatedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d"
+      },
+      {
+        "id": "fts-116246-2026",
+        "title": "Knowsley Supported Lodgings and Emergency Bedspaces (Crash Bed) Enhanced Service",
+        "authority": "Knowsley Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "116246-2026",
+        "published": "2026-12-08",
+        "deadline": "2027-01-06",
+        "value": 2540000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "To provide suitable, safe and well supported live-in accommodation for young people aged 16-24 that enables focused recovery, reablement and progression to independence through the recruitment, training and support of appropriate Lodging Providers, referred to as Householders. Interventions will support young people to achieve positive change so that they have the confidence, skills, resilience and networks to move on safely, sustain accommodation, progress into education, employment, training or university where appropriate, and make a successful transition into adulthood.",
+        "tenderSummary": "To provide suitable, safe and well supported live-in accommodation for young people aged 16-24 that enables focused recovery, reablement and progression to independence through the recruitment, training and support of appropriate Lodging Providers, referred to as Householders. Interventions will support young people to achieve positive change so that they have the confidence, skills, resilience and networks to move on safely, sustain accommodation, progress into education, employment, training or university where appropriate, and make a successful transition into adulthood.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.the-chest.org.uk/",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "85311000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633",
+        "demo": false
       },
       {
         "id": "fts-108843-2026",
@@ -13418,7 +13504,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633"
       },
       {
         "id": "fts-115363-2026",
@@ -13853,7 +13940,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633"
       },
       {
         "id": "fts-104440-2026",
@@ -14050,7 +14138,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633"
       },
       {
         "id": "fts-115601-2026",
@@ -14089,7 +14178,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633"
       },
       {
         "id": "fts-115569-2026",
@@ -14128,7 +14218,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633"
       },
       {
         "id": "fts-115232-2026",
@@ -14257,6 +14348,123 @@
         "demo": false
       },
       {
+        "id": "fts-116328-2026",
+        "title": "Provision, Implementation and Support of a Financial Management System and Associated Services",
+        "authority": "Northern Ireland Assembly Commission",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "116328-2026",
+        "published": "2026-12-08",
+        "deadline": "2027-02-05",
+        "value": 1100000,
+        "currency": "GBP",
+        "stage": "Pipeline",
+        "scores": [
+          8,
+          18,
+          10,
+          10,
+          0
+        ],
+        "description": "Amendment to Planned Procurement Notice https://www.find-tender.service.gov.uk/Notice/104440-2026 The Assembly Commission wishes to advise the market of a change to the intended procurement procedure and estimated timeline for this requirement. The Planned Procurement Notice published on 3 November 2026 indicated that the Contracting Authority intended to undertake this procurement using a Competitive Flexible Procedure. The Assembly Commission has decided to conduct the procurement using the Open Procedure. The scope, objectives, anticipated contract value, contract duration and overall requirement remain unchanged from those described in the original Planned Procurement Notice. This amendment relates solely to the procurement procedure to be used and changes to the dates associated with the open procedure. The Assembly Commission anticipates publishing the Tender Notice in due course and interested suppliers are encouraged to continue to monitor Find a Tender for further information. Purpose of this Notice This Planned Procurement Notice relates to requirements that were the subject of a preliminary market engagement exercise undertaken by the Northern Ireland Assembly Commission (Assembly Commission) under Find a Tender Service reference 2026/S 000-080852. The engagement considered replacement solutions for HR, payroll and finance functions. Following engagement, the Assembly Commission intends to conduct separate procurements for HR & payroll and for finance solutions. This notice provides advance information to help potential suppliers assess the opportunity, identify any delivery partners and plan bid and demonstration resources. The Assembly Commission intends to rely on this notice as a qualifying planned procurement notice under section 15(3) of the Procurement Act 2023 to enable a reduced tendering period were permitted by section 54. This notice is not a call for competition; the tender notice and associated procurement documents will explain how to participate. Scope of Requirement The Assembly Commission intends to undertake two separate procurements for the provision, implementation and ongoing support of a modern human resources and payroll solution and a finance solution. The procurement forms part of the Assembly Commission's wider objective to modernise corporate systems and processes, improve user experience, strengthen organisational reporting and support data-driven decision making. Following completion of preliminary market engagement, the Assembly Commission intends to adopt a best-of-breed approach, procuring specialist solutions capable of operating within an integrated corporate services environment. The requirement is therefore not anticipated to comprise a single Enterprise Resource Planning (ERP) solution. Solutions should support an integrated user experience, effective data sharing, enhanced reporting and analytics, workflow automation, robust governance and security controls, and future scalability. The Assembly Commission is seeking solutions that support the delivery of: •Human Resources, including workforce administration, employee and manager self-service, recruitment, onboarding, learning, performance management and workforce reporting. •Payroll, including payroll administration, statutory compliance, reporting and integration with workforce data. •Finance, including financial accounting, budgeting, accounts payable and receivable, procurement-to-pay processes and financial reporting. This planned procurement notice relates to the finance solution requirement only. There is a separate planned procurement notice for the HR and payroll solution requirement. The Assembly Commission is not currently seeking to procure a single combined HR, payroll and finance ERP solution through this notice. The two separate contracts are expected to include software provision, implementation and configuration services, data migration, integration, training and ongoing support and maintenance. Outline Requirement - Finance Solution The Assembly Commission intends to procure a modern finance solution to support the delivery of its finance, accounting, budgeting, payment, reporting and financial control functions. This will be a separate procurement from the planned HR, payroll and pensions solution procurement. The system should have the technical capability to integrate with other best of breed applications such as finance and procurement and in doing so support integrated reporting. The system must ensure data is exchanged securely. The finance system is expected to support, as a minimum, core financial management and accounting functionality, including general ledger, chart of accounts, budgeting and forecasting, accounts payable, purchase-to-pay, accounts receivable, income management, banking, reconciliations, VAT, fixed assets, financial reporting and audit trails. The system should support robust financial governance, delegated authority controls, budgetary control, segregation of duties, workflow approvals, management information and statutory/accounting reporting requirements. The Assembly Commission is also likely to require functionality to support specific finance processes within a parliamentary context, including payments and claims relating to Assembly Members and political parties, supplier management, payment processing, expenditure reporting, commitments, accruals and financial analysis across relevant organisational, project, contract, Member, constituency and party dimensions. The solution will need to support secure access for authorised finance, procurement, budget-holder and other relevant users, with appropriate role-based permissions, auditability, reporting, document attachment, workflow, integration and data-retention capability. The Assembly Commission expects the solution to be capable of interfacing with relevant corporate systems and external services, including HR/payroll, banking, procurement/e-procurement, identity management, reporting tools and other systems where required. Associated services are expected to include system configuration, data migration and validation, integration, testing, user training, transition and go-live support, and ongoing maintenance and support, including updates to reflect applicable legislative changes. Detailed scope, functional and technical requirements, implementation arrangements and service levels will be set out in the tender documentation. At this stage, the Assembly Commission is seeking to provide advance notice to the market of the intended standalone finance solution procurement and to allow potential suppliers sufficient time to consider their capability, delivery model and interest in the opportunity. Estimated Value The Assembly Commission is currently finalising the business case for this project, but early estimates for the 8 year (5+1+1+1) contract which will cover licensing, implementation, support and maintenance and training is £1.1M exclusive of VAT. This early estimate is anticipated to cover implementation, support, maintenance and licensing for the finance solution. The Tender Notice will set out the final approved budget value.",
+        "tenderSummary": "Amendment to Planned Procurement Notice https://www.find-tender.service.gov.uk/Notice/104440-2026 The Assembly Commission wishes to advise the market of a change to the intended procurement procedure and estimated timeline for this requirement. The Planned Procurement Notice published on 3 November 2026 indicated that the Contracting Authority intended to undertake this procurement using a Competitive Flexible Procedure. The Assembly Commission has decided to conduct the procurement using the Open Procedure. The scope, objectives, anticipated contract value, contract duration and overall requirement remain unchanged from those described in the original Planned Procurement Notice. This amendment relates solely to the procurement procedure to be used and changes to the dates associated with the open procedure. The Assembly Commission anticipates publishing the Tender Notice in due course and interested suppliers are encouraged to continue to monitor Find a Tender for further information. Purpose of this Notice This Planned Procurement Notice relates to requirements that were the subject of a preliminary market engagement exercise undertaken by the Northern Ireland Assembly Commission (Assembly Commission) under Find a Tender Service reference 2026/S 000-080852. The engagement considered replacement solutions for HR, payroll and finance functions. Following engagement, the Assembly Commission intends to conduct separate procurements for HR & payroll and for finance solutions. This notice provides advance information to help potential suppliers assess the opportunity, identify any delivery partners and plan bid and demonstration resources. The Assembly Commission intends to rely on this notice as a qualifying planned procurement notice under section 15(3) of the Procurement Act 2023 to enable a reduced tendering period were permitted by section 54. This notice is not a call for competition; the tender notice and associated procurement documents will explain how to participate. Scope of Requirement The Assembly Commission intends to undertake two separate procurements for the provision, implementation and ongoing support of a modern human resources and payroll solution and a finance solution. The procurement forms part of the Assembly Commission's wider objective to modernise corporate systems and processes, improve user experience, strengthen organisational reporting and support data-driven decision making. Following completion of preliminary market engagement, the Assembly Commission intends to adopt a best-of-breed approach, procuring specialist solutions capable of operating within an integrated corporate services environment. The requirement is therefore not anticipated to comprise a single Enterprise Resource Planning (ERP) solution. Solutions should support an integrated user experience, effective data sharing, enhanced reporting and analytics, workflow automation, robust governance and security controls, and future scalability. The Assembly Commission is seeking solutions that support the delivery of: •Human Resources, including workforce administration, employee and manager self-service, recruitment, onboarding, learning, performance management and workforce reporting. •Payroll, including payroll administration, statutory compliance, reporting and integration with workforce data. •Finance, including financial accounting, budgeting, accounts payable and receivable, procurement-to-pay processes and financial reporting. This planned procurement notice relates to the finance solution requirement only. There is a separate planned procurement notice for the HR and payroll solution requirement. The Assembly Commission is not currently seeking to procure a single combined HR, payroll and finance ERP solution through this notice. The two separate contracts are expected to include software provision, implementation and configuration services, data migration, integration, training and ongoing support and maintenance. Outline Requirement - Finance Solution The Assembly Commission intends to procure a modern finance solution to support the delivery of its finance, accounting, budgeting, payment, reporting and financial control functions. This will be a separate procurement from the planned HR, payroll and pensions solution procurement. The system should have the technical capability to integrate with other best of breed applications such as finance and procurement and in doing so support integrated reporting. The system must ensure data is exchanged securely. The finance system is expected to support, as a minimum, core financial management and accounting functionality, including general ledger, chart of accounts, budgeting and forecasting, accounts payable, purchase-to-pay, accounts receivable, income management, banking, reconciliations, VAT, fixed assets, financial reporting and audit trails. The system should support robust financial governance, delegated authority controls, budgetary control, segregation of duties, workflow approvals, management information and statutory/accounting reporting requirements. The Assembly Commission is also likely to require functionality to support specific finance processes within a parliamentary context, including payments and claims relating to Assembly Members and political parties, supplier management, payment processing, expenditure reporting, commitments, accruals and financial analysis across relevant organisational, project, contract, Member, constituency and party dimensions. The solution will need to support secure access for authorised finance, procurement, budget-holder and other relevant users, with appropriate role-based permissions, auditability, reporting, document attachment, workflow, integration and data-retention capability. The Assembly Commission expects the solution to be capable of interfacing with relevant corporate systems and external services, including HR/payroll, banking, procurement/e-procurement, identity management, reporting tools and other systems where required. Associated services are expected to include system configuration, data migration and validation, integration, testing, user training, transition and go-live support, and ongoing maintenance and support, including updates to reflect applicable legislative changes. Detailed scope, functional and technical requirements, implementation arrangements and service levels will be set out in the tender documentation. At this stage, the Assembly Commission is seeking to provide advance notice to the market of the intended standalone finance solution procurement and to allow potential suppliers sufficient time to consider their capability, delivery model and interest in the opportunity. Estimated Value The Assembly Commission is currently finalising the business case for this project, but early estimates for the 8 year (5+1+1+1) contract which will cover licensing, implementation, support and maintenance and training is £1.1M exclusive of VAT. This early estimate is anticipated to cover implementation, support, maintenance and licensing for the finance solution. The Tender Notice will set out the final approved budget value.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27131",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKN06",
+        "cpv": "48442000, 72268000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633",
+        "demo": false
+      },
+      {
+        "id": "fts-116314-2026",
+        "title": "Provision, Implementation and Support of a Human Resource & Payroll System and Associated Services",
+        "authority": "Northern Ireland Assembly Commission",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "116314-2026",
+        "published": "2026-12-08",
+        "deadline": "2027-02-05",
+        "value": 1400000,
+        "currency": "GBP",
+        "stage": "Pipeline",
+        "scores": [
+          8,
+          18,
+          10,
+          10,
+          0
+        ],
+        "description": "Amendment to Planned Procurement Notice https://www.find-tender.service.gov.uk/Notice/104439-2026 The Northern Ireland Assembly Commission (Assembly Commission) wishes to advise the market of a change to the intended procurement procedure and estimated timeline for this requirement. The Planned Procurement Notice published on 3 November 2026 indicated that the Contracting Authority intended to undertake this procurement using a Competitive Flexible Procedure. The Assembly Commission has decided to conduct the procurement using the Open Procedure. The scope, objectives, anticipated contract value, contract duration and overall requirement remain unchanged from those described in the original Planned Procurement Notice. This amendment relates solely to the procurement procedure to be used and changes to the dates associated with the open procedure. The Assembly Commission anticipates publishing the Tender Notice in due course and interested suppliers are encouraged to continue to monitor Find a Tender for further information. Purpose of this Notice This Planned Procurement Notice relates to requirements that were the subject of a preliminary market engagement exercise undertaken by the Assembly Commission under Find a Tender Service reference 2026/S 000-080852. The engagement considered replacement solutions for HR, payroll and finance functions. Following engagement, the Assembly Commission intends to conduct separate procurements for HR & payroll and for finance solutions. This notice provides advance information to help potential suppliers assess the opportunity, identify any delivery partners and plan bid and demonstration resources. The Assembly Commission intends to rely on this notice as a qualifying planned procurement notice under section 15(3) of the Procurement Act 2023 to enable a reduced tendering period were permitted by section 54. This notice is not a call for competition; the tender notice and associated procurement documents will explain how to participate. Scope of Requirement The Assembly Commission intends to undertake two separate procurements for the provision, implementation and ongoing support of a modern human resources and payroll solution and a finance solution. The procurement forms part of the Assembly Commission's wider objective to modernise corporate systems and processes, improve user experience, strengthen organisational reporting and support data-driven decision making. Following completion of preliminary market engagement, the Assembly Commission intends to adopt a best-of-breed approach, procuring specialist solutions capable of operating within an integrated corporate services environment. The requirement is therefore not anticipated to comprise a single Enterprise Resource Planning (ERP) solution. Solutions should support an integrated user experience, effective data sharing, enhanced reporting and analytics, workflow automation, robust governance and security controls, and future scalability. The Assembly Commission is seeking solutions that support the delivery of: •Human resources, including workforce administration, employee and manager self-service, recruitment, onboarding, learning, performance management and workforce reporting. •Payroll, including payroll administration, statutory compliance, reporting and integration with workforce data. •Finance, including financial accounting, budgeting, accounts payable and receivable, procurement-to-pay processes and financial reporting. This planned procurement notice relates to the HR and payroll an solution requirement only. There will be a separate planned procurement notice for the finance solution requirement. The Assembly Commission is not currently seeking to procure a single combined HR, payroll and finance ERP solution through this notice. The two separate contracts are expected to include software provision, implementation and configuration services, data migration, integration, training and ongoing support and maintenance. Outline Requirement – HR & Payroll Solution The Assembly Commission intends to procure a modern HR, payroll and pensions solution and associated implementation and support services. This will be a separate procurement from the planned finance system procurement. The system should have the technical capability to integrate with other best of breed applications such as finance and procurement and in doing so support integrated reporting. The system must ensure data is exchanged securely. The anticipated HR solution scope includes the management of core personnel records and the end-to-end employee lifecycle. Solutions must support delivery of services such as - vacancy management, recruitment and onboarding, absence and leave management, learning and development, employee-relations case management, and employee and manager self-service. This is not an exhaustive list. The system should reduce duplicated data entry and manual processing and provide authorised users with timely, secure access to accurate information. Payroll functionality is expected to support multiple, independently controlled payrolls and pay groups, including payroll bureau arrangements for different employing bodies. It will need to accommodate individuals holding multiple or concurrent employment contracts, potentially with different employers, pay arrangements, pension schemes and leave entitlements. The anticipated scope includes configurable pay grades, allowances and deductions, statutory and occupational pay calculations, retrospective adjustments, payment outputs, HMRC submissions, reconciliations and payroll reporting. The requirement includes support for pension-related administration, employee and employer contributions, reporting and secure data exchange with relevant pension scheme administrators and providers. This is expected to cover Northern Ireland Civil Service pension arrangements, the Assembly Members’ Pension Scheme and pension schemes applicable to Members’ support staff and Party staff. Payroll processing numbers are estimated at 600 direct employees and 600 non-direct employees and payroll administrators are estimated at 30. The system will need to accommodate the Assembly Commission’s parliamentary operating context, including relevant HR, payroll or pension records and processes for Assembly Commission staff, Assembly Members, Members’ support staff, Party staff, Policing Board staff and pensioners, as applicable. Appropriate separation of records and access permissions will be required to reflect the different employing bodies and user groups. The system should provide secure, accessible self-service functionality, including access to payslips and P60s, permitted updates to personal information, leave requests and relevant approval workflows. Reporting capabilities should support operational management, workforce information, payroll and pension reporting, and Northern Ireland equality-monitoring requirements. Role-based access, confidentiality controls, audit trails, document management and records retention will be required throughout. Associated services are expected to include system configuration, data migration and validation, integration, testing, user training, transition and go-live support, and ongoing maintenance and support, including updates to reflect applicable legislative changes. Detailed scope, functional and technical requirements, implementation arrangements and service levels will be set out in the tender documentation. Estimated Value The Assembly Commission is currently finalising the business case for this project, but early estimates for the 8 year (5+1+1+1) contract which will cover licensing, implementation, support and maintenance and training is £1.4M exclusive of VAT. This early estimate is anticipated to cover implementation, support, maintenance and licensing for the HR and payroll solution. The Tender Notice will set out the final approved budget value.",
+        "tenderSummary": "Amendment to Planned Procurement Notice https://www.find-tender.service.gov.uk/Notice/104439-2026 The Northern Ireland Assembly Commission (Assembly Commission) wishes to advise the market of a change to the intended procurement procedure and estimated timeline for this requirement. The Planned Procurement Notice published on 3 November 2026 indicated that the Contracting Authority intended to undertake this procurement using a Competitive Flexible Procedure. The Assembly Commission has decided to conduct the procurement using the Open Procedure. The scope, objectives, anticipated contract value, contract duration and overall requirement remain unchanged from those described in the original Planned Procurement Notice. This amendment relates solely to the procurement procedure to be used and changes to the dates associated with the open procedure. The Assembly Commission anticipates publishing the Tender Notice in due course and interested suppliers are encouraged to continue to monitor Find a Tender for further information. Purpose of this Notice This Planned Procurement Notice relates to requirements that were the subject of a preliminary market engagement exercise undertaken by the Assembly Commission under Find a Tender Service reference 2026/S 000-080852. The engagement considered replacement solutions for HR, payroll and finance functions. Following engagement, the Assembly Commission intends to conduct separate procurements for HR & payroll and for finance solutions. This notice provides advance information to help potential suppliers assess the opportunity, identify any delivery partners and plan bid and demonstration resources. The Assembly Commission intends to rely on this notice as a qualifying planned procurement notice under section 15(3) of the Procurement Act 2023 to enable a reduced tendering period were permitted by section 54. This notice is not a call for competition; the tender notice and associated procurement documents will explain how to participate. Scope of Requirement The Assembly Commission intends to undertake two separate procurements for the provision, implementation and ongoing support of a modern human resources and payroll solution and a finance solution. The procurement forms part of the Assembly Commission's wider objective to modernise corporate systems and processes, improve user experience, strengthen organisational reporting and support data-driven decision making. Following completion of preliminary market engagement, the Assembly Commission intends to adopt a best-of-breed approach, procuring specialist solutions capable of operating within an integrated corporate services environment. The requirement is therefore not anticipated to comprise a single Enterprise Resource Planning (ERP) solution. Solutions should support an integrated user experience, effective data sharing, enhanced reporting and analytics, workflow automation, robust governance and security controls, and future scalability. The Assembly Commission is seeking solutions that support the delivery of: •Human resources, including workforce administration, employee and manager self-service, recruitment, onboarding, learning, performance management and workforce reporting. •Payroll, including payroll administration, statutory compliance, reporting and integration with workforce data. •Finance, including financial accounting, budgeting, accounts payable and receivable, procurement-to-pay processes and financial reporting. This planned procurement notice relates to the HR and payroll an solution requirement only. There will be a separate planned procurement notice for the finance solution requirement. The Assembly Commission is not currently seeking to procure a single combined HR, payroll and finance ERP solution through this notice. The two separate contracts are expected to include software provision, implementation and configuration services, data migration, integration, training and ongoing support and maintenance. Outline Requirement – HR & Payroll Solution The Assembly Commission intends to procure a modern HR, payroll and pensions solution and associated implementation and support services. This will be a separate procurement from the planned finance system procurement. The system should have the technical capability to integrate with other best of breed applications such as finance and procurement and in doing so support integrated reporting. The system must ensure data is exchanged securely. The anticipated HR solution scope includes the management of core personnel records and the end-to-end employee lifecycle. Solutions must support delivery of services such as - vacancy management, recruitment and onboarding, absence and leave management, learning and development, employee-relations case management, and employee and manager self-service. This is not an exhaustive list. The system should reduce duplicated data entry and manual processing and provide authorised users with timely, secure access to accurate information. Payroll functionality is expected to support multiple, independently controlled payrolls and pay groups, including payroll bureau arrangements for different employing bodies. It will need to accommodate individuals holding multiple or concurrent employment contracts, potentially with different employers, pay arrangements, pension schemes and leave entitlements. The anticipated scope includes configurable pay grades, allowances and deductions, statutory and occupational pay calculations, retrospective adjustments, payment outputs, HMRC submissions, reconciliations and payroll reporting. The requirement includes support for pension-related administration, employee and employer contributions, reporting and secure data exchange with relevant pension scheme administrators and providers. This is expected to cover Northern Ireland Civil Service pension arrangements, the Assembly Members’ Pension Scheme and pension schemes applicable to Members’ support staff and Party staff. Payroll processing numbers are estimated at 600 direct employees and 600 non-direct employees and payroll administrators are estimated at 30. The system will need to accommodate the Assembly Commission’s parliamentary operating context, including relevant HR, payroll or pension records and processes for Assembly Commission staff, Assembly Members, Members’ support staff, Party staff, Policing Board staff and pensioners, as applicable. Appropriate separation of records and access permissions will be required to reflect the different employing bodies and user groups. The system should provide secure, accessible self-service functionality, including access to payslips and P60s, permitted updates to personal information, leave requests and relevant approval workflows. Reporting capabilities should support operational management, workforce information, payroll and pension reporting, and Northern Ireland equality-monitoring requirements. Role-based access, confidentiality controls, audit trails, document management and records retention will be required throughout. Associated services are expected to include system configuration, data migration and validation, integration, testing, user training, transition and go-live support, and ongoing maintenance and support, including updates to reflect applicable legislative changes. Detailed scope, functional and technical requirements, implementation arrangements and service levels will be set out in the tender documentation. Estimated Value The Assembly Commission is currently finalising the business case for this project, but early estimates for the 8 year (5+1+1+1) contract which will cover licensing, implementation, support and maintenance and training is £1.4M exclusive of VAT. This early estimate is anticipated to cover implementation, support, maintenance and licensing for the HR and payroll solution. The Tender Notice will set out the final approved budget value.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27130",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKN06",
+        "cpv": "79631000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633",
+        "demo": false
+      },
+      {
+        "id": "fts-116200-2026",
+        "title": "Provision, Implementation and Support of a Financial Management System and Associated Services",
+        "authority": "Northern Ireland Assembly Commission",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "116200-2026",
+        "published": "2026-12-08",
+        "deadline": "2027-02-05",
+        "value": 1100000,
+        "currency": "GBP",
+        "stage": "Pipeline",
+        "scores": [
+          8,
+          18,
+          10,
+          10,
+          0
+        ],
+        "description": "Amendment to Planned Procurement Notice https://www.find-tender.service.gov.uk/Notice/104440-2026 The Assembly Commission wishes to advise the market of a change to the intended procurement procedure and estimated timeline for this requirement. The Planned Procurement Notice published on 3 November 2026 indicated that the Contracting Authority intended to undertake this procurement using a Competitive Flexible Procedure. The Assembly Commission has decided to conduct the procurement using the Open Procedure. The scope, objectives, anticipated contract value, contract duration and overall requirement remain unchanged from those described in the original Planned Procurement Notice. This amendment relates solely to the procurement procedure to be used and changes to the dates associated with the open procedure. The Assembly Commission anticipates publishing the Tender Notice in due course and interested suppliers are encouraged to continue to monitor Find a Tender for further information. Purpose of this Notice This Planned Procurement Notice relates to requirements that were the subject of a preliminary market engagement exercise undertaken by the Northern Ireland Assembly Commission (Assembly Commission) under Find a Tender Service reference 2026/S 000-080852. The engagement considered replacement solutions for HR, payroll and finance functions. Following engagement, the Assembly Commission intends to conduct separate procurements for HR & payroll and for finance solutions. This notice provides advance information to help potential suppliers assess the opportunity, identify any delivery partners and plan bid and demonstration resources. The Assembly Commission intends to rely on this notice as a qualifying planned procurement notice under section 15(3) of the Procurement Act 2023 to enable a reduced tendering period were permitted by section 54. This notice is not a call for competition; the tender notice and associated procurement documents will explain how to participate. Scope of Requirement The Assembly Commission intends to undertake two separate procurements for the provision, implementation and ongoing support of a modern human resources and payroll solution and a finance solution. The procurement forms part of the Assembly Commission's wider objective to modernise corporate systems and processes, improve user experience, strengthen organisational reporting and support data-driven decision making. Following completion of preliminary market engagement, the Assembly Commission intends to adopt a best-of-breed approach, procuring specialist solutions capable of operating within an integrated corporate services environment. The requirement is therefore not anticipated to comprise a single Enterprise Resource Planning (ERP) solution. Solutions should support an integrated user experience, effective data sharing, enhanced reporting and analytics, workflow automation, robust governance and security controls, and future scalability. The Assembly Commission is seeking solutions that support the delivery of: •Human Resources, including workforce administration, employee and manager self-service, recruitment, onboarding, learning, performance management and workforce reporting. •Payroll, including payroll administration, statutory compliance, reporting and integration with workforce data. •Finance, including financial accounting, budgeting, accounts payable and receivable, procurement-to-pay processes and financial reporting. This planned procurement notice relates to the finance solution requirement only. There is a separate planned procurement notice for the HR and payroll solution requirement. The Assembly Commission is not currently seeking to procure a single combined HR, payroll and finance ERP solution through this notice. The two separate contracts are expected to include software provision, implementation and configuration services, data migration, integration, training and ongoing support and maintenance. Outline Requirement - Finance Solution The Assembly Commission intends to procure a modern finance solution to support the delivery of its finance, accounting, budgeting, payment, reporting and financial control functions. This will be a separate procurement from the planned HR, payroll and pensions solution procurement. The system should have the technical capability to integrate with other best of breed applications such as finance and procurement and in doing so support integrated reporting. The system must ensure data is exchanged securely. The finance system is expected to support, as a minimum, core financial management and accounting functionality, including general ledger, chart of accounts, budgeting and forecasting, accounts payable, purchase-to-pay, accounts receivable, income management, banking, reconciliations, VAT, fixed assets, financial reporting and audit trails. The system should support robust financial governance, delegated authority controls, budgetary control, segregation of duties, workflow approvals, management information and statutory/accounting reporting requirements. The Assembly Commission is also likely to require functionality to support specific finance processes within a parliamentary context, including payments and claims relating to Assembly Members and political parties, supplier management, payment processing, expenditure reporting, commitments, accruals and financial analysis across relevant organisational, project, contract, Member, constituency and party dimensions. The solution will need to support secure access for authorised finance, procurement, budget-holder and other relevant users, with appropriate role-based permissions, auditability, reporting, document attachment, workflow, integration and data-retention capability. The Assembly Commission expects the solution to be capable of interfacing with relevant corporate systems and external services, including HR/payroll, banking, procurement/e-procurement, identity management, reporting tools and other systems where required. Associated services are expected to include system configuration, data migration and validation, integration, testing, user training, transition and go-live support, and ongoing maintenance and support, including updates to reflect applicable legislative changes. Detailed scope, functional and technical requirements, implementation arrangements and service levels will be set out in the tender documentation. At this stage, the Assembly Commission is seeking to provide advance notice to the market of the intended standalone finance solution procurement and to allow potential suppliers sufficient time to consider their capability, delivery model and interest in the opportunity. Estimated Value The Assembly Commission is currently finalising the business case for this project, but early estimates for the 8 year (5+1+1+1) contract which will cover licensing, implementation, support and maintenance and training is £1.1M exclusive of VAT. This early estimate is anticipated to cover implementation, support, maintenance and licensing for the finance solution. The Tender Notice will set out the final approved budget value.",
+        "tenderSummary": "Amendment to Planned Procurement Notice https://www.find-tender.service.gov.uk/Notice/104440-2026 The Assembly Commission wishes to advise the market of a change to the intended procurement procedure and estimated timeline for this requirement. The Planned Procurement Notice published on 3 November 2026 indicated that the Contracting Authority intended to undertake this procurement using a Competitive Flexible Procedure. The Assembly Commission has decided to conduct the procurement using the Open Procedure. The scope, objectives, anticipated contract value, contract duration and overall requirement remain unchanged from those described in the original Planned Procurement Notice. This amendment relates solely to the procurement procedure to be used and changes to the dates associated with the open procedure. The Assembly Commission anticipates publishing the Tender Notice in due course and interested suppliers are encouraged to continue to monitor Find a Tender for further information. Purpose of this Notice This Planned Procurement Notice relates to requirements that were the subject of a preliminary market engagement exercise undertaken by the Northern Ireland Assembly Commission (Assembly Commission) under Find a Tender Service reference 2026/S 000-080852. The engagement considered replacement solutions for HR, payroll and finance functions. Following engagement, the Assembly Commission intends to conduct separate procurements for HR & payroll and for finance solutions. This notice provides advance information to help potential suppliers assess the opportunity, identify any delivery partners and plan bid and demonstration resources. The Assembly Commission intends to rely on this notice as a qualifying planned procurement notice under section 15(3) of the Procurement Act 2023 to enable a reduced tendering period were permitted by section 54. This notice is not a call for competition; the tender notice and associated procurement documents will explain how to participate. Scope of Requirement The Assembly Commission intends to undertake two separate procurements for the provision, implementation and ongoing support of a modern human resources and payroll solution and a finance solution. The procurement forms part of the Assembly Commission's wider objective to modernise corporate systems and processes, improve user experience, strengthen organisational reporting and support data-driven decision making. Following completion of preliminary market engagement, the Assembly Commission intends to adopt a best-of-breed approach, procuring specialist solutions capable of operating within an integrated corporate services environment. The requirement is therefore not anticipated to comprise a single Enterprise Resource Planning (ERP) solution. Solutions should support an integrated user experience, effective data sharing, enhanced reporting and analytics, workflow automation, robust governance and security controls, and future scalability. The Assembly Commission is seeking solutions that support the delivery of: •Human Resources, including workforce administration, employee and manager self-service, recruitment, onboarding, learning, performance management and workforce reporting. •Payroll, including payroll administration, statutory compliance, reporting and integration with workforce data. •Finance, including financial accounting, budgeting, accounts payable and receivable, procurement-to-pay processes and financial reporting. This planned procurement notice relates to the finance solution requirement only. There is a separate planned procurement notice for the HR and payroll solution requirement. The Assembly Commission is not currently seeking to procure a single combined HR, payroll and finance ERP solution through this notice. The two separate contracts are expected to include software provision, implementation and configuration services, data migration, integration, training and ongoing support and maintenance. Outline Requirement - Finance Solution The Assembly Commission intends to procure a modern finance solution to support the delivery of its finance, accounting, budgeting, payment, reporting and financial control functions. This will be a separate procurement from the planned HR, payroll and pensions solution procurement. The system should have the technical capability to integrate with other best of breed applications such as finance and procurement and in doing so support integrated reporting. The system must ensure data is exchanged securely. The finance system is expected to support, as a minimum, core financial management and accounting functionality, including general ledger, chart of accounts, budgeting and forecasting, accounts payable, purchase-to-pay, accounts receivable, income management, banking, reconciliations, VAT, fixed assets, financial reporting and audit trails. The system should support robust financial governance, delegated authority controls, budgetary control, segregation of duties, workflow approvals, management information and statutory/accounting reporting requirements. The Assembly Commission is also likely to require functionality to support specific finance processes within a parliamentary context, including payments and claims relating to Assembly Members and political parties, supplier management, payment processing, expenditure reporting, commitments, accruals and financial analysis across relevant organisational, project, contract, Member, constituency and party dimensions. The solution will need to support secure access for authorised finance, procurement, budget-holder and other relevant users, with appropriate role-based permissions, auditability, reporting, document attachment, workflow, integration and data-retention capability. The Assembly Commission expects the solution to be capable of interfacing with relevant corporate systems and external services, including HR/payroll, banking, procurement/e-procurement, identity management, reporting tools and other systems where required. Associated services are expected to include system configuration, data migration and validation, integration, testing, user training, transition and go-live support, and ongoing maintenance and support, including updates to reflect applicable legislative changes. Detailed scope, functional and technical requirements, implementation arrangements and service levels will be set out in the tender documentation. At this stage, the Assembly Commission is seeking to provide advance notice to the market of the intended standalone finance solution procurement and to allow potential suppliers sufficient time to consider their capability, delivery model and interest in the opportunity. Estimated Value The Assembly Commission is currently finalising the business case for this project, but early estimates for the 8 year (5+1+1+1) contract which will cover licensing, implementation, support and maintenance and training is £1.1M exclusive of VAT. This early estimate is anticipated to cover implementation, support, maintenance and licensing for the finance solution. The Tender Notice will set out the final approved budget value.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/116200-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKN06",
+        "cpv": "48442000, 72268000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633",
+        "demo": false
+      },
+      {
         "id": "fts-107124-2026",
         "title": "Maintenance and Replacement of Compressors and Driers across the London Underground Estate",
         "authority": "Transport for London",
@@ -14376,6 +14584,45 @@
         "demo": false
       },
       {
+        "id": "fts-116162-2026",
+        "title": "Leisure and Wellbeing Services Contract",
+        "authority": "Tameside Metropolitan Borough Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "116162-2026",
+        "published": "2026-12-08",
+        "deadline": "2027-03-19",
+        "value": 217200000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "The Authority is seeking to appoint a partner to deliver its Leisure and Wellbeing Service Contract, comprising three integrated service elements: • Leisure and Active Wellbeing Centres • Active Communities • System Leadership The Contract includes the management, operation and maintenance of eight leisure and wellbeing facilities comprising Copley Leisure Centre, Hyde Leisure Centre, iTrain, Ken Ward Leisure Centre, Medlock Leisure Centre, Oxford Park Leisure Centre, Tameside Wellness Centre and the Cycle Circuit. The facilities currently support a health and fitness membership base of approximately 15,000 members and a learn to swim programme serving around 88,600 participants annually. The successful Operator will be responsible for delivering a modern, inclusive and financially sustainable Leisure and Wellbeing Service that supports the Council's strategic ambitions for healthier, more active and more resilient communities. In addition to operating and maintaining the leisure facilities, the Operator will be required to deliver an Active Communities programme focused on increasing participation in physical activity, improving health and wellbeing outcomes and reducing inequalities, particularly amongst residents and communities most at risk of inactivity and poor health outcomes. Through the System Leadership element of the Contract, the Operator will work collaboratively with the Council, health partners, community organisations, educational establishments and other stakeholders to support a joined-up approach to physical activity, health improvement and wellbeing across the Borough. The Contract is intended to deliver the following outcomes: • Increased participation in sport, physical activity and wellbeing opportunities across all communities. • Reduced levels of physical inactivity and improved health and wellbeing outcomes. • Improved access to physical activity opportunities for under-represented groups and communities experiencing health inequalities. • Increased community-based provision delivered in neighbourhoods, parks, open spaces and community settings. • Strong partnership working across the wider physical activity, health and wellbeing system. • Increased volunteering, skills development and employment opportunities. • Greater levels of external investment secured to support physical activity, wellbeing and community development initiatives. • Financially sustainable, high-quality leisure and wellbeing services and facilities. • Delivery of the Council's environmental sustainability objectives through efficient and sustainable service delivery. The Council has recently completed condition surveys across its leisure estate and is developing a Leisure Investment Strategy to inform future investment priorities. This includes consideration of a replacement facility for Ashton Leisure Centre and future investment options across the wider leisure portfolio, including Copley Leisure Centre. Commencing on 1st April 2028, the Contract is for 10 years, with an option to extend, by mutual consent, for up to a total of 10-years, whether through a single or multiple extension agreements. The total possible Contract duration, including extension provision, will therefore be 20 years. This procurement will result in a light touch concessions contract. The estimated concession value is £217,200,000 over the full contract term. The value represents the estimated turnover that may be generated by the successful provider through delivery of the concession and should not be interpreted as guaranteed revenue by the Authority. -- Tameside Council will be hosting a Virtual Bidder Session on 18th December, from 2:00pm to 4:00pm. Suppliers wishing to attend are requested to confirm attendee details via The Chest e-tendering portal. Further information on this session will also be issued through The Chest.",
+        "tenderSummary": "The Authority is seeking to appoint a partner to deliver its Leisure and Wellbeing Service Contract, comprising three integrated service elements: • Leisure and Active Wellbeing Centres • Active Communities • System Leadership The Contract includes the management, operation and maintenance of eight leisure and wellbeing facilities comprising Copley Leisure Centre, Hyde Leisure Centre, iTrain, Ken Ward Leisure Centre, Medlock Leisure Centre, Oxford Park Leisure Centre, Tameside Wellness Centre and the Cycle Circuit. The facilities currently support a health and fitness membership base of approximately 15,000 members and a learn to swim programme serving around 88,600 participants annually. The successful Operator will be responsible for delivering a modern, inclusive and financially sustainable Leisure and Wellbeing Service that supports the Council's strategic ambitions for healthier, more active and more resilient communities. In addition to operating and maintaining the leisure facilities, the Operator will be required to deliver an Active Communities programme focused on increasing participation in physical activity, improving health and wellbeing outcomes and reducing inequalities, particularly amongst residents and communities most at risk of inactivity and poor health outcomes. Through the System Leadership element of the Contract, the Operator will work collaboratively with the Council, health partners, community organisations, educational establishments and other stakeholders to support a joined-up approach to physical activity, health improvement and wellbeing across the Borough. The Contract is intended to deliver the following outcomes: • Increased participation in sport, physical activity and wellbeing opportunities across all communities. • Reduced levels of physical inactivity and improved health and wellbeing outcomes. • Improved access to physical activity opportunities for under-represented groups and communities experiencing health inequalities. • Increased community-based provision delivered in neighbourhoods, parks, open spaces and community settings. • Strong partnership working across the wider physical activity, health and wellbeing system. • Increased volunteering, skills development and employment opportunities. • Greater levels of external investment secured to support physical activity, wellbeing and community development initiatives. • Financially sustainable, high-quality leisure and wellbeing services and facilities. • Delivery of the Council's environmental sustainability objectives through efficient and sustainable service delivery. The Council has recently completed condition surveys across its leisure estate and is developing a Leisure Investment Strategy to inform future investment priorities. This includes consideration of a replacement facility for Ashton Leisure Centre and future investment options across the wider leisure portfolio, including Copley Leisure Centre. Commencing on 1st April 2028, the Contract is for 10 years, with an option to extend, by mutual consent, for up to a total of 10-years, whether through a single or multiple extension agreements. The total possible Contract duration, including extension provision, will therefore be 20 years. This procurement will result in a light touch concessions contract. The estimated concession value is £217,200,000 over the full contract term. The value represents the estimated turnover that may be generated by the successful provider through delivery of the concession and should not be interpreted as guaranteed revenue by the Authority. -- Tameside Council will be hosting a Virtual Bidder Session on 18th December, from 2:00pm to 4:00pm. Suppliers wishing to attend are requested to confirm attendee details via The Chest e-tendering portal. Further information on this session will also be issued through The Chest.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/116162-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "85100000, 85323000, 92000000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633",
+        "demo": false
+      },
+      {
         "id": "cf-e92582f5-95e5-461d-8a9f-675c50df724a-920293",
         "title": "Fire safety works and curtain walling - Bicton - Accommodation blocks",
         "authority": "Cornwall College",
@@ -14415,42 +14662,42 @@
         "demo": false
       }
     ],
-    "lastPartialUpdate": "2026-12-07T21:50:37.371Z"
+    "lastPartialUpdate": "2026-12-08T20:22:58.238Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
-    "attemptedAt": "2026-12-07T21:50:37.371Z",
+    "attemptId": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633",
+    "attemptedAt": "2026-12-08T20:22:58.238Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-12-07T21:50:37.371Z",
-    "retrievedCount": 37,
-    "totalCount": 356,
+    "lastSuccessfulUpdate": "2026-12-08T20:22:58.238Z",
+    "retrievedCount": 16,
+    "totalCount": 362,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-12-07T21:50:37.371Z",
-        "lastSuccessfulUpdate": "2026-12-07T21:50:37.371Z",
-        "lastAttemptAt": "2026-12-07T21:50:37.371Z",
+        "watermark": "2026-12-08T20:22:58.238Z",
+        "lastSuccessfulUpdate": "2026-12-08T20:22:58.238Z",
+        "lastAttemptAt": "2026-12-08T20:22:58.238Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-02T10:12:28.482Z",
-          "to": "2026-12-07T21:50:37.371Z"
+          "from": "2026-12-06T21:50:37.371Z",
+          "to": "2026-12-08T20:22:58.238Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-12-07T21:50:37.371Z",
-        "lastSuccessfulUpdate": "2026-12-07T21:50:37.371Z",
-        "lastAttemptAt": "2026-12-07T21:50:37.371Z",
+        "watermark": "2026-12-08T20:22:58.238Z",
+        "lastSuccessfulUpdate": "2026-12-08T20:22:58.238Z",
+        "lastAttemptAt": "2026-12-08T20:22:58.238Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-03T16:58:28.043Z",
-          "to": "2026-12-07T21:50:37.371Z"
+          "from": "2026-12-06T21:50:37.371Z",
+          "to": "2026-12-08T20:22:58.238Z"
         }
       }
     }
