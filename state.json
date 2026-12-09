@@ -2,44 +2,44 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-12-08T20:22:58.238Z",
-      "lastSuccessfulUpdate": "2026-12-08T20:22:58.238Z",
-      "lastAttemptAt": "2026-12-08T20:22:58.238Z",
+      "watermark": "2026-12-09T23:25:56.713Z",
+      "lastSuccessfulUpdate": "2026-12-09T23:25:56.713Z",
+      "lastAttemptAt": "2026-12-09T23:25:56.713Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-06T21:50:37.371Z",
-        "to": "2026-12-08T20:22:58.238Z"
+        "from": "2026-12-07T20:22:58.238Z",
+        "to": "2026-12-09T23:25:56.713Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-12-08T20:22:58.238Z",
-      "lastSuccessfulUpdate": "2026-12-08T20:22:58.238Z",
-      "lastAttemptAt": "2026-12-08T20:22:58.238Z",
+      "watermark": "2026-12-09T23:25:56.713Z",
+      "lastSuccessfulUpdate": "2026-12-09T23:25:56.713Z",
+      "lastAttemptAt": "2026-12-09T23:25:56.713Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-06T21:50:37.371Z",
-        "to": "2026-12-08T20:22:58.238Z"
+        "from": "2026-12-07T20:22:58.238Z",
+        "to": "2026-12-09T23:25:56.713Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633",
-    "lastSuccessfulUpdate": "2026-12-08T20:22:58.238Z",
+    "buildId": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
+    "lastSuccessfulUpdate": "2026-12-09T23:25:56.713Z",
     "interval": {
-      "from": "2026-12-06T21:50:37.371Z",
-      "to": "2026-12-08T20:22:58.238Z"
+      "from": "2026-12-07T20:22:58.238Z",
+      "to": "2026-12-09T23:25:56.713Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
     "retrievedCount": 16,
-    "totalCount": 362,
+    "totalCount": 372,
     "sourceFailures": [],
     "records": [
       {
@@ -8627,6 +8627,54 @@
           "80000000"
         ],
         "addedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633",
+        "demo": false,
+        "updatedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062"
+      },
+      {
+        "id": "fts-116486-2026",
+        "title": "Mandatory Training for students enrolled on Healthcare programmes Framework Agreement",
+        "authority": "University of Greenwich",
+        "category": "First aid",
+        "source": "FTS",
+        "noticeId": "116486-2026",
+        "published": "2026-12-09",
+        "deadline": "2026-12-11",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "The University of Greenwich and the University of Kent successfully completed their merger on 3 August 2026, to create the new London and South East University Group - to be known as LASE. LASE is seeking to establish a Framework Agreement for the provision of additional resource, on an as-needed basis, to deliver mandatory training for students enrolled on healthcare programmes. The Framework is divided into two lots: Lot 1 – Resuscitation / Basic Life Support (BLS) Training and Moving and Handling Training Lot 2 – Conflict Resolution Training and Breakaway Training One Provider will be appointed to each Lot. The framework is being designed to supply services to LASE member institutions, and those of its subsidiaries and eligible partner institution the Kent and Medway Medical School, which is a partnership between Canterbury Christ Church University and the University of Kent. The first call-off contract will be awarded at the same time as the Framework Agreement. To respond to this opportunity, please click here: https://www.delta-esourcing.com/respond/2WM3TEYUJP If suppliers experience any issues accessing this opportunity, they should contact the Delta Helpdesk for assistance quoting the Reference Number: 1060034026 and the Access Code: 2WM3TEYUJP. The Delta Helpdesk operates Monday to Friday, 8:00 am to 6:00 pm (GMT), excluding bank holidays. You can contact the Helpdesk by calling +44 800 923 9236.",
+        "tenderSummary": "The University of Greenwich and the University of Kent successfully completed their merger on 3 August 2026, to create the new London and South East University Group - to be known as LASE. LASE is seeking to establish a Framework Agreement for the provision of additional resource, on an as-needed basis, to deliver mandatory training for students enrolled on healthcare programmes. The Framework is divided into two lots: Lot 1 – Resuscitation / Basic Life Support (BLS) Training and Moving and Handling Training Lot 2 – Conflict Resolution Training and Breakaway Training One Provider will be appointed to each Lot. The framework is being designed to supply services to LASE member institutions, and those of its subsidiaries and eligible partner institution the Kent and Medway Medical School, which is a partnership between Canterbury Christ Church University and the University of Kent. The first call-off contract will be awarded at the same time as the Framework Agreement. To respond to this opportunity, please click here: https://www.delta-esourcing.com/respond/2WM3TEYUJP If suppliers experience any issues accessing this opportunity, they should contact the Delta Helpdesk for assistance quoting the Reference Number: 1060034026 and the Access Code: 2WM3TEYUJP. The Delta Helpdesk operates Monday to Friday, 8:00 am to 6:00 pm (GMT), excluding bank holidays. You can contact the Helpdesk by calling +44 800 923 9236.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/116486-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKJ",
+        "cpv": "80500000, 80510000, 80521000, 80550000, 80560000, 80561000, 80562000",
+        "matchedKeywords": [
+          "resuscitation"
+        ],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000",
+          "80510000",
+          "80550000",
+          "80560000",
+          "80561000",
+          "80562000"
+        ],
+        "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
         "demo": false
       },
       {
@@ -12062,7 +12110,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062"
       },
       {
         "id": "fts-108843-2026",
@@ -12702,6 +12751,45 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-116630-2026",
+        "title": "SN260781 - Regulation 44 Independent Monitoring Service",
+        "authority": "Kent County Council",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "116630-2026",
+        "published": "2026-12-09",
+        "deadline": "2027-01-08",
+        "value": 232848,
+        "currency": "GBP",
+        "stage": "Pipeline",
+        "scores": [
+          14,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "Kent County Council has a statutory duty under the Children’s Homes (England) Regulations 2015 to ensure that independent Regulation 44 visits are undertaken for all its registered children’s homes. This includes KCC’s in-house overnight short break provision and homes for Unaccompanied Asylum-Seeking Children (UASC). The purpose of this Procurement exercise is to secure a compliant, independent and sustainable visiting service from 1 May 2027. The service will provide external scrutiny of safeguarding, leadership, quality of care, children’s lived experience, regulatory compliance and the effectiveness of improvement actions within each home. For more information about this opportunity, please visit the eSourcing portal at: https://www.delta-esourcing.com/tenders/UK-UK-Maidstone:-Health-and-social-work-services./F8D6P478W4 To respond to this opportunity, please click here: https://www.delta-esourcing.com/respond/F8D6P478W4",
+        "tenderSummary": "Kent County Council has a statutory duty under the Children’s Homes (England) Regulations 2015 to ensure that independent Regulation 44 visits are undertaken for all its registered children’s homes. This includes KCC’s in-house overnight short break provision and homes for Unaccompanied Asylum-Seeking Children (UASC). The purpose of this Procurement exercise is to secure a compliant, independent and sustainable visiting service from 1 May 2027. The service will provide external scrutiny of safeguarding, leadership, quality of care, children’s lived experience, regulatory compliance and the effectiveness of improvement actions within each home. For more information about this opportunity, please visit the eSourcing portal at: https://www.delta-esourcing.com/tenders/UK-UK-Maidstone:-Health-and-social-work-services./F8D6P478W4 To respond to this opportunity, please click here: https://www.delta-esourcing.com/respond/F8D6P478W4",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/116630-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKJ4",
+        "cpv": "85000000",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
         "demo": false
       },
       {
@@ -13664,6 +13752,123 @@
         "demo": false
       },
       {
+        "id": "fts-116666-2026",
+        "title": "Framework for the Provision of Special Educational Needs and Disabilities Therapy and Support",
+        "authority": "Norfolk County Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "116666-2026",
+        "published": "2026-12-09",
+        "deadline": "2027-01-15",
+        "value": 16000000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "Norfolk County Council wish to procure a Light Touch flexible framework for the provision of special education needs and disability (SEND) services for children and young people (CYP) aged 0 - 25 years old, that require specialist support for tribunal-related services as part of statutory SEND duties. The framework has been divided into three Lots to align with professional specialisms; Lot 1 Educational Psychology, Lot 2 Occupational Therapy and Lot 3 Speech & Language Therapy. This framework is for existing providers who currently deliver services that align with this framework to Norfolk CYP and welcomes new providers who do not currently offer these services in Norfolk. There is no upper limit to the number of providers on each Lot; providers should note that there is no guarantee of work commissioned under this framework. The expectation of delivering services contracted from this framework: • Consultation and assessments • Providing high quality therapies Education, Health and Care Needs Assessment (EHCNA) • Contributing evidence based recommendations to Education, Health Care Plans (EHCPs) • Support annual reviews • Targeted and specialist interventions • Workforce development and training • Collaborate and co-production with NCC partners • Reporting requirements that are time sensitive • Focus on expected outcomes supporting the CYP • Improve education engagement and attendance",
+        "tenderSummary": "Norfolk County Council wish to procure a Light Touch flexible framework for the provision of special education needs and disability (SEND) services for children and young people (CYP) aged 0 - 25 years old, that require specialist support for tribunal-related services as part of statutory SEND duties. The framework has been divided into three Lots to align with professional specialisms; Lot 1 Educational Psychology, Lot 2 Occupational Therapy and Lot 3 Speech & Language Therapy. This framework is for existing providers who currently deliver services that align with this framework to Norfolk CYP and welcomes new providers who do not currently offer these services in Norfolk. There is no upper limit to the number of providers on each Lot; providers should note that there is no guarantee of work commissioned under this framework. The expectation of delivering services contracted from this framework: • Consultation and assessments • Providing high quality therapies Education, Health and Care Needs Assessment (EHCNA) • Contributing evidence based recommendations to Education, Health Care Plans (EHCPs) • Support annual reviews • Targeted and specialist interventions • Workforce development and training • Collaborate and co-production with NCC partners • Reporting requirements that are time sensitive • Focus on expected outcomes supporting the CYP • Improve education engagement and attendance",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/116666-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKH15, UKH16, UKH17",
+        "cpv": "85300000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
+        "demo": false
+      },
+      {
+        "id": "fts-116655-2026",
+        "title": "Seasonal Beds and Planting",
+        "authority": "Seaford Town Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "116655-2026",
+        "published": "2026-12-09",
+        "deadline": "2027-01-15",
+        "value": 70000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "Seaford Town Council (\"The Council\") invites tenders for the provision of horticulture and planting services across various sites within the Town Council's land portfolio. The Council is seeking a knowledgeable, proactive, and creative Contractor to enhance the appearance of Seaford through high-quality planting and horticultural care. The sites covered by this contract play an important role in the character and attractiveness of the town, providing opportunities to create vibrant, colourful, and flourishing public spaces for residents and visitors to enjoy. The successful Contractor will be entrusted with an important role in maintaining and improving these spaces, bringing their horticultural expertise, initiative, and creativity to deliver attractive planting schemes and consistently high standards throughout the seasons. The Council welcomes fresh ideas and practical suggestions that will help make the most of each site and continually enhance the town's appearance. The Contractor will be expected to deliver the services in a manner that: Maintains healthy, thriving, and visually attractive planting at all designated sites throughout the year. Enhances the character and appearance of the town through thoughtful planting and seasonal interest. Demonstrates horticultural expertise, initiative and a commitment to high standards. Protects the environment through responsible and sustainable working practices. Ensures the safety of the public, Council staff, and the Contractor's workforce. Complies with all relevant legislation, regulations, Town and District Council policies. Where appropriate, consideration should be given to drought resistant plants and plants that provide benefit to native pollinators",
+        "tenderSummary": "Seaford Town Council (\"The Council\") invites tenders for the provision of horticulture and planting services across various sites within the Town Council's land portfolio. The Council is seeking a knowledgeable, proactive, and creative Contractor to enhance the appearance of Seaford through high-quality planting and horticultural care. The sites covered by this contract play an important role in the character and attractiveness of the town, providing opportunities to create vibrant, colourful, and flourishing public spaces for residents and visitors to enjoy. The successful Contractor will be entrusted with an important role in maintaining and improving these spaces, bringing their horticultural expertise, initiative, and creativity to deliver attractive planting schemes and consistently high standards throughout the seasons. The Council welcomes fresh ideas and practical suggestions that will help make the most of each site and continually enhance the town's appearance. The Contractor will be expected to deliver the services in a manner that: Maintains healthy, thriving, and visually attractive planting at all designated sites throughout the year. Enhances the character and appearance of the town through thoughtful planting and seasonal interest. Demonstrates horticultural expertise, initiative and a commitment to high standards. Protects the environment through responsible and sustainable working practices. Ensures the safety of the public, Council staff, and the Contractor's workforce. Complies with all relevant legislation, regulations, Town and District Council policies. Where appropriate, consideration should be given to drought resistant plants and plants that provide benefit to native pollinators",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27247",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "77300000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
+        "demo": false
+      },
+      {
+        "id": "cf-6d67c2b7-eeca-42cb-b8f4-47792a9e923c-924117",
+        "title": "Seasonal Beds and Planting Contract",
+        "authority": "Seaford Town Council",
+        "category": "Learning & development",
+        "source": "Contracts Finder",
+        "noticeId": "6d67c2b7-eeca-42cb-b8f4-47792a9e923c-924117",
+        "published": "2026-12-09",
+        "deadline": "2027-01-15",
+        "value": 70000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "Seaford Town Council (\"The Council\") invites tenders for the provision of horticulture and planting services across various sites within the Town Council's land portfolio. The Council is seeking a knowledgeable, proactive, and creative Contractor to enhance the appearance of Seaford through high-quality planting and horticultural care. The sites covered by this contract play an important role in the character and attractiveness of the town, providing opportunities to create vibrant, colourful, and flourishing public spaces for residents and visitors to enjoy. The successful Contractor will be entrusted with an important role in maintaining and improving these spaces, bringing their horticultural expertise, initiative, and creativity to deliver attractive planting schemes and consistently high standards throughout the seasons. The Council welcomes fresh ideas and practical suggestions that will help make the most of each site and continually enhance the town's appearance. The Contractor will be expected to deliver the services in a manner that: Maintains healthy, thriving, and visually attractive planting at all designated sites throughout the year. Enhances the character and appearance of the town through thoughtful planting and seasonal interest. Demonstrates horticultural expertise, initiative and a commitment to high standards. Protects the environment through responsible and sustainable working practices. Ensures the safety of the public, Council staff, and the Contractor's workforce. Complies with all relevant legislation, regulations, Town and District Council policies. Where appropriate, consideration should be given to drought resistant plants and plants that provide benefit to native pollinators.",
+        "tenderSummary": "Seaford Town Council (\"The Council\") invites tenders for the provision of horticulture and planting services across various sites within the Town Council's land portfolio. The Council is seeking a knowledgeable, proactive, and creative Contractor to enhance the appearance of Seaford through high-quality planting and horticultural care. The sites covered by this contract play an important role in the character and attractiveness of the town, providing opportunities to create vibrant, colourful, and flourishing public spaces for residents and visitors to enjoy. The successful Contractor will be entrusted with an important role in maintaining and improving these spaces, bringing their horticultural expertise, initiative, and creativity to deliver attractive planting schemes and consistently high standards throughout the seasons. The Council welcomes fresh ideas and practical suggestions that will help make the most of each site and continually enhance the town's appearance. The Contractor will be expected to deliver the services in a manner that: Maintains healthy, thriving, and visually attractive planting at all designated sites throughout the year. Enhances the character and appearance of the town through thoughtful planting and seasonal interest. Demonstrates horticultural expertise, initiative and a commitment to high standards. Protects the environment through responsible and sustainable working practices. Ensures the safety of the public, Council staff, and the Contractor's workforce. Complies with all relevant legislation, regulations, Town and District Council policies. Where appropriate, consideration should be given to drought resistant plants and plants that provide benefit to native pollinators.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "2027-03-31 to 2029-03-31",
+        "url": "https://www.contractsfinder.service.gov.uk/Notice/6d67c2b7-eeca-42cb-b8f4-47792a9e923c",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "bn25",
+        "cpv": "77300000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
+        "demo": false
+      },
+      {
         "id": "fts-112553-2026",
         "title": "UKRI-6071 Underground Gas Network & Associated Services",
         "authority": "UK Research & Innovation (UKRI)",
@@ -13784,6 +13989,45 @@
         "updatedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160"
       },
       {
+        "id": "fts-116721-2026",
+        "title": "DFS - Emma Caldwell Public Inquiry - Support and Counselling Service",
+        "authority": "Scottish Government",
+        "category": "First aid",
+        "source": "FTS",
+        "noticeId": "116721-2026",
+        "published": "2026-12-09",
+        "deadline": "2027-01-18",
+        "value": 275000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "The Scottish Ministers require a professional psychological first aid and counselling service on behalf of the Emma Caldwell Inquiry (“ECI” or the “Inquiry”). The Inquiry will take witness statements at an early stage and lead oral evidence at its hearings venue which will be broadcast via its website and YouTube channel. During the witness statement taking phase, at Public Hearings and at all other stages, the Inquiry requires psychological first aid and counselling services to be available in order to support those providing evidence. The appointed Service Provider must have the necessary experience, ability, capacity, and resilience to perform the services described in this specification.",
+        "tenderSummary": "The Scottish Ministers require a professional psychological first aid and counselling service on behalf of the Emma Caldwell Inquiry (“ECI” or the “Inquiry”). The Inquiry will take witness statements at an early stage and lead oral evidence at its hearings venue which will be broadcast via its website and YouTube channel. During the witness statement taking phase, at Public Hearings and at all other stages, the Inquiry requires psychological first aid and counselling services to be available in order to support those providing evidence. The appointed Service Provider must have the necessary experience, ability, capacity, and resilience to perform the services described in this specification.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/116721-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKM",
+        "cpv": "85312300, 85312320",
+        "matchedKeywords": [
+          "first aid"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
+        "demo": false
+      },
+      {
         "id": "fts-113391-2026",
         "title": "Learning and Evaluation Partner for VRU's Tertiary Service and Safety Programme within Mayoral Youth Clubs",
         "authority": "Mayor's Office for Policing and Crime",
@@ -13902,6 +14146,45 @@
         "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
         "demo": false,
         "updatedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d"
+      },
+      {
+        "id": "fts-116558-2026",
+        "title": "Lansbury & Porset Park Window Replacement",
+        "authority": "Caerphilly County Borough Council",
+        "category": "Fire safety",
+        "source": "FTS",
+        "noticeId": "116558-2026",
+        "published": "2026-12-09",
+        "deadline": "2027-01-22",
+        "value": 1950000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          10,
+          0
+        ],
+        "description": "Caerphilly County Borough Council (the “Authority”) is seeking to procure contracts for the supply and installation of high-performance triple glazing systems at Lansbury Park and Porset Park. The procurement is divided into two Lots. The works include the removal of legacy glazing and existing uPVC frames, the installation of high-specification triple-pane glazing units and thermally broken framing systems, and associated works required to provide a complete installation. The replacement windows must achieve a U-value of 0.9 W/m²K or better. The works are intended to improve thermal efficiency, acoustic insulation, energy performance, occupant comfort and the sustainability of the properties, supporting the Authority’s carbon reduction objectives and the requirements of WHQS 2023. The successful contractor or contractors will be required to comply with applicable Building Regulations and requirements relating to fire safety and escape, ventilation, safety glazing, energy performance and security. The works will be undertaken in occupied properties and will require appropriate arrangements for resident liaison, working at height, quality assurance, certification, waste management and protection of residents and the public. Full details are contained in the Tender Document Pack available through the Authority’s Proactis eTendering portal under opportunity RQST15019.",
+        "tenderSummary": "Caerphilly County Borough Council (the “Authority”) is seeking to procure contracts for the supply and installation of high-performance triple glazing systems at Lansbury Park and Porset Park. The procurement is divided into two Lots. The works include the removal of legacy glazing and existing uPVC frames, the installation of high-specification triple-pane glazing units and thermally broken framing systems, and associated works required to provide a complete installation. The replacement windows must achieve a U-value of 0.9 W/m²K or better. The works are intended to improve thermal efficiency, acoustic insulation, energy performance, occupant comfort and the sustainability of the properties, supporting the Authority’s carbon reduction objectives and the requirements of WHQS 2023. The successful contractor or contractors will be required to comply with applicable Building Regulations and requirements relating to fire safety and escape, ventilation, safety glazing, energy performance and security. The works will be undertaken in occupied properties and will require appropriate arrangements for resident liaison, working at height, quality assurance, certification, waste management and protection of residents and the public. Full details are contained in the Tender Document Pack available through the Authority’s Proactis eTendering portal under opportunity RQST15019.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://supplierlive.proactisp2p.com/Account/Login2",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKL16",
+        "cpv": "45421100, 45421110, 45421112, 45421130, 45421132",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
+        "demo": false
       },
       {
         "id": "fts-115711-2026",
@@ -14263,6 +14546,84 @@
         "demo": false
       },
       {
+        "id": "fts-116574-2026",
+        "title": "Camelford Accessible Play Project",
+        "authority": "Camelford Town Council",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "116574-2026",
+        "published": "2026-12-09",
+        "deadline": "2027-01-29",
+        "value": 115000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "Camelford Accessible Play Project - Supply, Installation and Improvement of Inclusive Play Facilities at Enfield Park, Camelford, Cornwall Camelford Town Council is seeking to procure the supply, delivery, installation and associated construction works required to upgrade and enhance the existing play facilities at Enfield Park, Camelford, Cornwall, PL32 9PB. The project aims to create a modern, safe, fully accessible and inclusive play area suitable for children of different ages and abilities, responding to increased demand arising from recent housing developments within the town. The contract will include the design, supply, delivery and installation of a suitable range of modern, high-quality and inclusive play equipment. The contractor will be invited to propose an appropriate combination of play equipment, features and configurations that maximise play value, accessibility and inclusivity within the available site area and project budget. The proposed equipment should: - Provide a varied and stimulating play experience for children of different ages and abilities. - Incorporate inclusive and accessible play opportunities, including facilities suitable for wheelchair users and children with additional needs. - Offer a range of physical, sensory, social and imaginative play opportunities. - Encourage interaction and shared play between children with differing abilities. - Be robust, durable, low-maintenance and suitable for a public park environment. - Be designed and positioned to make effective use of the available space while maintaining appropriate safety clearances and accessible circulation routes. Please note that the total area designated for the installation of new play equipment and associated surfacing (where required to ensure accessibility) is approximately 300 square meters. For further information and clarification, please refer to the downloadable images available in the Documents section of this notice. The Council welcomes alternative equipment proposals, innovative designs and different combinations of play features. Specific manufacturers, models or equipment types are not prescribed, and tenderers should demonstrate how their proposals will deliver the project's objectives and provide best value for money. All proposed equipment must be suitable for public play provision and comply with relevant playground safety standards and applicable regulations. In addition to the supply and installation of play equipment, the contractor will be required to undertake the associated site improvement and construction works, including: - Removal and appropriate disposal of existing play equipment. - Installation of the new play equipment, including all necessary foundations, fixings and associated installation works. - Removal and replacement of the entire length of existing play area perimeter fencing, totalling approximately 120m, including three access gates. - Construction and installation of a new level, hard-surfaced footpath to provide accessible access to the play area. - Removal and replacement/upgrading of the existing play area flooring and safety surfacing. - All associated labour, materials, groundwork and finishing works necessary to complete the project. Site access: Tenderers should note that access to the play area is through an existing archway measuring approximately 3 metres wide by 3 metres high. This restriction must be taken into account when planning the delivery of equipment, materials, plant and machinery. The contractor will be responsible for managing and coordinating the works, ensuring that all equipment and installations are suitable for public play provision, accessible and inclusive, and comply with relevant safety standards and applicable regulations. All works must be undertaken safely and efficiently, with appropriate consideration given to the continued operation of Enfield Park, public safety, site safeguarding and the protection of park users during the construction period. Estimated contract value: £115,000 (excluding VAT), comprising approximately £45,000 for play equipment and £70,000 for associated labour, materials and installation works. Location of delivery: Enfield Park, Camelford, Cornwall, PL32 9PB. Anticipated delivery programme: Works are expected to commence in April 2027, with completion and final handover anticipated by 28 May 2027. The anticipated programme allows for an estimated 8-week lead-in period, followed by approximately 4-6 weeks for completion of the works. The contractor will be required to provide all equipment, materials, labour, transport, installation, project management and associated services necessary to deliver a complete, operational and safe inclusive play facility, ready for public use upon completion and formal handover to Camelford Town Council.",
+        "tenderSummary": "Camelford Accessible Play Project - Supply, Installation and Improvement of Inclusive Play Facilities at Enfield Park, Camelford, Cornwall Camelford Town Council is seeking to procure the supply, delivery, installation and associated construction works required to upgrade and enhance the existing play facilities at Enfield Park, Camelford, Cornwall, PL32 9PB. The project aims to create a modern, safe, fully accessible and inclusive play area suitable for children of different ages and abilities, responding to increased demand arising from recent housing developments within the town. The contract will include the design, supply, delivery and installation of a suitable range of modern, high-quality and inclusive play equipment. The contractor will be invited to propose an appropriate combination of play equipment, features and configurations that maximise play value, accessibility and inclusivity within the available site area and project budget. The proposed equipment should: - Provide a varied and stimulating play experience for children of different ages and abilities. - Incorporate inclusive and accessible play opportunities, including facilities suitable for wheelchair users and children with additional needs. - Offer a range of physical, sensory, social and imaginative play opportunities. - Encourage interaction and shared play between children with differing abilities. - Be robust, durable, low-maintenance and suitable for a public park environment. - Be designed and positioned to make effective use of the available space while maintaining appropriate safety clearances and accessible circulation routes. Please note that the total area designated for the installation of new play equipment and associated surfacing (where required to ensure accessibility) is approximately 300 square meters. For further information and clarification, please refer to the downloadable images available in the Documents section of this notice. The Council welcomes alternative equipment proposals, innovative designs and different combinations of play features. Specific manufacturers, models or equipment types are not prescribed, and tenderers should demonstrate how their proposals will deliver the project's objectives and provide best value for money. All proposed equipment must be suitable for public play provision and comply with relevant playground safety standards and applicable regulations. In addition to the supply and installation of play equipment, the contractor will be required to undertake the associated site improvement and construction works, including: - Removal and appropriate disposal of existing play equipment. - Installation of the new play equipment, including all necessary foundations, fixings and associated installation works. - Removal and replacement of the entire length of existing play area perimeter fencing, totalling approximately 120m, including three access gates. - Construction and installation of a new level, hard-surfaced footpath to provide accessible access to the play area. - Removal and replacement/upgrading of the existing play area flooring and safety surfacing. - All associated labour, materials, groundwork and finishing works necessary to complete the project. Site access: Tenderers should note that access to the play area is through an existing archway measuring approximately 3 metres wide by 3 metres high. This restriction must be taken into account when planning the delivery of equipment, materials, plant and machinery. The contractor will be responsible for managing and coordinating the works, ensuring that all equipment and installations are suitable for public play provision, accessible and inclusive, and comply with relevant safety standards and applicable regulations. All works must be undertaken safely and efficiently, with appropriate consideration given to the continued operation of Enfield Park, public safety, site safeguarding and the protection of park users during the construction period. Estimated contract value: £115,000 (excluding VAT), comprising approximately £45,000 for play equipment and £70,000 for associated labour, materials and installation works. Location of delivery: Enfield Park, Camelford, Cornwall, PL32 9PB. Anticipated delivery programme: Works are expected to commence in April 2027, with completion and final handover anticipated by 28 May 2027. The anticipated programme allows for an estimated 8-week lead-in period, followed by approximately 4-6 weeks for completion of the works. The contractor will be required to provide all equipment, materials, labour, transport, installation, project management and associated services necessary to deliver a complete, operational and safe inclusive play facility, ready for public use upon completion and formal handover to Camelford Town Council.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27237",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKK3",
+        "cpv": "37535200, 43325000, 45112723",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
+        "demo": false
+      },
+      {
+        "id": "fts-116788-2026",
+        "title": "Primary Care Support Services: GP Patient Medical Records",
+        "authority": "NHS England",
+        "category": "Manual handling",
+        "source": "FTS",
+        "noticeId": "116788-2026",
+        "published": "2026-12-09",
+        "deadline": "2027-02-01",
+        "value": 244700000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "The GP Patient Medical Records Service is the end-to-end management of GP Patient Medical Records, including the storage, movement, tracking, destruction and digitisation of the GP Patient Medical Records in accordance with the Records Management Code of Practice for Health and Social Care and the Law. The GP Patient Medical Records Service includes supporting GP Practices and authorised users that require records for continuity of care, patient registration activities, operational processing or access to records where required by Law. The GP Patient Medical Records Service must be: User-centred: the Supplier must deliver services that are simple, intuitive, accessible and consistent, based on the needs and journeys of patients, commissioned by commissioners and delivered by providers. The GP Patient Medical Records Services shall not be delivered by the Supplier in a way that increases the administrative or other burden on users or stakeholders of the services. Integrated and interoperable: information must always move securely between the GP Patient Medical Records Service, NHS services and relevant third-parties. Trusted and secure: Data must be accurate, timely, traceable and suitable for assurance and decision-making. It must always be secure. Efficient and increasingly automated: Workflows should reduce manual handling, duplication and avoidable administrative effort. Flexible, resilient and portable: subject to the terms of the Contract, the GP Patient Medical Records Services must be able to respond efficiently to legislative, policy, regulatory and operational change, without avoidable disruption. Stable: The Supplier must minimise disruption during the GP Patient Medical Records Service The Contract Value is £194,700,000 which is inclusive of the contractual extension option of 3 years and is excluding VAT. This comprises a pre-indexation value of £170,214,000, with the Contract Value of £194,700,000 reflecting the estimated impact of indexation. The Contract Value does not include Optional Services of up to £50,000,000 excluding VAT, which may be called off by the Contracting Authority subject to separate budgetary approval.",
+        "tenderSummary": "The GP Patient Medical Records Service is the end-to-end management of GP Patient Medical Records, including the storage, movement, tracking, destruction and digitisation of the GP Patient Medical Records in accordance with the Records Management Code of Practice for Health and Social Care and the Law. The GP Patient Medical Records Service includes supporting GP Practices and authorised users that require records for continuity of care, patient registration activities, operational processing or access to records where required by Law. The GP Patient Medical Records Service must be: User-centred: the Supplier must deliver services that are simple, intuitive, accessible and consistent, based on the needs and journeys of patients, commissioned by commissioners and delivered by providers. The GP Patient Medical Records Services shall not be delivered by the Supplier in a way that increases the administrative or other burden on users or stakeholders of the services. Integrated and interoperable: information must always move securely between the GP Patient Medical Records Service, NHS services and relevant third-parties. Trusted and secure: Data must be accurate, timely, traceable and suitable for assurance and decision-making. It must always be secure. Efficient and increasingly automated: Workflows should reduce manual handling, duplication and avoidable administrative effort. Flexible, resilient and portable: subject to the terms of the Contract, the GP Patient Medical Records Services must be able to respond efficiently to legislative, policy, regulatory and operational change, without avoidable disruption. Stable: The Supplier must minimise disruption during the GP Patient Medical Records Service The Contract Value is £194,700,000 which is inclusive of the contractual extension option of 3 years and is excluding VAT. This comprises a pre-indexation value of £170,214,000, with the Contract Value of £194,700,000 reflecting the estimated impact of indexation. The Contract Value does not include Optional Services of up to £50,000,000 excluding VAT, which may be called off by the Contracting Authority subject to separate budgetary approval.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/116788-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "79996100",
+        "matchedKeywords": [
+          "manual handling"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
+        "demo": false
+      },
+      {
         "id": "fts-114796-2026",
         "title": "Bikeability Contract",
         "authority": "North Northamptonshire Council",
@@ -14384,7 +14745,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062"
       },
       {
         "id": "fts-116314-2026",
@@ -14423,7 +14785,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062"
       },
       {
         "id": "fts-116200-2026",
@@ -14462,7 +14825,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062"
       },
       {
         "id": "fts-107124-2026",
@@ -14503,6 +14867,47 @@
         "addedBuild": "2026-11-11T16:08:42.282Z-d0146cb1-5722-4af8-8f90-9cdcf4bbf99b",
         "demo": false,
         "updatedBuild": "2026-11-12T16:47:03.023Z-7caed4f6-2076-45fd-b0c1-4b0ae5ee573e"
+      },
+      {
+        "id": "fts-116387-2026",
+        "title": "Procurement Of PMVA and Breakaway Training Services for NELFT & NLFT",
+        "authority": "North East London NHS Foundation Trust",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "116387-2026",
+        "published": "2026-12-09",
+        "deadline": "2027-02-15",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Pipeline",
+        "scores": [
+          8,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "North East London NHS Foundation Trust (NELFT) and North London NHS Foundation Trust (NLFT) seek to appoint an experienced and suitably qualified provider to design, deliver and support a comprehensive programme of Prevention and Management of Violence and Aggression (PMVA) and Breakaway Training for Trust staff. The primary aim of the programme is to equip staff with the knowledge, skills and confidence to recognise, assess, prevent and safely manage situations involving violence, aggression and challenging behaviour. Training would enable staff to apply appropriate risk assessment processes, de-escalation strategies and intervention techniques in accordance with current evidence-based best practice, relevant legislation, and Trust policies and procedures, whilst recognising the specific needs of different service settings and client groups.",
+        "tenderSummary": "North East London NHS Foundation Trust (NELFT) and North London NHS Foundation Trust (NLFT) seek to appoint an experienced and suitably qualified provider to design, deliver and support a comprehensive programme of Prevention and Management of Violence and Aggression (PMVA) and Breakaway Training for Trust staff. The primary aim of the programme is to equip staff with the knowledge, skills and confidence to recognise, assess, prevent and safely manage situations involving violence, aggression and challenging behaviour. Training would enable staff to apply appropriate risk assessment processes, de-escalation strategies and intervention techniques in accordance with current evidence-based best practice, relevant legislation, and Trust policies and procedures, whilst recognising the specific needs of different service settings and client groups.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/116387-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "80000000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [
+          "80000000"
+        ],
+        "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
+        "demo": false
       },
       {
         "id": "cf-47b813e5-efbb-46cf-bdc2-312d91f38479-922135",
@@ -14620,7 +15025,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062"
       },
       {
         "id": "cf-e92582f5-95e5-461d-8a9f-675c50df724a-920293",
@@ -14662,42 +15068,42 @@
         "demo": false
       }
     ],
-    "lastPartialUpdate": "2026-12-08T20:22:58.238Z"
+    "lastPartialUpdate": "2026-12-09T23:25:56.713Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633",
-    "attemptedAt": "2026-12-08T20:22:58.238Z",
+    "attemptId": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
+    "attemptedAt": "2026-12-09T23:25:56.713Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-12-08T20:22:58.238Z",
+    "lastSuccessfulUpdate": "2026-12-09T23:25:56.713Z",
     "retrievedCount": 16,
-    "totalCount": 362,
+    "totalCount": 372,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-12-08T20:22:58.238Z",
-        "lastSuccessfulUpdate": "2026-12-08T20:22:58.238Z",
-        "lastAttemptAt": "2026-12-08T20:22:58.238Z",
+        "watermark": "2026-12-09T23:25:56.713Z",
+        "lastSuccessfulUpdate": "2026-12-09T23:25:56.713Z",
+        "lastAttemptAt": "2026-12-09T23:25:56.713Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-06T21:50:37.371Z",
-          "to": "2026-12-08T20:22:58.238Z"
+          "from": "2026-12-07T20:22:58.238Z",
+          "to": "2026-12-09T23:25:56.713Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-12-08T20:22:58.238Z",
-        "lastSuccessfulUpdate": "2026-12-08T20:22:58.238Z",
-        "lastAttemptAt": "2026-12-08T20:22:58.238Z",
+        "watermark": "2026-12-09T23:25:56.713Z",
+        "lastSuccessfulUpdate": "2026-12-09T23:25:56.713Z",
+        "lastAttemptAt": "2026-12-09T23:25:56.713Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-06T21:50:37.371Z",
-          "to": "2026-12-08T20:22:58.238Z"
+          "from": "2026-12-07T20:22:58.238Z",
+          "to": "2026-12-09T23:25:56.713Z"
         }
       }
     }
