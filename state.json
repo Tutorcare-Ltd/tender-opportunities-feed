@@ -2,44 +2,44 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-12-09T23:25:56.713Z",
-      "lastSuccessfulUpdate": "2026-12-09T23:25:56.713Z",
-      "lastAttemptAt": "2026-12-09T23:25:56.713Z",
+      "watermark": "2026-12-11T01:31:46.082Z",
+      "lastSuccessfulUpdate": "2026-12-11T01:31:46.082Z",
+      "lastAttemptAt": "2026-12-11T01:31:46.082Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-07T20:22:58.238Z",
-        "to": "2026-12-09T23:25:56.713Z"
+        "from": "2026-12-08T23:25:56.713Z",
+        "to": "2026-12-11T01:31:46.082Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-12-09T23:25:56.713Z",
-      "lastSuccessfulUpdate": "2026-12-09T23:25:56.713Z",
-      "lastAttemptAt": "2026-12-09T23:25:56.713Z",
+      "watermark": "2026-12-11T01:31:46.082Z",
+      "lastSuccessfulUpdate": "2026-12-11T01:31:46.082Z",
+      "lastAttemptAt": "2026-12-11T01:31:46.082Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-07T20:22:58.238Z",
-        "to": "2026-12-09T23:25:56.713Z"
+        "from": "2026-12-08T23:25:56.713Z",
+        "to": "2026-12-11T01:31:46.082Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
-    "lastSuccessfulUpdate": "2026-12-09T23:25:56.713Z",
+    "buildId": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74",
+    "lastSuccessfulUpdate": "2026-12-11T01:31:46.082Z",
     "interval": {
-      "from": "2026-12-07T20:22:58.238Z",
-      "to": "2026-12-09T23:25:56.713Z"
+      "from": "2026-12-08T23:25:56.713Z",
+      "to": "2026-12-11T01:31:46.082Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
-    "retrievedCount": 16,
-    "totalCount": 372,
+    "retrievedCount": 14,
+    "totalCount": 376,
     "sourceFailures": [],
     "records": [
       {
@@ -8675,7 +8675,8 @@
           "80562000"
         ],
         "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74"
       },
       {
         "id": "fts-108812-2026",
@@ -9082,6 +9083,48 @@
         "addedBuild": "2026-11-27T18:10:14.975Z-7b67b0f5-20e0-4e55-92fb-09512e378393",
         "demo": false,
         "updatedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8"
+      },
+      {
+        "id": "fts-116939-2026",
+        "title": "Open Framework for Specialist Support and Therapies for Children and Young People with SEND",
+        "authority": "London Borough of Hounslow",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "116939-2026",
+        "published": "2026-12-10",
+        "deadline": "2026-12-14",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "The London Borough of Hounslow is seeking experienced providers for an open framework to provide Specialist Support and Therapies for Children and Young People with SEND. This open framework is established by the London Borough of Hounslow for use by the Authority, named Local Authorities and Educational Institutions, including all maintained schools, academies, free schools, special schools, pupil referral units, alternative provision settings, further education colleges, specialist post-16 institutions and other educational establishments within Greater London and the additional geographical areas specified in this notice. The Framework provides a compliant, quality-assured route for the Authority, schools, education settings, out of borough settings and other authorised Customers to purchase support from NHS, independent, voluntary and community sector and public service Providers. The open framework supports Section F delivery and may support assessment, advice, early intervention, graduated response, consultation, workforce development and AP outreach where an authorised call-off is made. It does not transfer or dilute any statutory duty held by the Authority, an education setting, an ICB, the NHS or another public body. • The Framework provides a compliant, quality-assured route for the Authority, schools, education settings, out of borough settings and other authorised Customers to purchase support from NHS, independent, voluntary and community sector and public service Providers. • The Framework supports Section F delivery and may support assessment, advice, early intervention, graduated response, consultation, workforce development and AP outreach where an authorised call-off is made. It does not transfer or dilute any statutory duty held by the Authority, an education setting, an ICB, the NHS or another public body. Hounslow is a diverse and mobile borough. The February 2025 SEND and AP Strategic Improvement Plan records a population of about 291,000, 188 languages, 79 schools serving around 48,000 pupils and more than 5,000 in-year school admissions. The same baseline records 3,100 active EHCPs in January 2024, equal to 4.5% of the school population, and SEN Support at 14.5% in 2023/24. • Demand is variable across the academic year and is affected by EHCP activity, annual reviews, statutory assessment, transitions, mid-year admissions, placement change, AP and attendance pressures, tribunal activity, out of borough placements and national SEND reform. No historic or forecast figure is a guaranteed call-off volume. • The Framework supports the SEND and AP Strategic Improvement Plan, One Hounslow needs-led funding, the developing Experts at Hand model and the requirement to strengthen oversight of therapy funding allocated to education settings. • The Framework principles are: Child-centred - The child's voice, aspirations, communication and lived experience shape plans, delivery and review. Timely and flexible -Customers can access suitable capacity, specialisms and delivery models without avoidable delay. Inclusive and preventative -Support strengthens participation, early intervention and mainstream inclusion without weakening statutory provision. Choice and continuity -Call-offs can consider need, family preference, continuity, location, capacity, quality and value. Transparent and comparable -Common standards, maximum prices and evidence requirements reduce unjustified variation and duplicate payment. Sustainable market -The open structure supports SMEs, sole practitioners, VCS, NHS and larger Providers through proportionate requirements. One system - Education, health, care and commissioned services work together with clear responsibilities and escalation routes. • Providers must comply with all legislation, statutory guidance, professional requirements and local procedures in force during the Framework and each call-off. References below include any successor or updated requirement.  Children Act 1989 and Children Act 2004.  Education Act 1996, including section 19, and Education Act 2002, including safeguarding duties.  Children and Families Act 2014, SEND Regulations 2014 and SEND Code of Practice.  Equality Act 2010, Human Rights Act 1998 and Mental Capacity Act 2005 where applicable.  Data Protection Act 2018, UK GDPR, common law confidentiality and records management requirements.  Health and Safety at Work etc. Act 1974 and associated regulations.  Procurement Act 2023 and Procurement Regulations 2024 where relevant to Framework and call-off awards.  Working Together to Safeguard Children 2026 and Keeping Children Safe in Education 2026.  DfE guidance on arranging AP, school attendance and non-school AP standards.  HCPC, RCSLT, RCOT, BPS, DECP, NICE and other competent-body requirements applicable to the ordered service. Appointment to the open framework gives no guaranteed work, expenditure, volume or exclusivity for any of the 4 lots. For further details please refer to the suite of tender documents available on the following link",
+        "tenderSummary": "The London Borough of Hounslow is seeking experienced providers for an open framework to provide Specialist Support and Therapies for Children and Young People with SEND. This open framework is established by the London Borough of Hounslow for use by the Authority, named Local Authorities and Educational Institutions, including all maintained schools, academies, free schools, special schools, pupil referral units, alternative provision settings, further education colleges, specialist post-16 institutions and other educational establishments within Greater London and the additional geographical areas specified in this notice. The Framework provides a compliant, quality-assured route for the Authority, schools, education settings, out of borough settings and other authorised Customers to purchase support from NHS, independent, voluntary and community sector and public service Providers. The open framework supports Section F delivery and may support assessment, advice, early intervention, graduated response, consultation, workforce development and AP outreach where an authorised call-off is made. It does not transfer or dilute any statutory duty held by the Authority, an education setting, an ICB, the NHS or another public body. • The Framework provides a compliant, quality-assured route for the Authority, schools, education settings, out of borough settings and other authorised Customers to purchase support from NHS, independent, voluntary and community sector and public service Providers. • The Framework supports Section F delivery and may support assessment, advice, early intervention, graduated response, consultation, workforce development and AP outreach where an authorised call-off is made. It does not transfer or dilute any statutory duty held by the Authority, an education setting, an ICB, the NHS or another public body. Hounslow is a diverse and mobile borough. The February 2025 SEND and AP Strategic Improvement Plan records a population of about 291,000, 188 languages, 79 schools serving around 48,000 pupils and more than 5,000 in-year school admissions. The same baseline records 3,100 active EHCPs in January 2024, equal to 4.5% of the school population, and SEN Support at 14.5% in 2023/24. • Demand is variable across the academic year and is affected by EHCP activity, annual reviews, statutory assessment, transitions, mid-year admissions, placement change, AP and attendance pressures, tribunal activity, out of borough placements and national SEND reform. No historic or forecast figure is a guaranteed call-off volume. • The Framework supports the SEND and AP Strategic Improvement Plan, One Hounslow needs-led funding, the developing Experts at Hand model and the requirement to strengthen oversight of therapy funding allocated to education settings. • The Framework principles are: Child-centred - The child's voice, aspirations, communication and lived experience shape plans, delivery and review. Timely and flexible -Customers can access suitable capacity, specialisms and delivery models without avoidable delay. Inclusive and preventative -Support strengthens participation, early intervention and mainstream inclusion without weakening statutory provision. Choice and continuity -Call-offs can consider need, family preference, continuity, location, capacity, quality and value. Transparent and comparable -Common standards, maximum prices and evidence requirements reduce unjustified variation and duplicate payment. Sustainable market -The open structure supports SMEs, sole practitioners, VCS, NHS and larger Providers through proportionate requirements. One system - Education, health, care and commissioned services work together with clear responsibilities and escalation routes. • Providers must comply with all legislation, statutory guidance, professional requirements and local procedures in force during the Framework and each call-off. References below include any successor or updated requirement.  Children Act 1989 and Children Act 2004.  Education Act 1996, including section 19, and Education Act 2002, including safeguarding duties.  Children and Families Act 2014, SEND Regulations 2014 and SEND Code of Practice.  Equality Act 2010, Human Rights Act 1998 and Mental Capacity Act 2005 where applicable.  Data Protection Act 2018, UK GDPR, common law confidentiality and records management requirements.  Health and Safety at Work etc. Act 1974 and associated regulations.  Procurement Act 2023 and Procurement Regulations 2024 where relevant to Framework and call-off awards.  Working Together to Safeguard Children 2026 and Keeping Children Safe in Education 2026.  DfE guidance on arranging AP, school attendance and non-school AP standards.  HCPC, RCSLT, RCOT, BPS, DECP, NICE and other competent-body requirements applicable to the ordered service. Appointment to the open framework gives no guaranteed work, expenditure, volume or exclusivity for any of the 4 lots. For further details please refer to the suite of tender documents available on the following link",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/116939-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKD1, UKF1, UKG12, UKG24, UKH23, UKH3, UKI, UKJ1, UKJ2, UKJ3, UKJ4, UKK25, UKL22",
+        "cpv": "80000000, 85000000",
+        "matchedKeywords": [
+          "safeguarding",
+          "workforce"
+        ],
+        "matchedCpvCodes": [
+          "80000000"
+        ],
+        "addedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74",
+        "demo": false
       },
       {
         "id": "fts-093865-2026",
@@ -12790,7 +12833,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74"
       },
       {
         "id": "fts-102062-2026",
@@ -12991,6 +13035,47 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-116912-2026",
+        "title": "TENDER FOR DELIVERY OF A TRANSPORT ACADEMY - 2627 TNDR RP 001",
+        "authority": "Fermanagh and Omagh District Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "116912-2026",
+        "published": "2026-12-10",
+        "deadline": "2027-01-11",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          14,
+          10,
+          6,
+          0
+        ],
+        "description": "Following a strategic assessment the FO LMP, through consultation with industry stakeholders in the area, identified the need for a Transport Academy to support local residents obtain either a Category C and E (HGV) or Category D (PCV / Coach) licences in order to fill local vacancies. Monitoring and verifying the achievement of these performance measures forms a central component of this assignment and should therefore be factored into all stages of programme design and delivery and clearly outlined with the methodology.",
+        "tenderSummary": "Following a strategic assessment the FO LMP, through consultation with industry stakeholders in the area, identified the need for a Transport Academy to support local residents obtain either a Category C and E (HGV) or Category D (PCV / Coach) licences in order to fill local vacancies. Monitoring and verifying the achievement of these performance measures forms a central component of this assignment and should therefore be factored into all stages of programme design and delivery and clearly outlined with the methodology.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/116912-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "80000000, 80500000, 80510000, 80521000, 80530000",
+        "matchedKeywords": [],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000",
+          "80510000"
+        ],
+        "addedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74",
         "demo": false
       },
       {
@@ -13788,7 +13873,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74"
       },
       {
         "id": "fts-116655-2026",
@@ -13827,7 +13913,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74"
       },
       {
         "id": "cf-6d67c2b7-eeca-42cb-b8f4-47792a9e923c-924117",
@@ -13866,7 +13953,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74"
       },
       {
         "id": "fts-112553-2026",
@@ -14025,7 +14113,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74"
       },
       {
         "id": "fts-113391-2026",
@@ -14184,6 +14273,85 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
+        "demo": false,
+        "updatedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74"
+      },
+      {
+        "id": "fts-117306-2026",
+        "title": "PME - Peer Mentoring Services",
+        "authority": "The Mayor and Commonalty and Citizens of the City of London",
+        "category": "Mental health",
+        "source": "FTS",
+        "noticeId": "117306-2026",
+        "published": "2026-12-10",
+        "deadline": "2027-01-25",
+        "value": 1530000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          18,
+          10,
+          0
+        ],
+        "description": "The Peer Mentoring Programme provides voluntary, non-clinical support to help adults with substance dependency overcome barriers, achieve greater personal stability and progress towards employment, training or other work-related activity, while engaging with appropriate recovery and wider support services. People with substance dependency often face multiple and complex disadvantages, including poor physical and mental health, unemployment, housing insecurity and disengagement from statutory services. Without tailored, trusted support, these barriers can make it difficult to access treatment, sustain recovery and make progress. Through this grant, Central London Forward (CLF), as the Accountable Body, is funded to deliver peer mentoring in areas with the highest levels of substance misuse-related need. This involves embedding lived-experience support within local systems and strengthening joint working with treatment providers, employment services and voluntary and community sector organisations. The Peer Mentoring Grant supports the Government’s priority to improve outcomes for people affected by drug and alcohol misuse by strengthening the links between treatment, personal stability and progression towards work. Sustained recovery is closely linked to trusted relationships, reduced stigma and practical support that helps individuals rebuild confidence and stability. Peer mentoring draws on lived experience to build trust, improve engagement with services and support people to take positive steps towards employment, education and wider participation in society. The grant enables local areas to embed peer mentoring within a whole-system, place-based approach to recovery, supporting better health outcomes and reducing longer-term harm. The overarching objective of the Peer Mentoring Grant is to improve outcomes for adults with drug and alcohol dependency by embedding lived-experience peer mentoring within local systems. Funded activity is expected to: • Build trust and support participants to disclose their drug and alcohol dependency, related barriers and support needs safely and voluntarily to peer mentors and relevant services; • Improve participants’ understanding of, and engagement with, appropriate treatment, recovery and wider support services; • Improve participants’ readiness to progress towards employment, training or other positive activity by building confidence, motivation and employability skills; and • Strengthen collaboration between local partners already supporting people with substance dependency across our boroughs. This tendering exercise is being undertaken using the electronic tendering system ‘City of London Corporation Sourcing & Contracts Portal’ (https://cityoflondon.ukp.app.jaggaer.com/). Suppliers will need to register an interest on the system in order to participate and registration is free. The estimated contract value given at sections 31 and 32 is for the full duration of the contract including the maximum possible extensions. The estimated annual contract value is therefore £765,000 exc. VAT",
+        "tenderSummary": "The Peer Mentoring Programme provides voluntary, non-clinical support to help adults with substance dependency overcome barriers, achieve greater personal stability and progress towards employment, training or other work-related activity, while engaging with appropriate recovery and wider support services. People with substance dependency often face multiple and complex disadvantages, including poor physical and mental health, unemployment, housing insecurity and disengagement from statutory services. Without tailored, trusted support, these barriers can make it difficult to access treatment, sustain recovery and make progress. Through this grant, Central London Forward (CLF), as the Accountable Body, is funded to deliver peer mentoring in areas with the highest levels of substance misuse-related need. This involves embedding lived-experience support within local systems and strengthening joint working with treatment providers, employment services and voluntary and community sector organisations. The Peer Mentoring Grant supports the Government’s priority to improve outcomes for people affected by drug and alcohol misuse by strengthening the links between treatment, personal stability and progression towards work. Sustained recovery is closely linked to trusted relationships, reduced stigma and practical support that helps individuals rebuild confidence and stability. Peer mentoring draws on lived experience to build trust, improve engagement with services and support people to take positive steps towards employment, education and wider participation in society. The grant enables local areas to embed peer mentoring within a whole-system, place-based approach to recovery, supporting better health outcomes and reducing longer-term harm. The overarching objective of the Peer Mentoring Grant is to improve outcomes for adults with drug and alcohol dependency by embedding lived-experience peer mentoring within local systems. Funded activity is expected to: • Build trust and support participants to disclose their drug and alcohol dependency, related barriers and support needs safely and voluntarily to peer mentors and relevant services; • Improve participants’ understanding of, and engagement with, appropriate treatment, recovery and wider support services; • Improve participants’ readiness to progress towards employment, training or other positive activity by building confidence, motivation and employability skills; and • Strengthen collaboration between local partners already supporting people with substance dependency across our boroughs. This tendering exercise is being undertaken using the electronic tendering system ‘City of London Corporation Sourcing & Contracts Portal’ (https://cityoflondon.ukp.app.jaggaer.com/). Suppliers will need to register an interest on the system in order to participate and registration is free. The estimated contract value given at sections 31 and 32 is for the full duration of the contract including the maximum possible extensions. The estimated annual contract value is therefore £765,000 exc. VAT",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/117306-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "85312310, 85312400, 85312510",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74",
+        "demo": false
+      },
+      {
+        "id": "fts-116967-2026",
+        "title": "EDUCATIONAL PSYCHOLOGY ADVICE FOR EDUCATION HEALTH AND CARE NEEDS ASSESSMENTS",
+        "authority": "Cumberland Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "116967-2026",
+        "published": "2026-12-10",
+        "deadline": "2027-01-25",
+        "value": 2160000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "Cumberland Council seeks a Provider to co‑ordinate and deliver statutory Educational Psychology (EP) advice exclusively for Education, Health and Care Needs Assessments (EHCNAs). The service will increase EP capacity to address sustained demand and workforce pressures, ensuring the Local Authority meets statutory timelines and provides child‑centred, evidence‑based advice suitable for direct inclusion in EHCPs. The service will be delivered across Cumberland to support statutory Educational Psychology advice for EHC Needs Assessments. Delivery may take place in schools, early years settings, family homes or through virtual/remote consultation, depending on individual need. Providers must be able to work flexibly across both urban and rural areas and ensure timely access for children, young people and families. All case allocation, communication and submission of reports will be managed through secure digital systems (e.g., SharePoint and encrypted email). Providers must have reliable ICT arrangements, secure data handling processes and the capacity to accept cases within two working days, arrange appointments promptly and meet statutory turnaround times. The council proposes to enter into the contract for an initial term of 12 months with the successful tenderer. There are two optional extensions available of [up to] 12 months each. It is up to the council whether or not to implement these optional extensions. If the contract runs for the initial term only it will end on 31st March 2028. The contract value for the initial term is £750,000 excluding VAT. If the council implements the two optional extensions, the contract will end on 31st March 2030 The contract value for the initial term, the optional extension periods and the potential uplifts is £2,160,000. excluding VAT. This figure is indicative only as the extension periods and uplifts are not guaranteed. If the council implements an extension or uplift, this will be confirmed with the successful supplier in advance. If the services to be provided are VAT exempt then VAT cannot be charged by the successful supplier. For further details and to access the tender documents use our online procurement portal, The Chest https://www.the-chest.org.uk You must be registered on The Chest to be able to view the opportunity and submit a tender. Registration is free. Ensure you read and understand the Invitation to Tender (ITT) and its appendices before completing the tender documents. Clarification questions can be asked on The Chest messaging section. You should take note of the deadlines in the Procurement Timetable, which is in the ITT. All bids must be received electronically via The Chest by the deadline stated in the Invitation to Tender (ITT). Any clarifications about the tender must be sent via messaging on The Chest by the deadline stated in the ITT. All providers must confirm the following. If you are unable, do not proceed with this tender as it will be disregarded. All EPs working on this contract must have an enhanced DBS with Children's Barred List check in place. All staff working on this contact have the right to work in the UK. All staff working on this contract have received training on Data Protection.",
+        "tenderSummary": "Cumberland Council seeks a Provider to co‑ordinate and deliver statutory Educational Psychology (EP) advice exclusively for Education, Health and Care Needs Assessments (EHCNAs). The service will increase EP capacity to address sustained demand and workforce pressures, ensuring the Local Authority meets statutory timelines and provides child‑centred, evidence‑based advice suitable for direct inclusion in EHCPs. The service will be delivered across Cumberland to support statutory Educational Psychology advice for EHC Needs Assessments. Delivery may take place in schools, early years settings, family homes or through virtual/remote consultation, depending on individual need. Providers must be able to work flexibly across both urban and rural areas and ensure timely access for children, young people and families. All case allocation, communication and submission of reports will be managed through secure digital systems (e.g., SharePoint and encrypted email). Providers must have reliable ICT arrangements, secure data handling processes and the capacity to accept cases within two working days, arrange appointments promptly and meet statutory turnaround times. The council proposes to enter into the contract for an initial term of 12 months with the successful tenderer. There are two optional extensions available of [up to] 12 months each. It is up to the council whether or not to implement these optional extensions. If the contract runs for the initial term only it will end on 31st March 2028. The contract value for the initial term is £750,000 excluding VAT. If the council implements the two optional extensions, the contract will end on 31st March 2030 The contract value for the initial term, the optional extension periods and the potential uplifts is £2,160,000. excluding VAT. This figure is indicative only as the extension periods and uplifts are not guaranteed. If the council implements an extension or uplift, this will be confirmed with the successful supplier in advance. If the services to be provided are VAT exempt then VAT cannot be charged by the successful supplier. For further details and to access the tender documents use our online procurement portal, The Chest https://www.the-chest.org.uk You must be registered on The Chest to be able to view the opportunity and submit a tender. Registration is free. Ensure you read and understand the Invitation to Tender (ITT) and its appendices before completing the tender documents. Clarification questions can be asked on The Chest messaging section. You should take note of the deadlines in the Procurement Timetable, which is in the ITT. All bids must be received electronically via The Chest by the deadline stated in the Invitation to Tender (ITT). Any clarifications about the tender must be sent via messaging on The Chest by the deadline stated in the ITT. All providers must confirm the following. If you are unable, do not proceed with this tender as it will be disregarded. All EPs working on this contract must have an enhanced DBS with Children's Barred List check in place. All staff working on this contact have the right to work in the UK. All staff working on this contract have received training on Data Protection.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/116967-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKD1",
+        "cpv": "85121270",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74",
         "demo": false
       },
       {
@@ -14582,7 +14750,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74"
       },
       {
         "id": "fts-116788-2026",
@@ -14621,7 +14790,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74"
       },
       {
         "id": "fts-114796-2026",
@@ -14907,7 +15077,8 @@
           "80000000"
         ],
         "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74"
       },
       {
         "id": "cf-47b813e5-efbb-46cf-bdc2-312d91f38479-922135",
@@ -15068,42 +15239,42 @@
         "demo": false
       }
     ],
-    "lastPartialUpdate": "2026-12-09T23:25:56.713Z"
+    "lastPartialUpdate": "2026-12-11T01:31:46.082Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
-    "attemptedAt": "2026-12-09T23:25:56.713Z",
+    "attemptId": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74",
+    "attemptedAt": "2026-12-11T01:31:46.082Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-12-09T23:25:56.713Z",
-    "retrievedCount": 16,
-    "totalCount": 372,
+    "lastSuccessfulUpdate": "2026-12-11T01:31:46.082Z",
+    "retrievedCount": 14,
+    "totalCount": 376,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-12-09T23:25:56.713Z",
-        "lastSuccessfulUpdate": "2026-12-09T23:25:56.713Z",
-        "lastAttemptAt": "2026-12-09T23:25:56.713Z",
+        "watermark": "2026-12-11T01:31:46.082Z",
+        "lastSuccessfulUpdate": "2026-12-11T01:31:46.082Z",
+        "lastAttemptAt": "2026-12-11T01:31:46.082Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-07T20:22:58.238Z",
-          "to": "2026-12-09T23:25:56.713Z"
+          "from": "2026-12-08T23:25:56.713Z",
+          "to": "2026-12-11T01:31:46.082Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-12-09T23:25:56.713Z",
-        "lastSuccessfulUpdate": "2026-12-09T23:25:56.713Z",
-        "lastAttemptAt": "2026-12-09T23:25:56.713Z",
+        "watermark": "2026-12-11T01:31:46.082Z",
+        "lastSuccessfulUpdate": "2026-12-11T01:31:46.082Z",
+        "lastAttemptAt": "2026-12-11T01:31:46.082Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-07T20:22:58.238Z",
-          "to": "2026-12-09T23:25:56.713Z"
+          "from": "2026-12-08T23:25:56.713Z",
+          "to": "2026-12-11T01:31:46.082Z"
         }
       }
     }
