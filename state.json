@@ -2,44 +2,44 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-12-11T01:31:46.082Z",
-      "lastSuccessfulUpdate": "2026-12-11T01:31:46.082Z",
-      "lastAttemptAt": "2026-12-11T01:31:46.082Z",
+      "watermark": "2026-12-12T01:29:22.303Z",
+      "lastSuccessfulUpdate": "2026-12-12T01:29:22.303Z",
+      "lastAttemptAt": "2026-12-12T01:29:22.303Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-08T23:25:56.713Z",
-        "to": "2026-12-11T01:31:46.082Z"
+        "from": "2026-12-10T01:31:46.082Z",
+        "to": "2026-12-12T01:29:22.303Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-12-11T01:31:46.082Z",
-      "lastSuccessfulUpdate": "2026-12-11T01:31:46.082Z",
-      "lastAttemptAt": "2026-12-11T01:31:46.082Z",
+      "watermark": "2026-12-12T01:29:22.303Z",
+      "lastSuccessfulUpdate": "2026-12-12T01:29:22.303Z",
+      "lastAttemptAt": "2026-12-12T01:29:22.303Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-08T23:25:56.713Z",
-        "to": "2026-12-11T01:31:46.082Z"
+        "from": "2026-12-10T01:31:46.082Z",
+        "to": "2026-12-12T01:29:22.303Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74",
-    "lastSuccessfulUpdate": "2026-12-11T01:31:46.082Z",
+    "buildId": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
+    "lastSuccessfulUpdate": "2026-12-12T01:29:22.303Z",
     "interval": {
-      "from": "2026-12-08T23:25:56.713Z",
-      "to": "2026-12-11T01:31:46.082Z"
+      "from": "2026-12-10T01:31:46.082Z",
+      "to": "2026-12-12T01:29:22.303Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
     "retrievedCount": 14,
-    "totalCount": 376,
+    "totalCount": 386,
     "sourceFailures": [],
     "records": [
       {
@@ -9124,6 +9124,54 @@
           "80000000"
         ],
         "addedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74",
+        "demo": false,
+        "updatedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9"
+      },
+      {
+        "id": "fts-117467-2026",
+        "title": "Mandatory Training for students enrolled on Healthcare programmes Framework Agreement",
+        "authority": "University of Greenwich",
+        "category": "First aid",
+        "source": "FTS",
+        "noticeId": "117467-2026",
+        "published": "2026-12-11",
+        "deadline": "2026-12-14",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "The University of Greenwich and the University of Kent successfully completed their merger on 3 August 2026, to create the new London and South East University Group - to be known as LASE. LASE is seeking to establish a Framework Agreement for the provision of additional resource, on an as-needed basis, to deliver mandatory training for students enrolled on healthcare programmes. The Framework is divided into two lots: Lot 1 – Resuscitation / Basic Life Support (BLS) Training and Moving and Handling Training Lot 2 – Conflict Resolution Training and Breakaway Training One Provider will be appointed to each Lot. The framework is being designed to supply services to LASE member institutions, and those of its subsidiaries and eligible partner institution the Kent and Medway Medical School, which is a partnership between Canterbury Christ Church University and the University of Kent. The first call-off contract will be awarded at the same time as the Framework Agreement. To respond to this opportunity, please click here: https://www.delta-esourcing.com/respond/2WM3TEYUJP If suppliers experience any issues accessing this opportunity, they should contact the Delta Helpdesk for assistance quoting the Reference Number: 1060034026 and the Access Code: 2WM3TEYUJP. The Delta Helpdesk operates Monday to Friday, 8:00 am to 6:00 pm (GMT), excluding bank holidays. You can contact the Helpdesk by calling +44 800 923 9236.",
+        "tenderSummary": "The University of Greenwich and the University of Kent successfully completed their merger on 3 August 2026, to create the new London and South East University Group - to be known as LASE. LASE is seeking to establish a Framework Agreement for the provision of additional resource, on an as-needed basis, to deliver mandatory training for students enrolled on healthcare programmes. The Framework is divided into two lots: Lot 1 – Resuscitation / Basic Life Support (BLS) Training and Moving and Handling Training Lot 2 – Conflict Resolution Training and Breakaway Training One Provider will be appointed to each Lot. The framework is being designed to supply services to LASE member institutions, and those of its subsidiaries and eligible partner institution the Kent and Medway Medical School, which is a partnership between Canterbury Christ Church University and the University of Kent. The first call-off contract will be awarded at the same time as the Framework Agreement. To respond to this opportunity, please click here: https://www.delta-esourcing.com/respond/2WM3TEYUJP If suppliers experience any issues accessing this opportunity, they should contact the Delta Helpdesk for assistance quoting the Reference Number: 1060034026 and the Access Code: 2WM3TEYUJP. The Delta Helpdesk operates Monday to Friday, 8:00 am to 6:00 pm (GMT), excluding bank holidays. You can contact the Helpdesk by calling +44 800 923 9236.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/117467-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKJ",
+        "cpv": "80500000, 80510000, 80521000, 80550000, 80560000, 80561000, 80562000",
+        "matchedKeywords": [
+          "resuscitation"
+        ],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000",
+          "80510000",
+          "80550000",
+          "80560000",
+          "80561000",
+          "80562000"
+        ],
+        "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
         "demo": false
       },
       {
@@ -10437,6 +10485,47 @@
           "80510000"
         ],
         "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-117801-2026",
+        "title": "prj_1305 Skills for Young Londoners programme (funded by the GLA)",
+        "authority": "The Mayor and Commonalty and Citizens of the City of London",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "117801-2026",
+        "published": "2026-12-11",
+        "deadline": "2026-12-18",
+        "value": 100000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "Skills for Young Londoners programme (funded by the GLA) UKSPF RFQ The City invites Quotations for the provision of it’s Skills for Young Londoners (SfYL) project, as funded through the GLA. The SfYL project is a collaboration between the City of London Corporation’s Adult Skills and Education Service, a selection of London Local Authorities and up to 2 prospective additional partners. The project will mentor NEET young people aged between 16-24 years old. In addition the young people must: On SfYL: Reside in one of the following 4 London Boroughs/Authorities: Camden, Hackney, Islington, Lambeth The project will focus on individually tailored support, building confidence, motivating and personal development, ultimately helping young Londoners into employment, education or training. The project aims to access YP through housing, social /youth offending services, children’s services, and central London Job Centres. This programme targets groups including those from ethnical backgrounds, NEET women and those with Special Educational Needs and Disabilities (SEND). YP will participate in activities which develop and strengthen their skills, such as coding sessions and hackathons to capitalise on the strengths of those with neurodiverse abilities. Mentors will guide YP on developing pre-employment, interpersonal and life skills and knowledge to move into employment via ‘good jobs’, self-employment and education or training. The project will offer intensive support for YP, both mentally and educationally, including the most socially excluded. Mentors will support YP to access live vacancies, placements and apprenticeships in high growth sectors that interest YP including creative, green and digital through opportunities such as council jobs, brokerage partners or apprenticeship providers. The project will run until the end of March 2027 and the initial maximum funding value will be up to £ 62,575.20. The successful tenderer will be providing 50 YP with this service of which a minimum of 30 will achieve a successful outcome. Upon achievement of all targets, there may be scope to extend the total funding value of this contract to £100,000, subject to agreement from both parties. Any requests for clarification arising from this RFQ must be submitted via the City of London Corporation Sourcing & Contracts Portal system messaging facility. The City aims to respond in a timely manner, although may need to request further information in order to respond appropriately. The City reserves the right not to respond to requests for clarification that it considers are unreasonable or irrelevant. The City will respond via the City of London Corporation Sourcing & Contracts Portal to requests for clarification, where a response is deemed necessary. It is the responsibility of bidders to visit the City of London Corporation Sourcing & Contracts Portal during the tender period to access any requests for clarification and responses that have been posted. Bidders must complete and return their tender using the City of London Corporation Sourcing & Contracts Portal (https://cityoflondon.ukp.app.jaggaer.com).",
+        "tenderSummary": "Skills for Young Londoners programme (funded by the GLA) UKSPF RFQ The City invites Quotations for the provision of it’s Skills for Young Londoners (SfYL) project, as funded through the GLA. The SfYL project is a collaboration between the City of London Corporation’s Adult Skills and Education Service, a selection of London Local Authorities and up to 2 prospective additional partners. The project will mentor NEET young people aged between 16-24 years old. In addition the young people must: On SfYL: Reside in one of the following 4 London Boroughs/Authorities: Camden, Hackney, Islington, Lambeth The project will focus on individually tailored support, building confidence, motivating and personal development, ultimately helping young Londoners into employment, education or training. The project aims to access YP through housing, social /youth offending services, children’s services, and central London Job Centres. This programme targets groups including those from ethnical backgrounds, NEET women and those with Special Educational Needs and Disabilities (SEND). YP will participate in activities which develop and strengthen their skills, such as coding sessions and hackathons to capitalise on the strengths of those with neurodiverse abilities. Mentors will guide YP on developing pre-employment, interpersonal and life skills and knowledge to move into employment via ‘good jobs’, self-employment and education or training. The project will offer intensive support for YP, both mentally and educationally, including the most socially excluded. Mentors will support YP to access live vacancies, placements and apprenticeships in high growth sectors that interest YP including creative, green and digital through opportunities such as council jobs, brokerage partners or apprenticeship providers. The project will run until the end of March 2027 and the initial maximum funding value will be up to £ 62,575.20. The successful tenderer will be providing 50 YP with this service of which a minimum of 30 will achieve a successful outcome. Upon achievement of all targets, there may be scope to extend the total funding value of this contract to £100,000, subject to agreement from both parties. Any requests for clarification arising from this RFQ must be submitted via the City of London Corporation Sourcing & Contracts Portal system messaging facility. The City aims to respond in a timely manner, although may need to request further information in order to respond appropriately. The City reserves the right not to respond to requests for clarification that it considers are unreasonable or irrelevant. The City will respond via the City of London Corporation Sourcing & Contracts Portal to requests for clarification, where a response is deemed necessary. It is the responsibility of bidders to visit the City of London Corporation Sourcing & Contracts Portal during the tender period to access any requests for clarification and responses that have been posted. Bidders must complete and return their tender using the City of London Corporation Sourcing & Contracts Portal (https://cityoflondon.ukp.app.jaggaer.com).",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/117801-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "80400000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [
+          "80000000"
+        ],
+        "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
         "demo": false
       },
       {
@@ -13076,7 +13165,8 @@
           "80510000"
         ],
         "addedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9"
       },
       {
         "id": "fts-108135-2026",
@@ -13957,6 +14047,84 @@
         "updatedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74"
       },
       {
+        "id": "fts-117446-2026",
+        "title": "Seasonal Beds and Planting",
+        "authority": "Seaford Town Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "117446-2026",
+        "published": "2026-12-11",
+        "deadline": "2027-01-15",
+        "value": 70000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "Seaford Town Council (\"The Council\") invites tenders for the provision of horticulture and planting services across various sites within the Town Council's land portfolio. The Council is seeking a knowledgeable, proactive, and creative Contractor to enhance the appearance of Seaford through high-quality planting and horticultural care. The sites covered by this contract play an important role in the character and attractiveness of the town, providing opportunities to create vibrant, colourful, and flourishing public spaces for residents and visitors to enjoy. The successful Contractor will be entrusted with an important role in maintaining and improving these spaces, bringing their horticultural expertise, initiative, and creativity to deliver attractive planting schemes and consistently high standards throughout the seasons. The Council welcomes fresh ideas and practical suggestions that will help make the most of each site and continually enhance the town's appearance. The Contractor will be expected to deliver the services in a manner that: Maintains healthy, thriving, and visually attractive planting at all designated sites throughout the year. Enhances the character and appearance of the town through thoughtful planting and seasonal interest. Demonstrates horticultural expertise, initiative and a commitment to high standards. Protects the environment through responsible and sustainable working practices. Ensures the safety of the public, Council staff, and the Contractor's workforce. Complies with all relevant legislation, regulations, Town and District Council policies. Where appropriate, consideration should be given to drought resistant plants and plants that provide benefit to native pollinators",
+        "tenderSummary": "Seaford Town Council (\"The Council\") invites tenders for the provision of horticulture and planting services across various sites within the Town Council's land portfolio. The Council is seeking a knowledgeable, proactive, and creative Contractor to enhance the appearance of Seaford through high-quality planting and horticultural care. The sites covered by this contract play an important role in the character and attractiveness of the town, providing opportunities to create vibrant, colourful, and flourishing public spaces for residents and visitors to enjoy. The successful Contractor will be entrusted with an important role in maintaining and improving these spaces, bringing their horticultural expertise, initiative, and creativity to deliver attractive planting schemes and consistently high standards throughout the seasons. The Council welcomes fresh ideas and practical suggestions that will help make the most of each site and continually enhance the town's appearance. The Contractor will be expected to deliver the services in a manner that: Maintains healthy, thriving, and visually attractive planting at all designated sites throughout the year. Enhances the character and appearance of the town through thoughtful planting and seasonal interest. Demonstrates horticultural expertise, initiative and a commitment to high standards. Protects the environment through responsible and sustainable working practices. Ensures the safety of the public, Council staff, and the Contractor's workforce. Complies with all relevant legislation, regulations, Town and District Council policies. Where appropriate, consideration should be given to drought resistant plants and plants that provide benefit to native pollinators",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27390",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "77300000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
+        "demo": false
+      },
+      {
+        "id": "cf-6d67c2b7-eeca-42cb-b8f4-47792a9e923c-924335",
+        "title": "Seasonal Beds and Planting Contract",
+        "authority": "Seaford Town Council",
+        "category": "Learning & development",
+        "source": "Contracts Finder",
+        "noticeId": "6d67c2b7-eeca-42cb-b8f4-47792a9e923c-924335",
+        "published": "2026-12-11",
+        "deadline": "2027-01-15",
+        "value": 70000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "Seaford Town Council (\"The Council\") invites tenders for the provision of horticulture and planting services across various sites within the Town Council's land portfolio. The Council is seeking a knowledgeable, proactive, and creative Contractor to enhance the appearance of Seaford through high-quality planting and horticultural care. The sites covered by this contract play an important role in the character and attractiveness of the town, providing opportunities to create vibrant, colourful, and flourishing public spaces for residents and visitors to enjoy. The successful Contractor will be entrusted with an important role in maintaining and improving these spaces, bringing their horticultural expertise, initiative, and creativity to deliver attractive planting schemes and consistently high standards throughout the seasons. The Council welcomes fresh ideas and practical suggestions that will help make the most of each site and continually enhance the town's appearance. The Contractor will be expected to deliver the services in a manner that: Maintains healthy, thriving, and visually attractive planting at all designated sites throughout the year. Enhances the character and appearance of the town through thoughtful planting and seasonal interest. Demonstrates horticultural expertise, initiative and a commitment to high standards. Protects the environment through responsible and sustainable working practices. Ensures the safety of the public, Council staff, and the Contractor's workforce. Complies with all relevant legislation, regulations, Town and District Council policies. Where appropriate, consideration should be given to drought resistant plants and plants that provide benefit to native pollinators.",
+        "tenderSummary": "Seaford Town Council (\"The Council\") invites tenders for the provision of horticulture and planting services across various sites within the Town Council's land portfolio. The Council is seeking a knowledgeable, proactive, and creative Contractor to enhance the appearance of Seaford through high-quality planting and horticultural care. The sites covered by this contract play an important role in the character and attractiveness of the town, providing opportunities to create vibrant, colourful, and flourishing public spaces for residents and visitors to enjoy. The successful Contractor will be entrusted with an important role in maintaining and improving these spaces, bringing their horticultural expertise, initiative, and creativity to deliver attractive planting schemes and consistently high standards throughout the seasons. The Council welcomes fresh ideas and practical suggestions that will help make the most of each site and continually enhance the town's appearance. The Contractor will be expected to deliver the services in a manner that: Maintains healthy, thriving, and visually attractive planting at all designated sites throughout the year. Enhances the character and appearance of the town through thoughtful planting and seasonal interest. Demonstrates horticultural expertise, initiative and a commitment to high standards. Protects the environment through responsible and sustainable working practices. Ensures the safety of the public, Council staff, and the Contractor's workforce. Complies with all relevant legislation, regulations, Town and District Council policies. Where appropriate, consideration should be given to drought resistant plants and plants that provide benefit to native pollinators.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "2027-03-31 to 2029-03-31",
+        "url": "https://www.contractsfinder.service.gov.uk/Notice/6d67c2b7-eeca-42cb-b8f4-47792a9e923c",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "bn25",
+        "cpv": "77300000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
+        "demo": false
+      },
+      {
         "id": "fts-112553-2026",
         "title": "UKRI-6071 Underground Gas Network & Associated Services",
         "authority": "UK Research & Innovation (UKRI)",
@@ -14117,6 +14285,84 @@
         "updatedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74"
       },
       {
+        "id": "fts-117805-2026",
+        "title": "Communal Mechanical and Electrical Services - Northern Ireland",
+        "authority": "NHMF (NPC) LIMITED",
+        "category": "Fire safety",
+        "source": "FTS",
+        "noticeId": "117805-2026",
+        "published": "2026-12-11",
+        "deadline": "2027-01-18",
+        "value": 500000000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "NHMF Frameworx is seeking to appoint suitably qualified and experienced contractors to a dedicated Mechanical & Electrical (M&E) Framework for Northern Ireland. The framework will give NHMF members, housing providers and other public sector organisations across Northern Ireland a compliant and flexible route to market for mechanical and electrical works, services and maintenance. It covers both domestic and commercial/communal property. The framework is divided into eight lots: Lot 1 - Electrical Services Lot 2 - Security, Access and Life Support Systems Lot 3 - Fire Safety Systems Lot 4 - Mechanical Services Lot 5 - Sprinkler Installations Lot 6 - Renewables Lot 7 - Multi-Disciplinary Lot 8 - Multi-Disciplinary (SMEs) Depending on the lot, the work may include safety checks; periodic testing, servicing, inspection and certification; routine and planned maintenance; diagnosis of faults; responsive maintenance; out-of-hours emergency work; void property works; major works; and technical inspections. Lot 8 is reserved for smaller contractors with an annual turnover of no more than £2,500,000. This reflects NHMF Frameworx's commitment to the Northern Ireland supply chain and to giving local SMEs and specialist providers real opportunities to win work. Organisations will be able to award call-off contracts by direct award or further competition, in line with the framework's terms and procedures. The framework is expected to start on 1 March 2027 and will run for 4 years. Lot descriptions Lot 1 - Electrical Services Landlord's electrical installations, including but not limited to: communal and estate lighting; HV and LV intake rooms; fixed wire testing and remedial works; lightning protection; electric space heating; Portable Appliance Testing (PAT); UPS installations; EV chargers; and standby generator installations. Lot 2 - Security, Access and Life Support Systems Including but not limited to: controlled door entry, automatic doors, gates and barriers; CCTV; communal digital and TV installations; panic and intruder alarms; accessible toilet/emergency assistance alarms; safety fall protection systems; public address systems; induction loops; disabled refuge alarms; warden call and other alarm systems; remote monitoring of alarm systems; and two-way radio systems. This lot also includes void property works. Lot 3 - Fire Safety Systems Active fire prevention and detection systems, including but not limited to: fire detection and alarm systems; emergency lighting; hose reels and portable firefighting equipment; dry risers; and smoke control and automatic opening vents (AOVs). Lot 4 - Mechanical Services Including but not limited to: LPHW oil and gas-fired commercial/communal heating, heat networks and controls; hot and cold water installations, including appliances, water heaters, cylinders and calorifiers; water hygiene assessment and monitoring; sump and booster pumps; soil and waste pipework; sanitaryware; ventilation and air conditioning systems; and Building Energy Management Systems. Lot 5 - Sprinkler Installations Sprinkler installations, including Automist and similar systems, covering installation, upgrade, servicing, testing, maintenance and repair. Lot 6 - Renewables Renewable and low-carbon installations, including but not limited to: solar PV; solar thermal; air source and ground source heat pumps; MVHR units; and grey water and rainwater harvesting. Lot 7 - Multi-Disciplinary All installations and work covered by Lots 1 to 6, for contractors who can provide a coordinated M&E service across several disciplines. Lot 8 - Multi-Disciplinary (SMEs) All installations and work covered by Lots 1 to 6, reserved for contractors with an annual turnover of no more than £2,500,000. Contracting authorities that may use the framework This framework is being established by NHMF (NPC) Ltd. NHMF (NPC) Ltd is an association formed by contracting authorities. All of its members are contracting authorities (local authorities and registered providers of social housing), and it sets up framework agreements for them to use. It is therefore subject to public authority oversight within the meaning of section 2(3) of the Procurement Act 2023 (\"PA 2023\"), and is a contracting authority for the purposes of PA 2023. In line with PA 2023 and the principles of transparency and equal treatment, the following contracting authorities, as defined in section 2 of PA 2023, may award contracts under this framework: Contracting authorities listed in the Register of NHMF (NPC) Members and Associates. The register is published here - https://www.nhmfframeworx.org.uk/members/ - and is current at the date of publication. Contracting authorities that become Members or Associates of NHMF (NPC) Ltd at any time during the framework term, provided they fall within one or more of the categories below. The following categories of contracting authority with property, assets or operations in Northern Ireland: 1) the Northern Ireland Housing Executive; 2) housing associations registered with the Department for Communities in Northern Ireland; 3) the district councils in Northern Ireland; 4) Northern Ireland government departments, their executive agencies, non-departmental public bodies and other arm's-length bodies; 5) the Education Authority, schools, and further and higher education institutions in Northern Ireland; 6) Health and Social Care Trusts and other Health and Social Care bodies in Northern Ireland; 7) emergency services in Northern Ireland, including the Police Service of Northern Ireland, the Northern Ireland Fire & Rescue Service and the Northern Ireland Ambulance Service; and 8) any other contracting authority, as defined in section 2 of PA 2023, that owns, manages or is responsible for property in Northern Ireland, including local authorities and registered providers of social housing based elsewhere in the UK. Organisations that are not contracting authorities, such as charities and private organisations, may also use the framework once they have become Associates of NHMF (NPC) Ltd. Their procurements are not regulated by PA 2023.",
+        "tenderSummary": "NHMF Frameworx is seeking to appoint suitably qualified and experienced contractors to a dedicated Mechanical & Electrical (M&E) Framework for Northern Ireland. The framework will give NHMF members, housing providers and other public sector organisations across Northern Ireland a compliant and flexible route to market for mechanical and electrical works, services and maintenance. It covers both domestic and commercial/communal property. The framework is divided into eight lots: Lot 1 - Electrical Services Lot 2 - Security, Access and Life Support Systems Lot 3 - Fire Safety Systems Lot 4 - Mechanical Services Lot 5 - Sprinkler Installations Lot 6 - Renewables Lot 7 - Multi-Disciplinary Lot 8 - Multi-Disciplinary (SMEs) Depending on the lot, the work may include safety checks; periodic testing, servicing, inspection and certification; routine and planned maintenance; diagnosis of faults; responsive maintenance; out-of-hours emergency work; void property works; major works; and technical inspections. Lot 8 is reserved for smaller contractors with an annual turnover of no more than £2,500,000. This reflects NHMF Frameworx's commitment to the Northern Ireland supply chain and to giving local SMEs and specialist providers real opportunities to win work. Organisations will be able to award call-off contracts by direct award or further competition, in line with the framework's terms and procedures. The framework is expected to start on 1 March 2027 and will run for 4 years. Lot descriptions Lot 1 - Electrical Services Landlord's electrical installations, including but not limited to: communal and estate lighting; HV and LV intake rooms; fixed wire testing and remedial works; lightning protection; electric space heating; Portable Appliance Testing (PAT); UPS installations; EV chargers; and standby generator installations. Lot 2 - Security, Access and Life Support Systems Including but not limited to: controlled door entry, automatic doors, gates and barriers; CCTV; communal digital and TV installations; panic and intruder alarms; accessible toilet/emergency assistance alarms; safety fall protection systems; public address systems; induction loops; disabled refuge alarms; warden call and other alarm systems; remote monitoring of alarm systems; and two-way radio systems. This lot also includes void property works. Lot 3 - Fire Safety Systems Active fire prevention and detection systems, including but not limited to: fire detection and alarm systems; emergency lighting; hose reels and portable firefighting equipment; dry risers; and smoke control and automatic opening vents (AOVs). Lot 4 - Mechanical Services Including but not limited to: LPHW oil and gas-fired commercial/communal heating, heat networks and controls; hot and cold water installations, including appliances, water heaters, cylinders and calorifiers; water hygiene assessment and monitoring; sump and booster pumps; soil and waste pipework; sanitaryware; ventilation and air conditioning systems; and Building Energy Management Systems. Lot 5 - Sprinkler Installations Sprinkler installations, including Automist and similar systems, covering installation, upgrade, servicing, testing, maintenance and repair. Lot 6 - Renewables Renewable and low-carbon installations, including but not limited to: solar PV; solar thermal; air source and ground source heat pumps; MVHR units; and grey water and rainwater harvesting. Lot 7 - Multi-Disciplinary All installations and work covered by Lots 1 to 6, for contractors who can provide a coordinated M&E service across several disciplines. Lot 8 - Multi-Disciplinary (SMEs) All installations and work covered by Lots 1 to 6, reserved for contractors with an annual turnover of no more than £2,500,000. Contracting authorities that may use the framework This framework is being established by NHMF (NPC) Ltd. NHMF (NPC) Ltd is an association formed by contracting authorities. All of its members are contracting authorities (local authorities and registered providers of social housing), and it sets up framework agreements for them to use. It is therefore subject to public authority oversight within the meaning of section 2(3) of the Procurement Act 2023 (\"PA 2023\"), and is a contracting authority for the purposes of PA 2023. In line with PA 2023 and the principles of transparency and equal treatment, the following contracting authorities, as defined in section 2 of PA 2023, may award contracts under this framework: Contracting authorities listed in the Register of NHMF (NPC) Members and Associates. The register is published here - https://www.nhmfframeworx.org.uk/members/ - and is current at the date of publication. Contracting authorities that become Members or Associates of NHMF (NPC) Ltd at any time during the framework term, provided they fall within one or more of the categories below. The following categories of contracting authority with property, assets or operations in Northern Ireland: 1) the Northern Ireland Housing Executive; 2) housing associations registered with the Department for Communities in Northern Ireland; 3) the district councils in Northern Ireland; 4) Northern Ireland government departments, their executive agencies, non-departmental public bodies and other arm's-length bodies; 5) the Education Authority, schools, and further and higher education institutions in Northern Ireland; 6) Health and Social Care Trusts and other Health and Social Care bodies in Northern Ireland; 7) emergency services in Northern Ireland, including the Police Service of Northern Ireland, the Northern Ireland Fire & Rescue Service and the Northern Ireland Ambulance Service; and 8) any other contracting authority, as defined in section 2 of PA 2023, that owns, manages or is responsible for property in Northern Ireland, including local authorities and registered providers of social housing based elsewhere in the UK. Organisations that are not contracting authorities, such as charities and private organisations, may also use the framework once they have become Associates of NHMF (NPC) Ltd. Their procurements are not regulated by PA 2023.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://etenders.nhmfframeworx.org.uk/",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKN",
+        "cpv": "09310000, 45310000, 50532000, 50710000, 71632000, 32323500, 45312000, 45421148, 50610000, 79711000, 42521000, 45312100, 45316000, 45343200, 50413200, 42716100, 45330000, 50720000, 71610000, 45343000, 09332000, 42511110, 45261215, 45331000, 50712000, 45300000",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
+        "demo": false
+      },
+      {
+        "id": "fts-117804-2026",
+        "title": "Commercial Mechanical and Electrical Services - Northern Ireland",
+        "authority": "NHMF (NPC) LIMITED",
+        "category": "Fire safety",
+        "source": "FTS",
+        "noticeId": "117804-2026",
+        "published": "2026-12-11",
+        "deadline": "2027-01-18",
+        "value": 500000000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "NHMF Frameworx is seeking to appoint suitably qualified and experienced contractors to a dedicated Mechanical & Electrical (M&E) Framework for Northern Ireland for Commercial buildings and Offices The framework will give NHMF members, housing providers and other public sector organisations across Northern Ireland a compliant and flexible route to market for mechanical and electrical works, services and maintenance. It covers commercial and office properties, training centres, stores, depots and workshops and other tenures (no domestic properties). The work may include safety checks; periodic testing, servicing, inspection and certification; routine and planned maintenance; diagnosis of faults; responsive maintenance; out-of-hours emergency work; major works; and technical inspections. Organisations will be able to award call-off contracts by direct award or further competition, in line with the framework's terms and procedures. The framework is expected to start on 1 March 2027 and will run for 4 years. The scope of works for the framework are: Electrical Services The scope of the Works for Landlord's Electrical Installations includes but is not limited to: Communal and Estate Lighting; HV and LV Intake Rooms; Fixed Wire Testing and Remedial Works; Lightning Protection; Electric Space Heating; Portable Appliance Testing; UPS Installations; EV Chargers; and Standby Generator Installations; Security, Access and Life Support Systems The scope of the Works for Security, Access and Life Support Systems includes but is not limited to: Controlled Door Entry, Automatic Doors, Gates, Barriers etc. CCTV Systems; Communal Digital and TV Installations; Panic Alarm Systems; Intruder Alarm Systems; Accessible Toilets/Emergency Assistance Alarm System Safety Fall Protection Systems; Public Address Systems; Induction Loop Systems; Disabled Refuge Alarm Systems; Warden Call and other Alarms Systems; Remote Monitoring of Alarm Systems; and Two Way Radio Systems Fire Safety Systems The scope of the Works for Active Fire Prevention and Detection Systems includes but is not limited to: Fire Detection and Alarm Systems; Emergency Lighting; Hose Reels and Portable Fire Fighting Equipment; Dry Risers; and Smoke Control and Automatic Opening Vents; Mechanical Services The scope of the Works for Mechanical Services includes but is not limited to: LPHW Oil and Gas Fired Commercial/Communal Heating Appliances, Heat Networks and Controls; Hot and Cold Water Installations including appliances, water heaters, cylinders and calorifiers; Water Hygiene assessment and monitoring; Sump and Water Booster Pumps; Soil and Waste Pipework; Sanitaryware; Ventilation Systems; and Air Conditioning Systems; and Building Energy Management Systems Sprinkler installations The scope of the Works for Sprinkler Installations (including Automist Systems) includes but is not limited to: Sprinkler Installations to non-residential buildings Automist Systems to non-residential buildings Renewables The scope of the Works for Renewable Installations Includes but not limited to: Solar PV; Solar Thermal; Air Source Heat Pumps; Ground Source Heat Pumps; Mechanical Ventilation and Heat Recovery Units; Grey water Harvesting; and Rainwater Harvesting Contracting authorities that may use the framework This framework is being established by NHMF (NPC) Ltd. NHMF (NPC) Ltd is an association formed by contracting authorities. All of its members are contracting authorities (local authorities and registered providers of social housing), and it sets up framework agreements for them to use. It is therefore subject to public authority oversight within the meaning of section 2(3) of the Procurement Act 2023 (\"PA 2023\"), and is a contracting authority for the purposes of PA 2023. In line with PA 2023 and the principles of transparency and equal treatment, the following contracting authorities, as defined in section 2 of PA 2023, may award contracts under this framework: Contracting authorities listed in the Register of NHMF (NPC) Members and Associates. The register is published here - https://www.nhmfframeworx.org.uk/members/ - and is current at the date of publication. Contracting authorities that become Members or Associates of NHMF (NPC) Ltd at any time during the framework term, provided they fall within one or more of the categories below. The following categories of contracting authority with property, assets or operations in Northern Ireland: 1) the Northern Ireland Housing Executive; 2) housing associations registered with the Department for Communities in Northern Ireland; 3) the district councils in Northern Ireland; 4) Northern Ireland government departments, their executive agencies, non-departmental public bodies and other arm's-length bodies; 5) the Education Authority, schools, and further and higher education institutions in Northern Ireland; 6) Health and Social Care Trusts and other Health and Social Care bodies in Northern Ireland; 7) emergency services in Northern Ireland, including the Police Service of Northern Ireland, the Northern Ireland Fire & Rescue Service and the Northern Ireland Ambulance Service; and 8) any other contracting authority, as defined in section 2 of PA 2023, that owns, manages or is responsible for property in Northern Ireland, including local authorities and registered providers of social housing based elsewhere in the UK. Organisations that are not contracting authorities, such as charities and private organisations, may also use the framework once they have become Associates of NHMF (NPC) Ltd. Their procurements are not regulated by PA 2023.",
+        "tenderSummary": "NHMF Frameworx is seeking to appoint suitably qualified and experienced contractors to a dedicated Mechanical & Electrical (M&E) Framework for Northern Ireland for Commercial buildings and Offices The framework will give NHMF members, housing providers and other public sector organisations across Northern Ireland a compliant and flexible route to market for mechanical and electrical works, services and maintenance. It covers commercial and office properties, training centres, stores, depots and workshops and other tenures (no domestic properties). The work may include safety checks; periodic testing, servicing, inspection and certification; routine and planned maintenance; diagnosis of faults; responsive maintenance; out-of-hours emergency work; major works; and technical inspections. Organisations will be able to award call-off contracts by direct award or further competition, in line with the framework's terms and procedures. The framework is expected to start on 1 March 2027 and will run for 4 years. The scope of works for the framework are: Electrical Services The scope of the Works for Landlord's Electrical Installations includes but is not limited to: Communal and Estate Lighting; HV and LV Intake Rooms; Fixed Wire Testing and Remedial Works; Lightning Protection; Electric Space Heating; Portable Appliance Testing; UPS Installations; EV Chargers; and Standby Generator Installations; Security, Access and Life Support Systems The scope of the Works for Security, Access and Life Support Systems includes but is not limited to: Controlled Door Entry, Automatic Doors, Gates, Barriers etc. CCTV Systems; Communal Digital and TV Installations; Panic Alarm Systems; Intruder Alarm Systems; Accessible Toilets/Emergency Assistance Alarm System Safety Fall Protection Systems; Public Address Systems; Induction Loop Systems; Disabled Refuge Alarm Systems; Warden Call and other Alarms Systems; Remote Monitoring of Alarm Systems; and Two Way Radio Systems Fire Safety Systems The scope of the Works for Active Fire Prevention and Detection Systems includes but is not limited to: Fire Detection and Alarm Systems; Emergency Lighting; Hose Reels and Portable Fire Fighting Equipment; Dry Risers; and Smoke Control and Automatic Opening Vents; Mechanical Services The scope of the Works for Mechanical Services includes but is not limited to: LPHW Oil and Gas Fired Commercial/Communal Heating Appliances, Heat Networks and Controls; Hot and Cold Water Installations including appliances, water heaters, cylinders and calorifiers; Water Hygiene assessment and monitoring; Sump and Water Booster Pumps; Soil and Waste Pipework; Sanitaryware; Ventilation Systems; and Air Conditioning Systems; and Building Energy Management Systems Sprinkler installations The scope of the Works for Sprinkler Installations (including Automist Systems) includes but is not limited to: Sprinkler Installations to non-residential buildings Automist Systems to non-residential buildings Renewables The scope of the Works for Renewable Installations Includes but not limited to: Solar PV; Solar Thermal; Air Source Heat Pumps; Ground Source Heat Pumps; Mechanical Ventilation and Heat Recovery Units; Grey water Harvesting; and Rainwater Harvesting Contracting authorities that may use the framework This framework is being established by NHMF (NPC) Ltd. NHMF (NPC) Ltd is an association formed by contracting authorities. All of its members are contracting authorities (local authorities and registered providers of social housing), and it sets up framework agreements for them to use. It is therefore subject to public authority oversight within the meaning of section 2(3) of the Procurement Act 2023 (\"PA 2023\"), and is a contracting authority for the purposes of PA 2023. In line with PA 2023 and the principles of transparency and equal treatment, the following contracting authorities, as defined in section 2 of PA 2023, may award contracts under this framework: Contracting authorities listed in the Register of NHMF (NPC) Members and Associates. The register is published here - https://www.nhmfframeworx.org.uk/members/ - and is current at the date of publication. Contracting authorities that become Members or Associates of NHMF (NPC) Ltd at any time during the framework term, provided they fall within one or more of the categories below. The following categories of contracting authority with property, assets or operations in Northern Ireland: 1) the Northern Ireland Housing Executive; 2) housing associations registered with the Department for Communities in Northern Ireland; 3) the district councils in Northern Ireland; 4) Northern Ireland government departments, their executive agencies, non-departmental public bodies and other arm's-length bodies; 5) the Education Authority, schools, and further and higher education institutions in Northern Ireland; 6) Health and Social Care Trusts and other Health and Social Care bodies in Northern Ireland; 7) emergency services in Northern Ireland, including the Police Service of Northern Ireland, the Northern Ireland Fire & Rescue Service and the Northern Ireland Ambulance Service; and 8) any other contracting authority, as defined in section 2 of PA 2023, that owns, manages or is responsible for property in Northern Ireland, including local authorities and registered providers of social housing based elsewhere in the UK. Organisations that are not contracting authorities, such as charities and private organisations, may also use the framework once they have become Associates of NHMF (NPC) Ltd. Their procurements are not regulated by PA 2023.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://etenders.nhmfframeworx.org.uk/",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKN",
+        "cpv": "09310000, 09332000, 32323500, 42511110, 42521000, 42716100, 45261215, 45310000, 45330000, 45343000, 45421148, 50413200, 50532000, 50610000, 50710000, 50720000, 71610000, 71632000, 79711000",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
+        "demo": false
+      },
+      {
         "id": "fts-113391-2026",
         "title": "Learning and Evaluation Partner for VRU's Tertiary Service and Safety Programme within Mayoral Youth Clubs",
         "authority": "Mayor's Office for Policing and Crime",
@@ -14195,6 +14441,45 @@
         "addedBuild": "2026-11-24T19:29:23.076Z-42711891-dbf5-4738-91ae-8a2691e6fd6f",
         "demo": false,
         "updatedBuild": "2026-11-25T18:38:34.337Z-cecffd8b-197e-4a1d-a500-476cff000d9c"
+      },
+      {
+        "id": "fts-117787-2026",
+        "title": "Shared Lives Services within Buckinghamshire",
+        "authority": "Buckinghamshire Council",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "117787-2026",
+        "published": "2026-12-11",
+        "deadline": "2027-01-21",
+        "value": 13226738,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "Introduction Buckinghamshire Council invites tenders from experienced Providers to deliver and expand its Shared Lives Service for adults with eligible social care needs. Shared Lives is a form of community-based adult social care in which individuals receive support from a Shared Lives Carer, either by living in the carer's home on a short-term or long-term basis, or through day support and short break arrangements. It is not residential or nursing care in the traditional sense, but offers a personalised, family-style alternative. Purpose The Council is seeking a provider to both deliver and grow the Shared Lives Service, providing high quality support to individuals with mental health needs including dementia, those with a physical disability or sensory impairment, learning disabilities, autism, neurodivergences, care leavers, people recovering from addictions and people fleeing domestic violence. The Provider will take over the existing service and work with the Council to realise its growth ambitions to significantly increase the number of Live-In, Short Break and Day Support Arrangements available for Individuals over the next four to eight years. Scope of Service The successful provider will: • Recruit, assess, train, and support Shared Lives carers • Match individuals to appropriate placements • Monitor placements and ensure quality and safeguarding • Ensure individuals are supported to achieve and maintain independence, and live meaningful and fulfilling lives • Work in partnership with health, social care, and community services, making Shared Lives the ‘first choice’ when considering care and support for individuals Growth Requirements A key requirement is service expansion. Bidders must demonstrate: • A clear and achievable marketing and growth plan • Innovative approaches to carer recruitment and retention • Ability to support individuals with varying needs • A commitment to delivering high quality and progressive support Contractual conditions: The Provider must be registered with the CQC for the regulated activity of personal care. The Provider will maintain an annual membership to Shared Lives Plus for the Service and each Carer. The contract is for 4 years with a 4-year extension option. The start date of the contract is anticipated to be 7th June 2027. TUPE may apply to this contract.",
+        "tenderSummary": "Introduction Buckinghamshire Council invites tenders from experienced Providers to deliver and expand its Shared Lives Service for adults with eligible social care needs. Shared Lives is a form of community-based adult social care in which individuals receive support from a Shared Lives Carer, either by living in the carer's home on a short-term or long-term basis, or through day support and short break arrangements. It is not residential or nursing care in the traditional sense, but offers a personalised, family-style alternative. Purpose The Council is seeking a provider to both deliver and grow the Shared Lives Service, providing high quality support to individuals with mental health needs including dementia, those with a physical disability or sensory impairment, learning disabilities, autism, neurodivergences, care leavers, people recovering from addictions and people fleeing domestic violence. The Provider will take over the existing service and work with the Council to realise its growth ambitions to significantly increase the number of Live-In, Short Break and Day Support Arrangements available for Individuals over the next four to eight years. Scope of Service The successful provider will: • Recruit, assess, train, and support Shared Lives carers • Match individuals to appropriate placements • Monitor placements and ensure quality and safeguarding • Ensure individuals are supported to achieve and maintain independence, and live meaningful and fulfilling lives • Work in partnership with health, social care, and community services, making Shared Lives the ‘first choice’ when considering care and support for individuals Growth Requirements A key requirement is service expansion. Bidders must demonstrate: • A clear and achievable marketing and growth plan • Innovative approaches to carer recruitment and retention • Ability to support individuals with varying needs • A commitment to delivering high quality and progressive support Contractual conditions: The Provider must be registered with the CQC for the regulated activity of personal care. The Provider will maintain an annual membership to Shared Lives Plus for the Service and each Carer. The contract is for 4 years with a 4-year extension option. The start date of the contract is anticipated to be 7th June 2027. TUPE may apply to this contract.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://in-tendhost.co.uk/buckinghamshire-council",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKJ13",
+        "cpv": "85000000, 85300000",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
+        "demo": false
       },
       {
         "id": "fts-113095-2026",
@@ -14313,7 +14598,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9"
       },
       {
         "id": "fts-116967-2026",
@@ -14352,7 +14638,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9"
       },
       {
         "id": "fts-115711-2026",
@@ -15039,6 +15326,46 @@
         "updatedBuild": "2026-11-12T16:47:03.023Z-7caed4f6-2076-45fd-b0c1-4b0ae5ee573e"
       },
       {
+        "id": "fts-117780-2026",
+        "title": "Science & Industry Museum Technicians Gallery Digital Interactives Package B",
+        "authority": "Science Museum Group",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "117780-2026",
+        "published": "2026-12-11",
+        "deadline": "2027-02-10",
+        "value": 150000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "The Technicians Gallery project is a partnership with the Gatsby Charitable Foundation and offers a wonderful opportunity to fulfil the mission of both organisations, while complementing the UK government’s Industrial Strategy and Greater Manchester Local Industrial Strategy. Both the Museum and Gatsby are committed to strengthening the country’s science and engineering skills. This project addresses this concern through promoting technicians and technician careers, both highlighting the current shortage in the workforce, and opening up science and engineering opportunities to an audience that often feels this path is closed to them. SMG is seeking suitably qualified and experienced suppliers to design and deliver digital interactives for the gallery. This tender is divided into four separate Lots, each covering an individual digital interactive. Suppliers may tender for one, multiple or all Lots. Further information is provided in the tender document pack.",
+        "tenderSummary": "The Technicians Gallery project is a partnership with the Gatsby Charitable Foundation and offers a wonderful opportunity to fulfil the mission of both organisations, while complementing the UK government’s Industrial Strategy and Greater Manchester Local Industrial Strategy. Both the Museum and Gatsby are committed to strengthening the country’s science and engineering skills. This project addresses this concern through promoting technicians and technician careers, both highlighting the current shortage in the workforce, and opening up science and engineering opportunities to an audience that often feels this path is closed to them. SMG is seeking suitably qualified and experienced suppliers to design and deliver digital interactives for the gallery. This tender is divided into four separate Lots, each covering an individual digital interactive. Suppliers may tender for one, multiple or all Lots. Further information is provided in the tender document pack.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://in-tendhost.co.uk/sciencemuseumgroup/aspx/Tenders/Current",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKD33",
+        "cpv": "92521000, 92521100",
+        "matchedKeywords": [
+          "skills",
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
+        "demo": false
+      },
+      {
         "id": "fts-116387-2026",
         "title": "Procurement Of PMVA and Breakaway Training Services for NELFT & NLFT",
         "authority": "North East London NHS Foundation Trust",
@@ -15237,44 +15564,122 @@
         "matchedCpvCodes": [],
         "addedBuild": "2026-11-04T13:30:44.767Z-29518474-2d0c-4b4a-a229-0f7bee526add",
         "demo": false
+      },
+      {
+        "id": "fts-117457-2026",
+        "title": "PHASE 3 - RESPONSE MAINTENANCE AND IMPROVEMENT",
+        "authority": "Northern Ireland Housing Executive",
+        "category": "Fire safety",
+        "source": "FTS",
+        "noticeId": "117457-2026",
+        "published": "2026-12-11",
+        "deadline": "2027-07-01",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Pipeline",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "The contracts associated with this competition will deliver responsive maintenance, emergency repairs, void property works, civil engineering, asbestos services, fire safety works, and associated inspections across the Housing Executive's properties within the relevant region(s). The successful Supplier(s) will provide a 24/7/365 responsive repairs service, undertake technical and compliance inspections, manage multi‑trade repair tasks, and support statutory landlord obligations. Works include working in occupied and unoccupied homes, communal areas, and Housing Executive owned land and buildings. The Supplier(s) must meet extensive requirements in health and safety, customer care, IT integration, appointments, reporting, social value, environmental sustainability, and performance management, and must collaborate with the Housing Executive. No minimum volume of work is guaranteed. The full scope and assessment methodology will be set out in the Tender Documents. In accordance with the Procurement Policy Note 01/21 - Social Value in Procurement, the contracts will deliver measurable social value outcomes. Under this procurement Suppliers will be required to support the Housing Executive's social value objectives. Accordingly, Contract performance conditions and Award Criteria may relate, in particular, to social value.",
+        "tenderSummary": "The contracts associated with this competition will deliver responsive maintenance, emergency repairs, void property works, civil engineering, asbestos services, fire safety works, and associated inspections across the Housing Executive's properties within the relevant region(s). The successful Supplier(s) will provide a 24/7/365 responsive repairs service, undertake technical and compliance inspections, manage multi‑trade repair tasks, and support statutory landlord obligations. Works include working in occupied and unoccupied homes, communal areas, and Housing Executive owned land and buildings. The Supplier(s) must meet extensive requirements in health and safety, customer care, IT integration, appointments, reporting, social value, environmental sustainability, and performance management, and must collaborate with the Housing Executive. No minimum volume of work is guaranteed. The full scope and assessment methodology will be set out in the Tender Documents. In accordance with the Procurement Policy Note 01/21 - Social Value in Procurement, the contracts will deliver measurable social value outcomes. Under this procurement Suppliers will be required to support the Housing Executive's social value objectives. Accordingly, Contract performance conditions and Award Criteria may relate, in particular, to social value.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/117457-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKN",
+        "cpv": "45000000, 50000000, 71315000, 71600000, 90650000",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
+        "demo": false
+      },
+      {
+        "id": "fts-117450-2026",
+        "title": "PHASE 3 - RESPONSE MAINTENANCE AND IMPROVEMENT",
+        "authority": "Northern Ireland Housing Executive",
+        "category": "Fire safety",
+        "source": "FTS",
+        "noticeId": "117450-2026",
+        "published": "2026-12-11",
+        "deadline": "2027-07-01",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Pipeline",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "The contracts associated with this competition will deliver responsive maintenance, emergency repairs, void property works, civil engineering, asbestos services, fire safety works, and associated inspections across the Housing Executive's properties within the relevant region(s). The successful Supplier(s) will provide a 24/7/365 responsive repairs service, undertake technical and compliance inspections, manage multi‑trade repair tasks, and support statutory landlord obligations. Works include working in occupied and unoccupied homes, communal areas, and Housing Executive owned land and buildings. The Supplier(s) must meet extensive requirements in health and safety, customer care, IT integration, appointments, reporting, social value, environmental sustainability, and performance management, and must collaborate with the Housing Executive. No minimum volume of work is guaranteed. The full scope and assessment methodology will be set out in the Tender Documents. In accordance with the Procurement Policy Note 01/21 - Social Value in Procurement, the contracts will deliver measurable social value outcomes. Under this procurement Suppliers will be required to support the Housing Executive's social value objectives. Accordingly, Contract performance conditions and Award Criteria may relate, in particular, to social value.",
+        "tenderSummary": "The contracts associated with this competition will deliver responsive maintenance, emergency repairs, void property works, civil engineering, asbestos services, fire safety works, and associated inspections across the Housing Executive's properties within the relevant region(s). The successful Supplier(s) will provide a 24/7/365 responsive repairs service, undertake technical and compliance inspections, manage multi‑trade repair tasks, and support statutory landlord obligations. Works include working in occupied and unoccupied homes, communal areas, and Housing Executive owned land and buildings. The Supplier(s) must meet extensive requirements in health and safety, customer care, IT integration, appointments, reporting, social value, environmental sustainability, and performance management, and must collaborate with the Housing Executive. No minimum volume of work is guaranteed. The full scope and assessment methodology will be set out in the Tender Documents. In accordance with the Procurement Policy Note 01/21 - Social Value in Procurement, the contracts will deliver measurable social value outcomes. Under this procurement Suppliers will be required to support the Housing Executive's social value objectives. Accordingly, Contract performance conditions and Award Criteria may relate, in particular, to social value.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/117450-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKN",
+        "cpv": "45000000, 50000000, 71315000, 71600000, 90650000",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
+        "demo": false
       }
     ],
-    "lastPartialUpdate": "2026-12-11T01:31:46.082Z"
+    "lastPartialUpdate": "2026-12-12T01:29:22.303Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74",
-    "attemptedAt": "2026-12-11T01:31:46.082Z",
+    "attemptId": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
+    "attemptedAt": "2026-12-12T01:29:22.303Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-12-11T01:31:46.082Z",
+    "lastSuccessfulUpdate": "2026-12-12T01:29:22.303Z",
     "retrievedCount": 14,
-    "totalCount": 376,
+    "totalCount": 386,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-12-11T01:31:46.082Z",
-        "lastSuccessfulUpdate": "2026-12-11T01:31:46.082Z",
-        "lastAttemptAt": "2026-12-11T01:31:46.082Z",
+        "watermark": "2026-12-12T01:29:22.303Z",
+        "lastSuccessfulUpdate": "2026-12-12T01:29:22.303Z",
+        "lastAttemptAt": "2026-12-12T01:29:22.303Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-08T23:25:56.713Z",
-          "to": "2026-12-11T01:31:46.082Z"
+          "from": "2026-12-10T01:31:46.082Z",
+          "to": "2026-12-12T01:29:22.303Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-12-11T01:31:46.082Z",
-        "lastSuccessfulUpdate": "2026-12-11T01:31:46.082Z",
-        "lastAttemptAt": "2026-12-11T01:31:46.082Z",
+        "watermark": "2026-12-12T01:29:22.303Z",
+        "lastSuccessfulUpdate": "2026-12-12T01:29:22.303Z",
+        "lastAttemptAt": "2026-12-12T01:29:22.303Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-08T23:25:56.713Z",
-          "to": "2026-12-11T01:31:46.082Z"
+          "from": "2026-12-10T01:31:46.082Z",
+          "to": "2026-12-12T01:29:22.303Z"
         }
       }
     }
