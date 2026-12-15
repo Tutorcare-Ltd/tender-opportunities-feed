@@ -2,46 +2,85 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-12-12T01:29:22.303Z",
-      "lastSuccessfulUpdate": "2026-12-12T01:29:22.303Z",
-      "lastAttemptAt": "2026-12-12T01:29:22.303Z",
+      "watermark": "2026-12-15T05:02:11.737Z",
+      "lastSuccessfulUpdate": "2026-12-15T05:02:11.737Z",
+      "lastAttemptAt": "2026-12-15T05:02:11.737Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-10T01:31:46.082Z",
-        "to": "2026-12-12T01:29:22.303Z"
+        "from": "2026-12-11T01:29:22.303Z",
+        "to": "2026-12-15T05:02:11.737Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-12-12T01:29:22.303Z",
-      "lastSuccessfulUpdate": "2026-12-12T01:29:22.303Z",
-      "lastAttemptAt": "2026-12-12T01:29:22.303Z",
+      "watermark": "2026-12-15T05:02:11.737Z",
+      "lastSuccessfulUpdate": "2026-12-15T05:02:11.737Z",
+      "lastAttemptAt": "2026-12-15T05:02:11.737Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-10T01:31:46.082Z",
-        "to": "2026-12-12T01:29:22.303Z"
+        "from": "2026-12-11T01:29:22.303Z",
+        "to": "2026-12-15T05:02:11.737Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
-    "lastSuccessfulUpdate": "2026-12-12T01:29:22.303Z",
+    "buildId": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
+    "lastSuccessfulUpdate": "2026-12-15T05:02:11.737Z",
     "interval": {
-      "from": "2026-12-10T01:31:46.082Z",
-      "to": "2026-12-12T01:29:22.303Z"
+      "from": "2026-12-11T01:29:22.303Z",
+      "to": "2026-12-15T05:02:11.737Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
-    "retrievedCount": 14,
-    "totalCount": 386,
+    "retrievedCount": 18,
+    "totalCount": 394,
     "sourceFailures": [],
     "records": [
+      {
+        "id": "cf-39637e95-c93b-4c1d-aac3-8cb76915e3fe-924500",
+        "title": "First Aid Equipment and Consumables 2023-2026",
+        "authority": "Lancashire Constabulary",
+        "category": "First aid",
+        "source": "Contracts Finder",
+        "noticeId": "39637e95-c93b-4c1d-aac3-8cb76915e3fe-924500",
+        "published": "2026-12-14",
+        "deadline": "2023-11-15",
+        "value": 200000,
+        "currency": "GBP",
+        "stage": "Recently closed",
+        "scores": [
+          14,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "To award the contract for First Aid Equipment and Consumables to Aero Healthcare Limited via the Metropolitan Police Service framework for the The National Supply and Delivery of First Aid, Pharmaceuticals, Emergency Life Support Training Equipment and Associated Products and Compressed Medical Gases (Lot 1 and 2) contract. This is for the period 30th November 2023 to 29th November 2026.",
+        "tenderSummary": "To award the contract for First Aid Equipment and Consumables to Aero Healthcare Limited via the Metropolitan Police Service framework for the The National Supply and Delivery of First Aid, Pharmaceuticals, Emergency Life Support Training Equipment and Associated Products and Compressed Medical Gases (Lot 1 and 2) contract. This is for the period 30th November 2023 to 29th November 2026.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "2023-11-30 to 2026-11-29",
+        "url": "https://www.contractsfinder.service.gov.uk/Notice/39637e95-c93b-4c1d-aac3-8cb76915e3fe",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "North West",
+        "cpv": "33000000",
+        "matchedKeywords": [
+          "first aid"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
+        "demo": false
+      },
       {
         "id": "cf-65d37d59-0e16-40da-8764-dd1730188075-922860",
         "title": "Marfleet - Phase 1",
@@ -9138,7 +9177,7 @@
         "deadline": "2026-12-14",
         "value": 0,
         "currency": "GBP",
-        "stage": "Open",
+        "stage": "Recently closed",
         "scores": [
           8,
           18,
@@ -9172,7 +9211,8 @@
           "80562000"
         ],
         "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
       },
       {
         "id": "fts-093865-2026",
@@ -10526,7 +10566,8 @@
           "80000000"
         ],
         "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
       },
       {
         "id": "fts-115324-2026",
@@ -13413,6 +13454,45 @@
         "updatedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d"
       },
       {
+        "id": "cf-e1b0cb34-3ebf-4204-8136-a722a644f477-924547",
+        "title": "Parental Advocacy",
+        "authority": "Oldham Council",
+        "category": "Learning & development",
+        "source": "Contracts Finder",
+        "noticeId": "e1b0cb34-3ebf-4204-8136-a722a644f477-924547",
+        "published": "2026-12-14",
+        "deadline": "2027-01-13",
+        "value": 166000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "Independent Parental Advocacy Service for Parents with Children in Care, On the Edge of Care, or Subject to Public Law Outline (PLO) Processes The overall purpose of the Parental Advocacy Service is to provide independent, strengths-based advocacy and practical support to parents whose children are at risk of entering care, are subject to pre-proceedings, or are already looked after. The service will support parents to understand and engage effectively with Children's Social Care, contribute meaningfully to decision-making, access relevant services, and take action to improve outcomes for their children and families. The service will provide independent advocacy that empowers parents to: • Understand statutory processes and expectations. • Engage positively with Child in Need, Child Protection and PLO processes. • Access support services relevant to their circumstances. • Develop confidence and self-advocacy skills. • Improve engagement with professionals and services. • Strengthen parenting capacity and family resilience. • Reduce barriers that may contribute to children entering or remaining in care. The service will operate across the borough of Oldham and support the Council's ambition to safely reduce the number of children entering care whilst improving family outcomes. The service must recognise the significant levels of deprivation, inequalities and complexity experienced by many families in Oldham and deliver culturally competent and accessible support",
+        "tenderSummary": "Independent Parental Advocacy Service for Parents with Children in Care, On the Edge of Care, or Subject to Public Law Outline (PLO) Processes The overall purpose of the Parental Advocacy Service is to provide independent, strengths-based advocacy and practical support to parents whose children are at risk of entering care, are subject to pre-proceedings, or are already looked after. The service will support parents to understand and engage effectively with Children's Social Care, contribute meaningfully to decision-making, access relevant services, and take action to improve outcomes for their children and families. The service will provide independent advocacy that empowers parents to: • Understand statutory processes and expectations. • Engage positively with Child in Need, Child Protection and PLO processes. • Access support services relevant to their circumstances. • Develop confidence and self-advocacy skills. • Improve engagement with professionals and services. • Strengthen parenting capacity and family resilience. • Reduce barriers that may contribute to children entering or remaining in care. The service will operate across the borough of Oldham and support the Council's ambition to safely reduce the number of children entering care whilst improving family outcomes. The service must recognise the significant levels of deprivation, inequalities and complexity experienced by many families in Oldham and deliver culturally competent and accessible support",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "2027-02-25 to 2029-03-31",
+        "url": "https://www.contractsfinder.service.gov.uk/Notice/e1b0cb34-3ebf-4204-8136-a722a644f477",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "85300000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
+        "demo": false
+      },
+      {
         "id": "fts-114153-2026",
         "title": "Go! London Young Entrepreneurs",
         "authority": "Greater London Authority (GLA)",
@@ -13453,6 +13533,45 @@
         "addedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5",
         "demo": false,
         "updatedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160"
+      },
+      {
+        "id": "fts-117880-2026",
+        "title": "Healthy Homes Dorset 2027",
+        "authority": "Dorset Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "117880-2026",
+        "published": "2026-12-13",
+        "deadline": "2027-01-14",
+        "value": 16000000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "The Healthy Homes Dorset (HHD) programme has provided advice to thousands of residents and improved hundreds of homes to help reduce illness, maintain independence, reduce costs and Carbon emissions and improve air quality, while supporting construction industry skills and jobs. This contract will be for the delivery of the HHD programme from April 2026 for a proposed period of up to 4 years.",
+        "tenderSummary": "The Healthy Homes Dorset (HHD) programme has provided advice to thousands of residents and improved hundreds of homes to help reduce illness, maintain independence, reduce costs and Carbon emissions and improve air quality, while supporting construction industry skills and jobs. This contract will be for the delivery of the HHD programme from April 2026 for a proposed period of up to 4 years.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/117880-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKK24, UKK25",
+        "cpv": "45232141, 45321000, 71314300",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
+        "demo": false
       },
       {
         "id": "fts-105654-2026",
@@ -14083,7 +14202,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
       },
       {
         "id": "cf-6d67c2b7-eeca-42cb-b8f4-47792a9e923c-924335",
@@ -14122,7 +14242,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
       },
       {
         "id": "fts-112553-2026",
@@ -14321,7 +14442,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
       },
       {
         "id": "fts-117804-2026",
@@ -14360,6 +14482,46 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
+        "demo": false,
+        "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
+      },
+      {
+        "id": "fts-118224-2026",
+        "title": "Communal Mechanical and Electrical Services - Northern Ireland",
+        "authority": "NHMF (NPC) LIMITED",
+        "category": "Fire safety",
+        "source": "FTS",
+        "noticeId": "118224-2026",
+        "published": "2026-12-14",
+        "deadline": "2027-01-18",
+        "value": 500000000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "NHMF Frameworx is seeking to appoint suitably qualified and experienced contractors to a dedicated Mechanical & Electrical (M&E) Framework for Northern Ireland. The framework will give NHMF members, housing providers and other public sector organisations across Northern Ireland a compliant and flexible route to market for mechanical and electrical works, services and maintenance. It covers both domestic and commercial/communal property. The framework is divided into eight lots: Lot 1 - Electrical Services Lot 2 - Security, Access and Life Support Systems Lot 3 - Fire Safety Systems Lot 4 - Mechanical Services Lot 5 - Sprinkler Installations Lot 6 - Renewables Lot 7 - Multi-Disciplinary Lot 8 - Multi-Disciplinary (SMEs) Depending on the lot, the work may include safety checks; periodic testing, servicing, inspection and certification; routine and planned maintenance; diagnosis of faults; responsive maintenance; out-of-hours emergency work; void property works; major works; and technical inspections. Lot 8 is reserved for smaller contractors with an annual turnover of no more than £2,500,000. This reflects NHMF Frameworx's commitment to the Northern Ireland supply chain and to giving local SMEs and specialist providers real opportunities to win work. Organisations will be able to award call-off contracts by direct award or further competition, in line with the framework's terms and procedures. The framework is expected to start on 1 March 2027 and will run for 4 years. Lot descriptions Lot 1 - Electrical Services Landlord's electrical installations, including but not limited to: communal and estate lighting; HV and LV intake rooms; fixed wire testing and remedial works; lightning protection; electric space heating; Portable Appliance Testing (PAT); UPS installations; EV chargers; and standby generator installations. Lot 2 - Security, Access and Life Support Systems Including but not limited to: controlled door entry, automatic doors, gates and barriers; CCTV; communal digital and TV installations; panic and intruder alarms; accessible toilet/emergency assistance alarms; safety fall protection systems; public address systems; induction loops; disabled refuge alarms; warden call and other alarm systems; remote monitoring of alarm systems; and two-way radio systems. This lot also includes void property works. Lot 3 - Fire Safety Systems Active fire prevention and detection systems, including but not limited to: fire detection and alarm systems; emergency lighting; hose reels and portable firefighting equipment; dry risers; and smoke control and automatic opening vents (AOVs). Lot 4 - Mechanical Services Including but not limited to: LPHW oil and gas-fired commercial/communal heating, heat networks and controls; hot and cold water installations, including appliances, water heaters, cylinders and calorifiers; water hygiene assessment and monitoring; sump and booster pumps; soil and waste pipework; sanitaryware; ventilation and air conditioning systems; and Building Energy Management Systems. Lot 5 - Sprinkler Installations Sprinkler installations, including Automist and similar systems, covering installation, upgrade, servicing, testing, maintenance and repair. Lot 6 - Renewables Renewable and low-carbon installations, including but not limited to: solar PV; solar thermal; air source and ground source heat pumps; MVHR units; and grey water and rainwater harvesting. Lot 7 - Multi-Disciplinary All installations and work covered by Lots 1 to 6, for contractors who can provide a coordinated M&E service across several disciplines. Lot 8 - Multi-Disciplinary (SMEs) All installations and work covered by Lots 1 to 6, reserved for contractors with an annual turnover of no more than £2,500,000. Contracting authorities that may use the framework This framework is being established by NHMF (NPC) Ltd. NHMF (NPC) Ltd is an association formed by contracting authorities. All of its members are contracting authorities (local authorities and registered providers of social housing), and it sets up framework agreements for them to use. It is therefore subject to public authority oversight within the meaning of section 2(3) of the Procurement Act 2023 (\"PA 2023\"), and is a contracting authority for the purposes of PA 2023. In line with PA 2023 and the principles of transparency and equal treatment, the following contracting authorities, as defined in section 2 of PA 2023, may award contracts under this framework: Contracting authorities listed in the Register of NHMF (NPC) Members and Associates. The register is published here - https://www.nhmfframeworx.org.uk/members/ - and is current at the date of publication. Contracting authorities that become Members or Associates of NHMF (NPC) Ltd at any time during the framework term, provided they fall within one or more of the categories below. The following categories of contracting authority with property, assets or operations in Northern Ireland: 1) the Northern Ireland Housing Executive; 2) housing associations registered with the Department for Communities in Northern Ireland; 3) the district councils in Northern Ireland; 4) Northern Ireland government departments, their executive agencies, non-departmental public bodies and other arm's-length bodies; 5) the Education Authority, schools, and further and higher education institutions in Northern Ireland; 6) Health and Social Care Trusts and other Health and Social Care bodies in Northern Ireland; 7) emergency services in Northern Ireland, including the Police Service of Northern Ireland, the Northern Ireland Fire & Rescue Service and the Northern Ireland Ambulance Service; and 8) any other contracting authority, as defined in section 2 of PA 2023, that owns, manages or is responsible for property in Northern Ireland, including local authorities and registered providers of social housing based elsewhere in the UK. Organisations that are not contracting authorities, such as charities and private organisations, may also use the framework once they have become Associates of NHMF (NPC) Ltd. Their procurements are not regulated by PA 2023.",
+        "tenderSummary": "NHMF Frameworx is seeking to appoint suitably qualified and experienced contractors to a dedicated Mechanical & Electrical (M&E) Framework for Northern Ireland. The framework will give NHMF members, housing providers and other public sector organisations across Northern Ireland a compliant and flexible route to market for mechanical and electrical works, services and maintenance. It covers both domestic and commercial/communal property. The framework is divided into eight lots: Lot 1 - Electrical Services Lot 2 - Security, Access and Life Support Systems Lot 3 - Fire Safety Systems Lot 4 - Mechanical Services Lot 5 - Sprinkler Installations Lot 6 - Renewables Lot 7 - Multi-Disciplinary Lot 8 - Multi-Disciplinary (SMEs) Depending on the lot, the work may include safety checks; periodic testing, servicing, inspection and certification; routine and planned maintenance; diagnosis of faults; responsive maintenance; out-of-hours emergency work; void property works; major works; and technical inspections. Lot 8 is reserved for smaller contractors with an annual turnover of no more than £2,500,000. This reflects NHMF Frameworx's commitment to the Northern Ireland supply chain and to giving local SMEs and specialist providers real opportunities to win work. Organisations will be able to award call-off contracts by direct award or further competition, in line with the framework's terms and procedures. The framework is expected to start on 1 March 2027 and will run for 4 years. Lot descriptions Lot 1 - Electrical Services Landlord's electrical installations, including but not limited to: communal and estate lighting; HV and LV intake rooms; fixed wire testing and remedial works; lightning protection; electric space heating; Portable Appliance Testing (PAT); UPS installations; EV chargers; and standby generator installations. Lot 2 - Security, Access and Life Support Systems Including but not limited to: controlled door entry, automatic doors, gates and barriers; CCTV; communal digital and TV installations; panic and intruder alarms; accessible toilet/emergency assistance alarms; safety fall protection systems; public address systems; induction loops; disabled refuge alarms; warden call and other alarm systems; remote monitoring of alarm systems; and two-way radio systems. This lot also includes void property works. Lot 3 - Fire Safety Systems Active fire prevention and detection systems, including but not limited to: fire detection and alarm systems; emergency lighting; hose reels and portable firefighting equipment; dry risers; and smoke control and automatic opening vents (AOVs). Lot 4 - Mechanical Services Including but not limited to: LPHW oil and gas-fired commercial/communal heating, heat networks and controls; hot and cold water installations, including appliances, water heaters, cylinders and calorifiers; water hygiene assessment and monitoring; sump and booster pumps; soil and waste pipework; sanitaryware; ventilation and air conditioning systems; and Building Energy Management Systems. Lot 5 - Sprinkler Installations Sprinkler installations, including Automist and similar systems, covering installation, upgrade, servicing, testing, maintenance and repair. Lot 6 - Renewables Renewable and low-carbon installations, including but not limited to: solar PV; solar thermal; air source and ground source heat pumps; MVHR units; and grey water and rainwater harvesting. Lot 7 - Multi-Disciplinary All installations and work covered by Lots 1 to 6, for contractors who can provide a coordinated M&E service across several disciplines. Lot 8 - Multi-Disciplinary (SMEs) All installations and work covered by Lots 1 to 6, reserved for contractors with an annual turnover of no more than £2,500,000. Contracting authorities that may use the framework This framework is being established by NHMF (NPC) Ltd. NHMF (NPC) Ltd is an association formed by contracting authorities. All of its members are contracting authorities (local authorities and registered providers of social housing), and it sets up framework agreements for them to use. It is therefore subject to public authority oversight within the meaning of section 2(3) of the Procurement Act 2023 (\"PA 2023\"), and is a contracting authority for the purposes of PA 2023. In line with PA 2023 and the principles of transparency and equal treatment, the following contracting authorities, as defined in section 2 of PA 2023, may award contracts under this framework: Contracting authorities listed in the Register of NHMF (NPC) Members and Associates. The register is published here - https://www.nhmfframeworx.org.uk/members/ - and is current at the date of publication. Contracting authorities that become Members or Associates of NHMF (NPC) Ltd at any time during the framework term, provided they fall within one or more of the categories below. The following categories of contracting authority with property, assets or operations in Northern Ireland: 1) the Northern Ireland Housing Executive; 2) housing associations registered with the Department for Communities in Northern Ireland; 3) the district councils in Northern Ireland; 4) Northern Ireland government departments, their executive agencies, non-departmental public bodies and other arm's-length bodies; 5) the Education Authority, schools, and further and higher education institutions in Northern Ireland; 6) Health and Social Care Trusts and other Health and Social Care bodies in Northern Ireland; 7) emergency services in Northern Ireland, including the Police Service of Northern Ireland, the Northern Ireland Fire & Rescue Service and the Northern Ireland Ambulance Service; and 8) any other contracting authority, as defined in section 2 of PA 2023, that owns, manages or is responsible for property in Northern Ireland, including local authorities and registered providers of social housing based elsewhere in the UK. Organisations that are not contracting authorities, such as charities and private organisations, may also use the framework once they have become Associates of NHMF (NPC) Ltd. Their procurements are not regulated by PA 2023.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://etenders.nhmfframeworx.org.uk/",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKN",
+        "cpv": "09310000, 45310000, 50532000, 50710000, 71632000, 32323500, 45312000, 45421148, 50610000, 79711000, 42521000, 45312100, 45316000, 45343200, 50413200, 42716100, 45330000, 50720000, 71610000, 45343000, 09332000, 42511110, 45261215, 45331000, 50712000, 45300000",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
         "demo": false
       },
       {
@@ -14479,7 +14641,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
       },
       {
         "id": "fts-113095-2026",
@@ -14642,6 +14805,45 @@
         "updatedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9"
       },
       {
+        "id": "fts-118319-2026",
+        "title": "Governance Support",
+        "authority": "Greatwell Homes",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "118319-2026",
+        "published": "2026-12-14",
+        "deadline": "2027-01-25",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "Greatwell Homes requires a suitably qualified and experienced independent provider to deliver governance, risk and regulatory assurance support from 1 April 2027 for an initial three-year term, with an option to extend for a further year. The service must review and strengthen governance frameworks and documentation; support Board and committee appraisals, skills development, succession planning and effectiveness reviews; enhance risk management arrangements and establish practical risk appetite statements and tolerances; and provide regulatory inspection readiness, inspection support and post-inspection follow-up. The provider must deliver proportionate, evidence-led advice, prioritised action plans, practical tools, training and ongoing ad hoc support, transferring knowledge to enable Greatwell Homes to sustain improvements independently. For more information about this opportunity, please visit the eSourcing portal at: https://greatwellhomes.delta-esourcing.com/tenders/UK-UK-Wellingborough:-Corporate-governance-rating-services./H22388K764 To respond to this opportunity, please click here: https://greatwellhomes.delta-esourcing.com/respond/H22388K764",
+        "tenderSummary": "Greatwell Homes requires a suitably qualified and experienced independent provider to deliver governance, risk and regulatory assurance support from 1 April 2027 for an initial three-year term, with an option to extend for a further year. The service must review and strengthen governance frameworks and documentation; support Board and committee appraisals, skills development, succession planning and effectiveness reviews; enhance risk management arrangements and establish practical risk appetite statements and tolerances; and provide regulatory inspection readiness, inspection support and post-inspection follow-up. The provider must deliver proportionate, evidence-led advice, prioritised action plans, practical tools, training and ongoing ad hoc support, transferring knowledge to enable Greatwell Homes to sustain improvements independently. For more information about this opportunity, please visit the eSourcing portal at: https://greatwellhomes.delta-esourcing.com/tenders/UK-UK-Wellingborough:-Corporate-governance-rating-services./H22388K764 To respond to this opportunity, please click here: https://greatwellhomes.delta-esourcing.com/respond/H22388K764",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/118319-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKF25",
+        "cpv": "79212110",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
+        "demo": false
+      },
+      {
         "id": "fts-115711-2026",
         "title": "Learning and Evaluation Partner for VRU's Tertiary Service and Safety Programme within Mayoral Youth Clubs",
         "authority": "Mayor's Office for Policing and Crime",
@@ -14680,6 +14882,45 @@
         "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
         "demo": false,
         "updatedBuild": "2026-12-08T20:22:58.238Z-c3a6a931-d38a-4638-98c9-3a0d4a556633"
+      },
+      {
+        "id": "fts-118067-2026",
+        "title": "Handforth Community Centre - Partial Refurbishment Works",
+        "authority": "Handforth Town Council",
+        "category": "Fire safety",
+        "source": "FTS",
+        "noticeId": "118067-2026",
+        "published": "2026-12-14",
+        "deadline": "2027-01-26",
+        "value": 250000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "Handforth Town Council is seeking tenders from suitably experienced contractors for roof replacement and refurbishment works at Handforth Youth Centre, Old Road, Handforth, Wilmslow, SK9 3AB. The building is a single-storey former youth centre. It is now used as offices, a community hall and an adjoining nursery. It has cavity and solid brick walls, including calcium silicate brickwork, and felt-covered flat roofs at three levels. Parts of the roof deck are woodwool slab. The works are expected to include: Replacement of the flat roof coverings and associated roof deck, including woodwool slab decking where present. Rainwater goods and rooflights will also be overhauled. Replacement of defective windows and external doors. Upgrades to fire safety, including fire doors, fire detection, emergency lighting and fire stopping to service penetrations. Refurbishment of WC facilities, including accessibility improvements. Upgrades to heating, electrical and lighting installations, and removal of redundant services. External repairs, including localised repointing, brickwork repairs and perimeter walkway repairs. Internal repairs and redecoration, including ceilings, walls and floor finishes. The full scope is set out in the tender documents. Tenderers must price all items. The Council reserves the right to award all or only part of the scope, depending on tendered prices and available budget. The building contains suspected asbestos-containing materials. Tenderers must take account of the asbestos information in the Pre-Construction Information. The works are planned for the 2027 summer school holiday period. Parts of the building, including the nursery, may stay in use, so the contractor must plan and manage the works with this in mind. The contract will be let under JCT 2024 Intermediate Building Contract with Contractors Design. The contractor will be Principal Contractor under CDM 2015. Arcus Consulting LLP is Principal Designer and contract administrator.",
+        "tenderSummary": "Handforth Town Council is seeking tenders from suitably experienced contractors for roof replacement and refurbishment works at Handforth Youth Centre, Old Road, Handforth, Wilmslow, SK9 3AB. The building is a single-storey former youth centre. It is now used as offices, a community hall and an adjoining nursery. It has cavity and solid brick walls, including calcium silicate brickwork, and felt-covered flat roofs at three levels. Parts of the roof deck are woodwool slab. The works are expected to include: Replacement of the flat roof coverings and associated roof deck, including woodwool slab decking where present. Rainwater goods and rooflights will also be overhauled. Replacement of defective windows and external doors. Upgrades to fire safety, including fire doors, fire detection, emergency lighting and fire stopping to service penetrations. Refurbishment of WC facilities, including accessibility improvements. Upgrades to heating, electrical and lighting installations, and removal of redundant services. External repairs, including localised repointing, brickwork repairs and perimeter walkway repairs. Internal repairs and redecoration, including ceilings, walls and floor finishes. The full scope is set out in the tender documents. Tenderers must price all items. The Council reserves the right to award all or only part of the scope, depending on tendered prices and available budget. The building contains suspected asbestos-containing materials. Tenderers must take account of the asbestos information in the Pre-Construction Information. The works are planned for the 2027 summer school holiday period. Parts of the building, including the nursery, may stay in use, so the contractor must plan and manage the works with this in mind. The contract will be let under JCT 2024 Intermediate Building Contract with Contractors Design. The contractor will be Principal Contractor under CDM 2015. Arcus Consulting LLP is Principal Designer and contract administrator.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/118067-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKD",
+        "cpv": "45000000",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
+        "demo": false
       },
       {
         "id": "fts-104440-2026",
@@ -15041,6 +15282,45 @@
         "updatedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74"
       },
       {
+        "id": "fts-118305-2026",
+        "title": "653F_27 Managed Services for Temporary Agency Resources (MSTAR5)",
+        "authority": "Leicestershire County Council, trading as ESPO",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "118305-2026",
+        "published": "2026-12-14",
+        "deadline": "2027-01-29",
+        "value": 4166666667,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "ESPO is a public sector-owned professional buying organisation that provides a comprehensive range of procurement services, including access to over 100 free-to-access framework solutions designed to support public sector organisations (see https://www.espo.org/procurement-frameworks). We are establishing a framework for service provision where one Managed Service Provider takes responsibility for the provision of temporary agency workers and other recruitment services on behalf of the Customer, as an alternative to the Customer managing a list of individual Agencies. The framework also includes a requirement for standalone VMS technology, the provision of services for the management of Statement of Works (SOW), and alternative delivery models/services for managing the customers’ recruitment processes/workforce needs. The Framework is divided into 3 lots. NOTE: Suppliers are unable to access the tender documents until a Confidentiality Agreement has been completed (which is aimed at protecting the confidential nature of information made available throughout the procurement procedure). To access the documents (please proceed to step (e) if an expression of interest has already been completed): (a) Go to https://www.eastmidstenders.org/ (b) Register (if not already registered on ProContract e.g., via https://procontract.due-north.com/Register); (c) Search for tender opportunity 653F_27 (via \"View Opportunities\" from the EastMidsTenders Portal, or alternatively via searching on https://procontract.due-north.com/Opportunities/Index); (d) Express an interest; (e) Access the Messages on the eProcurement Portal (from the ProContract Activity summary screen), where you will find a Public message that captures the Confidentiality Agreement. Suppliers MUST respond to this with their completed Confidentiality Agreement before access to any of the tender documents will be granted. Once access has been granted by ESPO, you will be able to download the tender documents (includes further details on each of the lots) - the closing date for submission of Tenders is 12:00 (12 noon / 12pm) on 29 January 2027. Any questions or clarifications relating to this tender opportunity should be submitted to ESPO as a message on the eProcurement Portal, once an Expression of interest has been completed.",
+        "tenderSummary": "ESPO is a public sector-owned professional buying organisation that provides a comprehensive range of procurement services, including access to over 100 free-to-access framework solutions designed to support public sector organisations (see https://www.espo.org/procurement-frameworks). We are establishing a framework for service provision where one Managed Service Provider takes responsibility for the provision of temporary agency workers and other recruitment services on behalf of the Customer, as an alternative to the Customer managing a list of individual Agencies. The framework also includes a requirement for standalone VMS technology, the provision of services for the management of Statement of Works (SOW), and alternative delivery models/services for managing the customers’ recruitment processes/workforce needs. The Framework is divided into 3 lots. NOTE: Suppliers are unable to access the tender documents until a Confidentiality Agreement has been completed (which is aimed at protecting the confidential nature of information made available throughout the procurement procedure). To access the documents (please proceed to step (e) if an expression of interest has already been completed): (a) Go to https://www.eastmidstenders.org/ (b) Register (if not already registered on ProContract e.g., via https://procontract.due-north.com/Register); (c) Search for tender opportunity 653F_27 (via \"View Opportunities\" from the EastMidsTenders Portal, or alternatively via searching on https://procontract.due-north.com/Opportunities/Index); (d) Express an interest; (e) Access the Messages on the eProcurement Portal (from the ProContract Activity summary screen), where you will find a Public message that captures the Confidentiality Agreement. Suppliers MUST respond to this with their completed Confidentiality Agreement before access to any of the tender documents will be granted. Once access has been granted by ESPO, you will be able to download the tender documents (includes further details on each of the lots) - the closing date for submission of Tenders is 12:00 (12 noon / 12pm) on 29 January 2027. Any questions or clarifications relating to this tender opportunity should be submitted to ESPO as a message on the eProcurement Portal, once an Expression of interest has been completed.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.eastmidstenders.org/",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "79600000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
+        "demo": false
+      },
+      {
         "id": "fts-116788-2026",
         "title": "Primary Care Support Services: GP Patient Medical Records",
         "authority": "NHS England",
@@ -15363,7 +15643,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
       },
       {
         "id": "fts-116387-2026",
@@ -15406,6 +15687,46 @@
         "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
         "demo": false,
         "updatedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74"
+      },
+      {
+        "id": "fts-117918-2026",
+        "title": "Staffordshire County Council Workforce Mental Wellbeing Early Intervention Support",
+        "authority": "Staffordshire County Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "117918-2026",
+        "published": "2026-12-14",
+        "deadline": "2027-02-18",
+        "value": 900000,
+        "currency": "GBP",
+        "stage": "Pipeline",
+        "scores": [
+          8,
+          18,
+          10,
+          10,
+          0
+        ],
+        "description": "The Council requires a range of organisations/individual professionals to complement our employed Occupational Health and Health and Safety professionals to deliver a range of prevention and early intervention support services to the Councils workforce under a Framework Agreement. The use of a Framework Agreement for the provision of early intervention support to employees will allow the Council to have a range of competent providers offering a wide range of skills and services. There are no guaranteed levels of referrals per provider. Providers are expected to work in partnership with the County Council to deliver early intervention services to the corporate workforce of 4300 employees and for other customers supported by the Council’s Health, Safety and Wellbeing Service. Providers appointed to the framework will assist the Council to support employees suffering from mental ill health and help prevent and reduce the impact that ill health of this nature has on individuals, their families and organisational productivity.",
+        "tenderSummary": "The Council requires a range of organisations/individual professionals to complement our employed Occupational Health and Health and Safety professionals to deliver a range of prevention and early intervention support services to the Councils workforce under a Framework Agreement. The use of a Framework Agreement for the provision of early intervention support to employees will allow the Council to have a range of competent providers offering a wide range of skills and services. There are no guaranteed levels of referrals per provider. Providers are expected to work in partnership with the County Council to deliver early intervention services to the corporate workforce of 4300 employees and for other customers supported by the Council’s Health, Safety and Wellbeing Service. Providers appointed to the framework will assist the Council to support employees suffering from mental ill health and help prevent and reduce the impact that ill health of this nature has on individuals, their families and organisational productivity.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://riskledger.com/suppliers/join",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKG",
+        "cpv": "85312300",
+        "matchedKeywords": [
+          "skills",
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
+        "demo": false
       },
       {
         "id": "cf-47b813e5-efbb-46cf-bdc2-312d91f38479-922135",
@@ -15602,7 +15923,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
       },
       {
         "id": "fts-117450-2026",
@@ -15641,45 +15963,46 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
       }
     ],
-    "lastPartialUpdate": "2026-12-12T01:29:22.303Z"
+    "lastPartialUpdate": "2026-12-15T05:02:11.737Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
-    "attemptedAt": "2026-12-12T01:29:22.303Z",
+    "attemptId": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
+    "attemptedAt": "2026-12-15T05:02:11.737Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-12-12T01:29:22.303Z",
-    "retrievedCount": 14,
-    "totalCount": 386,
+    "lastSuccessfulUpdate": "2026-12-15T05:02:11.737Z",
+    "retrievedCount": 18,
+    "totalCount": 394,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-12-12T01:29:22.303Z",
-        "lastSuccessfulUpdate": "2026-12-12T01:29:22.303Z",
-        "lastAttemptAt": "2026-12-12T01:29:22.303Z",
+        "watermark": "2026-12-15T05:02:11.737Z",
+        "lastSuccessfulUpdate": "2026-12-15T05:02:11.737Z",
+        "lastAttemptAt": "2026-12-15T05:02:11.737Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-10T01:31:46.082Z",
-          "to": "2026-12-12T01:29:22.303Z"
+          "from": "2026-12-11T01:29:22.303Z",
+          "to": "2026-12-15T05:02:11.737Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-12-12T01:29:22.303Z",
-        "lastSuccessfulUpdate": "2026-12-12T01:29:22.303Z",
-        "lastAttemptAt": "2026-12-12T01:29:22.303Z",
+        "watermark": "2026-12-15T05:02:11.737Z",
+        "lastSuccessfulUpdate": "2026-12-15T05:02:11.737Z",
+        "lastAttemptAt": "2026-12-15T05:02:11.737Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-10T01:31:46.082Z",
-          "to": "2026-12-12T01:29:22.303Z"
+          "from": "2026-12-11T01:29:22.303Z",
+          "to": "2026-12-15T05:02:11.737Z"
         }
       }
     }
