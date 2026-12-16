@@ -2,44 +2,44 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-12-16T03:42:46.266Z",
-      "lastSuccessfulUpdate": "2026-12-16T03:42:46.266Z",
-      "lastAttemptAt": "2026-12-16T03:42:46.266Z",
+      "watermark": "2026-12-16T18:55:41.848Z",
+      "lastSuccessfulUpdate": "2026-12-16T18:55:41.848Z",
+      "lastAttemptAt": "2026-12-16T18:55:41.848Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-14T05:02:11.737Z",
-        "to": "2026-12-16T03:42:46.266Z"
+        "from": "2026-12-15T03:42:46.266Z",
+        "to": "2026-12-16T18:55:41.848Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-12-16T03:42:46.266Z",
-      "lastSuccessfulUpdate": "2026-12-16T03:42:46.266Z",
-      "lastAttemptAt": "2026-12-16T03:42:46.266Z",
+      "watermark": "2026-12-16T18:55:41.848Z",
+      "lastSuccessfulUpdate": "2026-12-16T18:55:41.848Z",
+      "lastAttemptAt": "2026-12-16T18:55:41.848Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-14T05:02:11.737Z",
-        "to": "2026-12-16T03:42:46.266Z"
+        "from": "2026-12-15T03:42:46.266Z",
+        "to": "2026-12-16T18:55:41.848Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af",
-    "lastSuccessfulUpdate": "2026-12-16T03:42:46.266Z",
+    "buildId": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
+    "lastSuccessfulUpdate": "2026-12-16T18:55:41.848Z",
     "interval": {
-      "from": "2026-12-14T05:02:11.737Z",
-      "to": "2026-12-16T03:42:46.266Z"
+      "from": "2026-12-15T03:42:46.266Z",
+      "to": "2026-12-16T18:55:41.848Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
-    "retrievedCount": 14,
-    "totalCount": 401,
+    "retrievedCount": 16,
+    "totalCount": 410,
     "sourceFailures": [],
     "records": [
       {
@@ -79,7 +79,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60"
       },
       {
         "id": "cf-9a483553-4d17-4539-b415-0a221471f87e-924661",
@@ -118,7 +119,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60"
       },
       {
         "id": "cf-39637e95-c93b-4c1d-aac3-8cb76915e3fe-924500",
@@ -10685,7 +10687,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60"
       },
       {
         "id": "fts-115324-2026",
@@ -13121,7 +13124,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60"
       },
       {
         "id": "fts-118675-2026",
@@ -13163,7 +13167,8 @@
           "80500000"
         ],
         "addedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60"
       },
       {
         "id": "fts-102062-2026",
@@ -14726,6 +14731,45 @@
         "updatedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af"
       },
       {
+        "id": "fts-119188-2026",
+        "title": "Leeds Culture Strategy Renewal (Previously Tender_657)",
+        "authority": "Leeds City Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "119188-2026",
+        "published": "2026-12-16",
+        "deadline": "2027-01-18",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "Leeds is at a pivotal moment in its development. As the city celebrates Leeds 400 and works towards the ambitions of becoming a Healthy, Growing, Thriving and Resilient City, culture, creativity, and heritage have an important ‘civic infrastructure’ role to play in addressing inequality, improving quality of life, and supporting inclusive growth. Culture is a defining part of Leeds’s identity and extends beyond arts and cultural organisations to encompass the everyday experiences, creativity, and traditions of communities across the city. Leeds benefits from a rich cultural ecology that includes cultural institutions, creative businesses, community organisations, heritage assets, festivals, public art, libraries, museums, artists and freelancers. Together, these make a significant contribution to economic growth, health and wellbeing, education, placemaking, tourism and social cohesion. The city's cultural and creative sectors are also increasingly important to Leeds’s economic success. Culture helps attract talent, investment, visitors, and businesses, while supporting innovation, skills development, and entrepreneurship. Strengthening the relationship between culture, business and investment will be critical to ensuring Leeds remains a competitive, attractive and inclusive city. Since the adoption of the current Culture Strategy in 2017, Leeds has experienced notable change, including the delivery of LEEDS 2023, the emergence of the Leeds Ambitions, growing focus on community power and inclusion, and rapid technological global developments such as artificial intelligence. Regional and national policy and funding landscapes are also evolving, including the addition of culture as the eighth competency for devolution, creating both opportunities and challenges for the sector. Leeds City Council is therefore developing a new city-wide Culture Strategy to guide the city's cultural development over the next decade. Part funded by Arts Council England and Culture Consortium Leeds and working with the University of Leeds; the developed strategy will establish a shared vision for culture and creativity, positioning them as central contributors to Leeds’s future success.",
+        "tenderSummary": "Leeds is at a pivotal moment in its development. As the city celebrates Leeds 400 and works towards the ambitions of becoming a Healthy, Growing, Thriving and Resilient City, culture, creativity, and heritage have an important ‘civic infrastructure’ role to play in addressing inequality, improving quality of life, and supporting inclusive growth. Culture is a defining part of Leeds’s identity and extends beyond arts and cultural organisations to encompass the everyday experiences, creativity, and traditions of communities across the city. Leeds benefits from a rich cultural ecology that includes cultural institutions, creative businesses, community organisations, heritage assets, festivals, public art, libraries, museums, artists and freelancers. Together, these make a significant contribution to economic growth, health and wellbeing, education, placemaking, tourism and social cohesion. The city's cultural and creative sectors are also increasingly important to Leeds’s economic success. Culture helps attract talent, investment, visitors, and businesses, while supporting innovation, skills development, and entrepreneurship. Strengthening the relationship between culture, business and investment will be critical to ensuring Leeds remains a competitive, attractive and inclusive city. Since the adoption of the current Culture Strategy in 2017, Leeds has experienced notable change, including the delivery of LEEDS 2023, the emergence of the Leeds Ambitions, growing focus on community power and inclusion, and rapid technological global developments such as artificial intelligence. Regional and national policy and funding landscapes are also evolving, including the addition of culture as the eighth competency for devolution, creating both opportunities and challenges for the sector. Leeds City Council is therefore developing a new city-wide Culture Strategy to guide the city's cultural development over the next decade. Part funded by Arts Council England and Culture Consortium Leeds and working with the University of Leeds; the developed strategy will establish a shared vision for culture and creativity, positioning them as central contributors to Leeds’s future success.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/119188-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "79419000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
+        "demo": false
+      },
+      {
         "id": "fts-113391-2026",
         "title": "Learning and Evaluation Partner for VRU's Tertiary Service and Safety Programme within Mayoral Youth Clubs",
         "authority": "Mayor's Office for Policing and Crime",
@@ -14924,6 +14968,45 @@
         "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
         "demo": false,
         "updatedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74"
+      },
+      {
+        "id": "fts-119386-2026",
+        "title": "Harlow Underpass and Carpark Artwork",
+        "authority": "Harlow District Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "119386-2026",
+        "published": "2026-12-16",
+        "deadline": "2027-01-22",
+        "value": 320000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "Harlow District Council has been delivering a phased Underpass Improvement Programme to enhance the appearance, safety and attractiveness of pedestrian routes throughout the town. More than half of the Council's underpasses have already been improved through previous phases of the programme, with completed sites receiving positive feedback and contributing to wider placemaking and regeneration objectives. This procurement represents the next phase of the programme and seeks to deliver public artwork across the remaining identified underpasses, together with artwork opportunities at the Town Centre multi-storey car park stairwell elevations. The programme forms part of the Council's ongoing commitment to improving the public realm, creating more welcoming spaces for residents and visitors, and supporting the ambitions set out within the Council's wider regeneration and community objectives. The appointed contractor will be responsible for providing a complete end-to-end service, including site assessments, design development, community engagement, artwork installation, surface preparation, anti-graffiti protection, project management and health and safety management. Artwork designs will be informed by resident engagement and local themes, ensuring the finished installations reflect the identity, heritage and character of Harlow. The Council's objective is to appoint a suitably experienced supplier capable of delivering a high-quality, durable and coordinated programme of improvements, whilst also generating social value through opportunities for local and emerging artists, skills development and community involvement. The procurement will support value for money, transparent pricing and consistent delivery standards across all locations.",
+        "tenderSummary": "Harlow District Council has been delivering a phased Underpass Improvement Programme to enhance the appearance, safety and attractiveness of pedestrian routes throughout the town. More than half of the Council's underpasses have already been improved through previous phases of the programme, with completed sites receiving positive feedback and contributing to wider placemaking and regeneration objectives. This procurement represents the next phase of the programme and seeks to deliver public artwork across the remaining identified underpasses, together with artwork opportunities at the Town Centre multi-storey car park stairwell elevations. The programme forms part of the Council's ongoing commitment to improving the public realm, creating more welcoming spaces for residents and visitors, and supporting the ambitions set out within the Council's wider regeneration and community objectives. The appointed contractor will be responsible for providing a complete end-to-end service, including site assessments, design development, community engagement, artwork installation, surface preparation, anti-graffiti protection, project management and health and safety management. Artwork designs will be informed by resident engagement and local themes, ensuring the finished installations reflect the identity, heritage and character of Harlow. The Council's objective is to appoint a suitably experienced supplier capable of delivering a high-quality, durable and coordinated programme of improvements, whilst also generating social value through opportunities for local and emerging artists, skills development and community involvement. The procurement will support value for money, transparent pricing and consistent delivery standards across all locations.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/119386-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKH36",
+        "cpv": "50760000, 45215500, 45221200, 37820000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
+        "demo": false
       },
       {
         "id": "fts-117306-2026",
@@ -15162,6 +15245,46 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af",
+        "demo": false,
+        "updatedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60"
+      },
+      {
+        "id": "fts-119443-2026",
+        "title": "Handforth Community Centre - Partial Refurbishment Works",
+        "authority": "Handforth Town Council",
+        "category": "Fire safety",
+        "source": "FTS",
+        "noticeId": "119443-2026",
+        "published": "2026-12-16",
+        "deadline": "2027-01-26",
+        "value": 250000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "Handforth Town Council is seeking tenders from suitably experienced contractors for refurbishment works at Handforth Youth Centre, Old Road, Handforth, Wilmslow, SK9 3AB. The building is a single-storey former youth centre. It is now used as offices, a community hall and an adjoining nursery. It has cavity and solid brick walls, including calcium silicate brickwork, and felt-covered flat roofs at three levels. The works are expected to include: Replacement of defective windows and external doors. Upgrades to fire safety, including fire doors, fire detection, emergency lighting and fire stopping to service penetrations. Refurbishment of WC facilities, including accessibility improvements. Upgrades to heating, electrical and lighting installations, and removal of redundant services. External repairs, including localised repointing, brickwork repairs and perimeter walkway repairs. Internal repairs and redecoration, including ceilings, walls and floor finishes. The full scope is set out in the tender documents. Tenderers must price all items. The Council reserves the right to award all or only part of the scope, depending on tendered prices and available budget. The building contains suspected asbestos-containing materials. Tenderers must take account of the asbestos information in the Pre-Construction Information. The works are planned for the 2027 summer school holiday period. Parts of the building, including the nursery, may stay in use, so the contractor must plan and manage the works with this in mind. The contract will be let under JCT 2024 Intermediate Building Contract with Contractors Design. The contractor will be Principal Contractor under CDM 2015. Arcus Consulting LLP is Principal Designer and contract administrator.",
+        "tenderSummary": "Handforth Town Council is seeking tenders from suitably experienced contractors for refurbishment works at Handforth Youth Centre, Old Road, Handforth, Wilmslow, SK9 3AB. The building is a single-storey former youth centre. It is now used as offices, a community hall and an adjoining nursery. It has cavity and solid brick walls, including calcium silicate brickwork, and felt-covered flat roofs at three levels. The works are expected to include: Replacement of defective windows and external doors. Upgrades to fire safety, including fire doors, fire detection, emergency lighting and fire stopping to service penetrations. Refurbishment of WC facilities, including accessibility improvements. Upgrades to heating, electrical and lighting installations, and removal of redundant services. External repairs, including localised repointing, brickwork repairs and perimeter walkway repairs. Internal repairs and redecoration, including ceilings, walls and floor finishes. The full scope is set out in the tender documents. Tenderers must price all items. The Council reserves the right to award all or only part of the scope, depending on tendered prices and available budget. The building contains suspected asbestos-containing materials. Tenderers must take account of the asbestos information in the Pre-Construction Information. The works are planned for the 2027 summer school holiday period. Parts of the building, including the nursery, may stay in use, so the contractor must plan and manage the works with this in mind. The contract will be let under JCT 2024 Intermediate Building Contract with Contractors Design. The contractor will be Principal Contractor under CDM 2015. Arcus Consulting LLP is Principal Designer and contract administrator.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27641",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKD",
+        "cpv": "45000000",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
         "demo": false
       },
       {
@@ -15564,6 +15687,130 @@
         "updatedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af"
       },
       {
+        "id": "fts-119397-2026",
+        "title": "PROJECT DELIVERY OF SUPPORT AND TRAINING FOR ASYLUM SEEKING AND REFUGEE DOCTORS AND DENTISTS IN WALES",
+        "authority": "Health Education and Improvement Wales",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "119397-2026",
+        "published": "2026-12-16",
+        "deadline": "2027-01-29",
+        "value": 410000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "Health Education and Improvement Wales (HEIW) have a requirement to provide proactive support to asylum seeker and refugee doctors and dentists to further extend their English language and general communication skills and go on to pass relevant English examinations that are required for professional registration with the General Medical Council (GMC) or General Dental Council (GDC).",
+        "tenderSummary": "Health Education and Improvement Wales (HEIW) have a requirement to provide proactive support to asylum seeker and refugee doctors and dentists to further extend their English language and general communication skills and go on to pass relevant English examinations that are required for professional registration with the General Medical Council (GMC) or General Dental Council (GDC).",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/119397-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKL",
+        "cpv": "80000000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [
+          "80000000"
+        ],
+        "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
+        "demo": false
+      },
+      {
+        "id": "fts-119301-2026",
+        "title": "HEIW WALES ASYLUM SEEKERS & REFUGEE DOCTORS (WARD)",
+        "authority": "Health Education and Improvement Wales",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "119301-2026",
+        "published": "2026-12-16",
+        "deadline": "2027-01-29",
+        "value": 410000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "Health Education and Improvement Wales (HEIW) have a requirement to provide proactive support to asylum seeker and refugee doctors and dentists to further extend their English language and general communication skills and go on to pass relevant English examinations that are required for professional registration with the General Medical Council (GMC) or General Dental Council (GDC).",
+        "tenderSummary": "Health Education and Improvement Wales (HEIW) have a requirement to provide proactive support to asylum seeker and refugee doctors and dentists to further extend their English language and general communication skills and go on to pass relevant English examinations that are required for professional registration with the General Medical Council (GMC) or General Dental Council (GDC).",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/119301-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKL",
+        "cpv": "80000000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [
+          "80000000"
+        ],
+        "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
+        "demo": false
+      },
+      {
+        "id": "fts-119220-2026",
+        "title": "Light Touch Flexible Framework Agreement for the provision of goods and services for Norfolk and Suffolk Music Hub NCCT43585",
+        "authority": "Norfolk County Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "119220-2026",
+        "published": "2026-12-16",
+        "deadline": "2027-01-29",
+        "value": 3912000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "Light Touch Flexible Framework Agreement for the provision of goods and services for Norfolk and Suffolk Music Hub NCCT43585. A Music Hub is a partnership coordinated by a Hub Lead Organisation (HLO) that is responsible for supporting, delivering and enabling high quality music education for children and young people within a local area. Norfolk County Council is the HLO for the Norfolk and Suffolk Music Hub and is responsible for reporting to Arts Council England. The Norfolk and Suffolk Music Hub is overseen by an Executive Board made up of partners, local and national stakeholders and is chaired by an Independent Chair. 3. Background The vision for all Music Hub partnerships is to enable children and young people to learn to sing, play an instrument and create music together, and to have the opportunity to progress their musical interests, including professionally. The three aims of the Norfolk and Suffolk Music Hub are to: • Support schools to deliver high-quality music education that supports children and young people’s interest in music to flourish. • Support all children and young people to engage with a range of musical opportunities in and out of school, regardless of circumstances, barriers and challenges faced by individuals. • Support young people to develop their musical interests further, including into employment, to support the Arts and Creative industry locally, regionally and nationally. The Norfolk and Suffolk Music Hub has a responsibility to ensure that children and young people have access to the best possible musical opportunities. Delivering opportunities to access an inclusive, enriching and extensive musical journey embeds lifelong skills and enjoyment to make a lasting impact in the lives of children and young people. NCC is committed to the Flourish Outcomes Framework[ which is available to view on the Norfolk County Council website] which focuses on ensuring that children and young people can thrive in various aspects of their lives. By aligning services and support with these outcomes, Norfolk aims to create an environment where every child and young person can flourish and reach their full potential. This framework will form a contractual partnership between Norfolk County Council, as the HLO of the Norfolk and Suffolk Music Hub, and Suppliers who can support the Local Authority and the Hub to meet their aims and responsibilities. This procurement is split into three Lots, bidders may bid for one or all Lots • Lot 1 Infrastructure is split into 5 sub-lots - Infrastructure includes the physical, technological and digital infrastructures required to deliver the services. • Lot 2 Professional and Delivery Services - To deliver the Music Hub we require services to support and partner with us to deliver the services directly to children and young people. This includes a range of creative organisations and music professionals who can offer a broad spectrum of musical opportunities. • Lot 3 Equipment and Resources Instrument purchase, repair and servicing is split into 3 sub-lots There is no guarantee of business for Suppliers appointed to the Framework. Contracts awarded under the framework may have a maximum total duration of 6 years. The Framework will continue throughout the term of the framework agreement. Whenever the framework agreement is reopened, the existing Framework will continue, and new providers will be permitted to join the Framework if awarded onto the Framework at the point of reopening.",
+        "tenderSummary": "Light Touch Flexible Framework Agreement for the provision of goods and services for Norfolk and Suffolk Music Hub NCCT43585. A Music Hub is a partnership coordinated by a Hub Lead Organisation (HLO) that is responsible for supporting, delivering and enabling high quality music education for children and young people within a local area. Norfolk County Council is the HLO for the Norfolk and Suffolk Music Hub and is responsible for reporting to Arts Council England. The Norfolk and Suffolk Music Hub is overseen by an Executive Board made up of partners, local and national stakeholders and is chaired by an Independent Chair. 3. Background The vision for all Music Hub partnerships is to enable children and young people to learn to sing, play an instrument and create music together, and to have the opportunity to progress their musical interests, including professionally. The three aims of the Norfolk and Suffolk Music Hub are to: • Support schools to deliver high-quality music education that supports children and young people’s interest in music to flourish. • Support all children and young people to engage with a range of musical opportunities in and out of school, regardless of circumstances, barriers and challenges faced by individuals. • Support young people to develop their musical interests further, including into employment, to support the Arts and Creative industry locally, regionally and nationally. The Norfolk and Suffolk Music Hub has a responsibility to ensure that children and young people have access to the best possible musical opportunities. Delivering opportunities to access an inclusive, enriching and extensive musical journey embeds lifelong skills and enjoyment to make a lasting impact in the lives of children and young people. NCC is committed to the Flourish Outcomes Framework[ which is available to view on the Norfolk County Council website] which focuses on ensuring that children and young people can thrive in various aspects of their lives. By aligning services and support with these outcomes, Norfolk aims to create an environment where every child and young person can flourish and reach their full potential. This framework will form a contractual partnership between Norfolk County Council, as the HLO of the Norfolk and Suffolk Music Hub, and Suppliers who can support the Local Authority and the Hub to meet their aims and responsibilities. This procurement is split into three Lots, bidders may bid for one or all Lots • Lot 1 Infrastructure is split into 5 sub-lots - Infrastructure includes the physical, technological and digital infrastructures required to deliver the services. • Lot 2 Professional and Delivery Services - To deliver the Music Hub we require services to support and partner with us to deliver the services directly to children and young people. This includes a range of creative organisations and music professionals who can offer a broad spectrum of musical opportunities. • Lot 3 Equipment and Resources Instrument purchase, repair and servicing is split into 3 sub-lots There is no guarantee of business for Suppliers appointed to the Framework. Contracts awarded under the framework may have a maximum total duration of 6 years. The Framework will continue throughout the term of the framework agreement. Whenever the framework agreement is reopened, the existing Framework will continue, and new providers will be permitted to join the Framework if awarded onto the Framework at the point of reopening.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://in-tendhost.co.uk/norfolkcc/aspx/Home",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKH1",
+        "cpv": "79710000, 79952000, 80500000, 37300000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000"
+        ],
+        "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
+        "demo": false
+      },
+      {
         "id": "fts-116788-2026",
         "title": "Primary Care Support Services: GP Patient Medical Records",
         "authority": "NHS England",
@@ -15683,7 +15930,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60"
       },
       {
         "id": "fts-115029-2026",
@@ -15849,6 +16097,45 @@
         "updatedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062"
       },
       {
+        "id": "fts-119306-2026",
+        "title": "Criminal Exploitation &amp; Disruption Hub",
+        "authority": "London Borough of Lambeth",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "119306-2026",
+        "published": "2026-12-16",
+        "deadline": "2027-02-05",
+        "value": 322000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "The service will provide targeted support to Lambeth residents aged 18-34 who are vulnerable to criminal exploitation, serious violence, repeat victimisation and related safeguarding concerns. The service will operate as a core component of Lambeth&apos;s wider Criminal Exploitation &amp; Disruption Hub model and support a coordinated multi-agency response to the growing challenge of exploitation affecting young adults.",
+        "tenderSummary": "The service will provide targeted support to Lambeth residents aged 18-34 who are vulnerable to criminal exploitation, serious violence, repeat victimisation and related safeguarding concerns. The service will operate as a core component of Lambeth&apos;s wider Criminal Exploitation &amp; Disruption Hub model and support a coordinated multi-agency response to the growing challenge of exploitation affecting young adults.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/119306-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "85312400, 75200000, 85300000",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
+        "demo": false
+      },
+      {
         "id": "fts-107124-2026",
         "title": "Maintenance and Replacement of Compressors and Driers across the London Underground Estate",
         "authority": "Transport for London",
@@ -15972,6 +16259,47 @@
         "updatedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74"
       },
       {
+        "id": "fts-119335-2026",
+        "title": "NEP Partner Framework",
+        "authority": "Northumbria Healthcare NHS Foundation Trust",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "119335-2026",
+        "published": "2026-12-16",
+        "deadline": "2027-02-15",
+        "value": 5000000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          14,
+          10,
+          6,
+          0
+        ],
+        "description": "The Authority intends to establish a Framework for the provision of advisory, consultancy, and optimisation services to support the ongoing development and effective use of NEP Cloud and related services. The focus is on helping NEP and its members gain maximum value from the platform through continuous improvement, informed decision-making, and alignment with evolving NHS priorities. Procurement Ref: C485970 / NH2283.",
+        "tenderSummary": "The Authority intends to establish a Framework for the provision of advisory, consultancy, and optimisation services to support the ongoing development and effective use of NEP Cloud and related services. The focus is on helping NEP and its members gain maximum value from the platform through continuous improvement, informed decision-making, and alignment with evolving NHS priorities. Procurement Ref: C485970 / NH2283.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/119335-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKC2, UKC21, UKC22",
+        "cpv": "72224000, 72212442, 80510000, 72212441, 48442000",
+        "matchedKeywords": [],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000",
+          "80510000"
+        ],
+        "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
+        "demo": false
+      },
+      {
         "id": "fts-117918-2026",
         "title": "Staffordshire County Council Workforce Mental Wellbeing Early Intervention Support",
         "authority": "Staffordshire County Council",
@@ -16089,6 +16417,45 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-11-23T20:11:41.256Z-2e89f789-cf91-4006-85b9-2ba6b93bcb19",
+        "demo": false
+      },
+      {
+        "id": "fts-119298-2026",
+        "title": "UK3 - Planned Procurement Notice",
+        "authority": "Submarine Delivery Agency",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "119298-2026",
+        "published": "2026-12-16",
+        "deadline": "2027-02-26",
+        "value": 1200000,
+        "currency": "GBP",
+        "stage": "Pipeline",
+        "scores": [
+          8,
+          18,
+          10,
+          10,
+          0
+        ],
+        "description": "Requirement HMNB Devonport requires independent cyber security and resilience assurance to understand risks to critical services, prioritise improvements and support implementation of its Cyber Security Resilience Strategy. The service will give the Authority and system owners evidence to make risk, continuity, and investment decisions. Proposal - A 36-month contract from April 2027 to March 2030 (possible with option year subject to approval). Cyber Security Resilience Strategy Workstreams – 1. Strategic Base Resilience 2. Governance, Leadership and Risk 3. Operational Technology and Critical Infrastructure 4. Digital and Information Resilience 5. Supply Chain Assurance and Resilience 6. Digital Transformation and Emerging Technology 7. Workforce, Culture and Awareness 8. Fight Through Resilience Scope and Outcomes - A. Ongoing system discovery and dependency mapping. Establish and maintain an agreed asset and service baseline. Record ownership, critical dependencies, and information gaps. Outputs: validated asset register, dependency maps, and monthly/quarterly updates. B. Vulnerability assessment and technical security assurance. Review agreed IT and operational technology (OT) systems and assess control weaknesses in their operational context. Outputs: assessment reports, a prioritised treatment register, prompt notification of critical and high-severity findings, and reassessment where commissioned. C. Cyber strategy, governance, and risk support. Assess maturity against the eight outcomes of the Cyber Security Resilience Strategy and maintain a prioritised implementation roadmap. Outputs: maturity baseline, roadmap, monthly dashboards, and quarterly governance reports. Including assistance with Secure by Design reviews and workforce awareness support. D. Operational cyber resilience assurance. Identify critical services, assess continuity and recovery arrangements, and facilitate non-disruptive exercises. Outputs: critical service register, assessment and exercise reports, and a prioritised improvement plan.",
+        "tenderSummary": "Requirement HMNB Devonport requires independent cyber security and resilience assurance to understand risks to critical services, prioritise improvements and support implementation of its Cyber Security Resilience Strategy. The service will give the Authority and system owners evidence to make risk, continuity, and investment decisions. Proposal - A 36-month contract from April 2027 to March 2030 (possible with option year subject to approval). Cyber Security Resilience Strategy Workstreams – 1. Strategic Base Resilience 2. Governance, Leadership and Risk 3. Operational Technology and Critical Infrastructure 4. Digital and Information Resilience 5. Supply Chain Assurance and Resilience 6. Digital Transformation and Emerging Technology 7. Workforce, Culture and Awareness 8. Fight Through Resilience Scope and Outcomes - A. Ongoing system discovery and dependency mapping. Establish and maintain an agreed asset and service baseline. Record ownership, critical dependencies, and information gaps. Outputs: validated asset register, dependency maps, and monthly/quarterly updates. B. Vulnerability assessment and technical security assurance. Review agreed IT and operational technology (OT) systems and assess control weaknesses in their operational context. Outputs: assessment reports, a prioritised treatment register, prompt notification of critical and high-severity findings, and reassessment where commissioned. C. Cyber strategy, governance, and risk support. Assess maturity against the eight outcomes of the Cyber Security Resilience Strategy and maintain a prioritised implementation roadmap. Outputs: maturity baseline, roadmap, monthly dashboards, and quarterly governance reports. Including assistance with Secure by Design reviews and workforce awareness support. D. Operational cyber resilience assurance. Identify critical services, assess continuity and recovery arrangements, and facilitate non-disruptive exercises. Outputs: critical service register, assessment and exercise reports, and a prioritised improvement plan.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/119298-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "72000000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
         "demo": false
       },
       {
@@ -16251,42 +16618,42 @@
         "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
       }
     ],
-    "lastPartialUpdate": "2026-12-16T03:42:46.266Z"
+    "lastPartialUpdate": "2026-12-16T18:55:41.848Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af",
-    "attemptedAt": "2026-12-16T03:42:46.266Z",
+    "attemptId": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
+    "attemptedAt": "2026-12-16T18:55:41.848Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-12-16T03:42:46.266Z",
-    "retrievedCount": 14,
-    "totalCount": 401,
+    "lastSuccessfulUpdate": "2026-12-16T18:55:41.848Z",
+    "retrievedCount": 16,
+    "totalCount": 410,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-12-16T03:42:46.266Z",
-        "lastSuccessfulUpdate": "2026-12-16T03:42:46.266Z",
-        "lastAttemptAt": "2026-12-16T03:42:46.266Z",
+        "watermark": "2026-12-16T18:55:41.848Z",
+        "lastSuccessfulUpdate": "2026-12-16T18:55:41.848Z",
+        "lastAttemptAt": "2026-12-16T18:55:41.848Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-14T05:02:11.737Z",
-          "to": "2026-12-16T03:42:46.266Z"
+          "from": "2026-12-15T03:42:46.266Z",
+          "to": "2026-12-16T18:55:41.848Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-12-16T03:42:46.266Z",
-        "lastSuccessfulUpdate": "2026-12-16T03:42:46.266Z",
-        "lastAttemptAt": "2026-12-16T03:42:46.266Z",
+        "watermark": "2026-12-16T18:55:41.848Z",
+        "lastSuccessfulUpdate": "2026-12-16T18:55:41.848Z",
+        "lastAttemptAt": "2026-12-16T18:55:41.848Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-14T05:02:11.737Z",
-          "to": "2026-12-16T03:42:46.266Z"
+          "from": "2026-12-15T03:42:46.266Z",
+          "to": "2026-12-16T18:55:41.848Z"
         }
       }
     }
