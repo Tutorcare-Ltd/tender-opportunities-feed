@@ -2,46 +2,124 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-12-15T05:02:11.737Z",
-      "lastSuccessfulUpdate": "2026-12-15T05:02:11.737Z",
-      "lastAttemptAt": "2026-12-15T05:02:11.737Z",
+      "watermark": "2026-12-16T03:42:46.266Z",
+      "lastSuccessfulUpdate": "2026-12-16T03:42:46.266Z",
+      "lastAttemptAt": "2026-12-16T03:42:46.266Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-11T01:29:22.303Z",
-        "to": "2026-12-15T05:02:11.737Z"
+        "from": "2026-12-14T05:02:11.737Z",
+        "to": "2026-12-16T03:42:46.266Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-12-15T05:02:11.737Z",
-      "lastSuccessfulUpdate": "2026-12-15T05:02:11.737Z",
-      "lastAttemptAt": "2026-12-15T05:02:11.737Z",
+      "watermark": "2026-12-16T03:42:46.266Z",
+      "lastSuccessfulUpdate": "2026-12-16T03:42:46.266Z",
+      "lastAttemptAt": "2026-12-16T03:42:46.266Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-11T01:29:22.303Z",
-        "to": "2026-12-15T05:02:11.737Z"
+        "from": "2026-12-14T05:02:11.737Z",
+        "to": "2026-12-16T03:42:46.266Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
-    "lastSuccessfulUpdate": "2026-12-15T05:02:11.737Z",
+    "buildId": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af",
+    "lastSuccessfulUpdate": "2026-12-16T03:42:46.266Z",
     "interval": {
-      "from": "2026-12-11T01:29:22.303Z",
-      "to": "2026-12-15T05:02:11.737Z"
+      "from": "2026-12-14T05:02:11.737Z",
+      "to": "2026-12-16T03:42:46.266Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
-    "retrievedCount": 18,
-    "totalCount": 394,
+    "retrievedCount": 14,
+    "totalCount": 401,
     "sourceFailures": [],
     "records": [
+      {
+        "id": "cf-9a483553-4d17-4539-b415-0a221471f87e-924663",
+        "title": "Domestic Abuse Services",
+        "authority": "MERCELL UK LTD",
+        "category": "Learning & development",
+        "source": "Contracts Finder",
+        "noticeId": "9a483553-4d17-4539-b415-0a221471f87e-924663",
+        "published": "2026-12-15",
+        "deadline": "2022-10-14",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Recently closed",
+        "scores": [
+          8,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "The Council is looking to commission the domestic abuse service for the borough. The service will provide support to victims of current or historic domestic abuse in Barnsley and will provide support to all victims across the full spectrum of risk levels. The service will support individuals to; - Recover from current or historical situations of sexual and domestic violence - Build resilience from current or past experiences - Learn effective skills and techniques to overcome negative behaviour and reaffirm positive behaviour in others - Instil and expect this in all relationships and in their families The Contract will start on 01/04/2023 and end on 31/03/2028 with options to extend for 2 further periods of 12 months. Please note the estimated value is based on all extension being granted.",
+        "tenderSummary": "The Council is looking to commission the domestic abuse service for the borough. The service will provide support to victims of current or historic domestic abuse in Barnsley and will provide support to all victims across the full spectrum of risk levels. The service will support individuals to; - Recover from current or historical situations of sexual and domestic violence - Build resilience from current or past experiences - Learn effective skills and techniques to overcome negative behaviour and reaffirm positive behaviour in others - Instil and expect this in all relationships and in their families The Contract will start on 01/04/2023 and end on 31/03/2028 with options to extend for 2 further periods of 12 months. Please note the estimated value is based on all extension being granted.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "2023-03-31 to 2030-03-31",
+        "url": "https://www.contractsfinder.service.gov.uk/Notice/9a483553-4d17-4539-b415-0a221471f87e",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "Yorkshire and the Humber",
+        "cpv": "85000000, 85310000, 85311000, 98341000, 98514000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af",
+        "demo": false
+      },
+      {
+        "id": "cf-9a483553-4d17-4539-b415-0a221471f87e-924661",
+        "title": "Domestic Abuse Services",
+        "authority": "MERCELL UK LTD",
+        "category": "Learning & development",
+        "source": "Contracts Finder",
+        "noticeId": "9a483553-4d17-4539-b415-0a221471f87e-924661",
+        "published": "2026-12-15",
+        "deadline": "2022-10-14",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Recently closed",
+        "scores": [
+          8,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "The Council is looking to commission the domestic abuse service for the borough. The service will provide support to victims of current or historic domestic abuse in Barnsley and will provide support to all victims across the full spectrum of risk levels. The service will support individuals to; - Recover from current or historical situations of sexual and domestic violence - Build resilience from current or past experiences - Learn effective skills and techniques to overcome negative behaviour and reaffirm positive behaviour in others - Instil and expect this in all relationships and in their families The Contract will start on 01/04/2023 and end on 31/03/2028 with options to extend for 2 further periods of 12 months. Please note the estimated value is based on all extension being granted.",
+        "tenderSummary": "The Council is looking to commission the domestic abuse service for the borough. The service will provide support to victims of current or historic domestic abuse in Barnsley and will provide support to all victims across the full spectrum of risk levels. The service will support individuals to; - Recover from current or historical situations of sexual and domestic violence - Build resilience from current or past experiences - Learn effective skills and techniques to overcome negative behaviour and reaffirm positive behaviour in others - Instil and expect this in all relationships and in their families The Contract will start on 01/04/2023 and end on 31/03/2028 with options to extend for 2 further periods of 12 months. Please note the estimated value is based on all extension being granted.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "2023-03-31 to 2030-03-31",
+        "url": "https://www.contractsfinder.service.gov.uk/Notice/9a483553-4d17-4539-b415-0a221471f87e",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "Yorkshire and the Humber",
+        "cpv": "85000000, 85310000, 85311000, 98341000, 98514000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af",
+        "demo": false
+      },
       {
         "id": "cf-39637e95-c93b-4c1d-aac3-8cb76915e3fe-924500",
         "title": "First Aid Equipment and Consumables 2023-2026",
@@ -79,7 +157,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af"
       },
       {
         "id": "cf-65d37d59-0e16-40da-8764-dd1730188075-922860",
@@ -10570,6 +10649,45 @@
         "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
       },
       {
+        "id": "fts-118727-2026",
+        "title": "T26/27-050 Proposed changing room at Seycon Park Playing Fields",
+        "authority": "Lisburn and Castlereagh City Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "118727-2026",
+        "published": "2026-12-15",
+        "deadline": "2026-12-18",
+        "value": 543108,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          10,
+          0
+        ],
+        "description": "Lisburn and Castlereagh City Council are seeking to identify a Contractor that will have the right skills and are considered capable of delivering the proposed Changing Rooms At Seycon Park Playing Fields . More details can be found in the tender documentation provided.",
+        "tenderSummary": "Lisburn and Castlereagh City Council are seeking to identify a Contractor that will have the right skills and are considered capable of delivering the proposed Changing Rooms At Seycon Park Playing Fields . More details can be found in the tender documentation provided.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/118727-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "45000000, 45200000, 45210000, 45212220",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af",
+        "demo": false
+      },
+      {
         "id": "fts-115324-2026",
         "title": "LGA Local Government Reorganisation (LGR) Aggregation & Disaggregation Lessons Learned Programme",
         "authority": "Improvement and Development Agency for Local Government (IDeA)",
@@ -12967,6 +13085,87 @@
         "updatedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74"
       },
       {
+        "id": "fts-118844-2026",
+        "title": "ESPH782: Rother Housing Maintenance and Repair",
+        "authority": "Rother District Council",
+        "category": "Fire safety",
+        "source": "FTS",
+        "noticeId": "118844-2026",
+        "published": "2026-12-15",
+        "deadline": "2027-01-08",
+        "value": 1000000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          10,
+          0
+        ],
+        "description": "Rother District Council is seeking to appoint a suitably experienced contractor to provide housing repair, maintenance, compliance and refurbishment works across its housing portfolio, including temporary accommodation and newly acquired properties. The contract will cover a range of responsive, planned and improvement works, including property refurbishment; kitchen and bathroom works; electrical, plumbing, heating and gas works; statutory servicing, inspection and certification; fire safety works; building fabric and roofing repairs; damp, mould and ventilation works; environmental and energy-efficiency improvements; accessibility adaptations; void works and clearance; and emergency attendance and making-safe works. Works will be instructed as required through individual works orders under a measured term arrangement. The nature, frequency and value of works will vary during the contract term and no minimum volume or value of work is guaranteed. The initial contract term will be 24 months, with the option for the Council to extend for up to a further two periods of 12 months.",
+        "tenderSummary": "Rother District Council is seeking to appoint a suitably experienced contractor to provide housing repair, maintenance, compliance and refurbishment works across its housing portfolio, including temporary accommodation and newly acquired properties. The contract will cover a range of responsive, planned and improvement works, including property refurbishment; kitchen and bathroom works; electrical, plumbing, heating and gas works; statutory servicing, inspection and certification; fire safety works; building fabric and roofing repairs; damp, mould and ventilation works; environmental and energy-efficiency improvements; accessibility adaptations; void works and clearance; and emergency attendance and making-safe works. Works will be instructed as required through individual works orders under a measured term arrangement. The nature, frequency and value of works will vary during the contract term and no minimum volume or value of work is guaranteed. The initial contract term will be 24 months, with the option for the Council to extend for up to a further two periods of 12 months.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/118844-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKJ22",
+        "cpv": "45260000, 45300000, 45310000, 45312100, 45320000, 45330000, 45331000, 45420000, 45430000, 45440000, 45453100, 50000000, 50531100, 50531200, 50700000, 71631000",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af",
+        "demo": false
+      },
+      {
+        "id": "fts-118675-2026",
+        "title": "Community Pharmacist Independent Prescribing Supervision and Workforce Development Service",
+        "authority": "NHS Bath and North East Somerset, Swindon and Wiltshire Integrated Care Board",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "118675-2026",
+        "published": "2026-12-15",
+        "deadline": "2027-01-08",
+        "value": 77000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "BSW Integrated Care Board is seeking quotations from suitably qualified organisations to deliver a Community Pharmacist Independent Prescribing Supervision and Workforce Development Service across Bath and North East Somerset, Swindon and Wiltshire. The service will support the expansion of independent prescribing capacity within community pharmacy through the coordination of Designated Prescribing Practitioner (DPP) supervision, access to independent prescribing training, workforce development and programme administration. The successful provider will be responsible for coordinating supervision arrangements, managing an equitable expression of interest process for training support, supporting workforce development initiatives, engaging with relevant stakeholders and reporting against agreed performance indicators. The total available budget is £77,000 including VAT for an initial 12-month contract. The contract will be awarded following a below-threshold Request for Quotation process, with submissions evaluated against published technical and quality criteria.",
+        "tenderSummary": "BSW Integrated Care Board is seeking quotations from suitably qualified organisations to deliver a Community Pharmacist Independent Prescribing Supervision and Workforce Development Service across Bath and North East Somerset, Swindon and Wiltshire. The service will support the expansion of independent prescribing capacity within community pharmacy through the coordination of Designated Prescribing Practitioner (DPP) supervision, access to independent prescribing training, workforce development and programme administration. The successful provider will be responsible for coordinating supervision arrangements, managing an equitable expression of interest process for training support, supporting workforce development initiatives, engaging with relevant stakeholders and reporting against agreed performance indicators. The total available budget is £77,000 including VAT for an initial 12-month contract. The contract will be awarded following a below-threshold Request for Quotation process, with submissions evaluated against published technical and quality criteria.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/118675-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKK12, UKK14, UKK15",
+        "cpv": "80521000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000"
+        ],
+        "addedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af",
+        "demo": false
+      },
+      {
         "id": "fts-102062-2026",
         "title": "Passive Fire Safety Remedial works",
         "authority": "Southern Housing",
@@ -13490,7 +13689,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af"
       },
       {
         "id": "fts-114153-2026",
@@ -14522,7 +14722,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af"
       },
       {
         "id": "fts-113391-2026",
@@ -14841,7 +15042,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af"
       },
       {
         "id": "fts-115711-2026",
@@ -14920,6 +15122,46 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
+        "demo": false,
+        "updatedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af"
+      },
+      {
+        "id": "fts-118810-2026",
+        "title": "Handforth Community Centre - Partial Refurbishment Works",
+        "authority": "Handforth Town Council",
+        "category": "Fire safety",
+        "source": "FTS",
+        "noticeId": "118810-2026",
+        "published": "2026-12-15",
+        "deadline": "2027-01-26",
+        "value": 250000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "Handforth Town Council is seeking tenders from suitably experienced contractors for roof replacement and refurbishment works at Handforth Youth Centre, Old Road, Handforth, Wilmslow, SK9 3AB. The building is a single-storey former youth centre. It is now used as offices, a community hall and an adjoining nursery. It has cavity and solid brick walls, including calcium silicate brickwork, and felt-covered flat roofs at three levels. Parts of the roof deck are woodwool slab. The works are expected to include: Replacement of the flat roof coverings and associated roof deck, including woodwool slab decking where present. Rainwater goods and rooflights will also be overhauled. Replacement of defective windows and external doors. Upgrades to fire safety, including fire doors, fire detection, emergency lighting and fire stopping to service penetrations. Refurbishment of WC facilities, including accessibility improvements. Upgrades to heating, electrical and lighting installations, and removal of redundant services. External repairs, including localised repointing, brickwork repairs and perimeter walkway repairs. Internal repairs and redecoration, including ceilings, walls and floor finishes. The full scope is set out in the tender documents. Tenderers must price all items. The Council reserves the right to award all or only part of the scope, depending on tendered prices and available budget. The building contains suspected asbestos-containing materials. Tenderers must take account of the asbestos information in the Pre-Construction Information. The works are planned for the 2027 summer school holiday period. Parts of the building, including the nursery, may stay in use, so the contractor must plan and manage the works with this in mind. The contract will be let under JCT 2024 Intermediate Building Contract with Contractors Design. The contractor will be Principal Contractor under CDM 2015. Arcus Consulting LLP is Principal Designer and contract administrator.",
+        "tenderSummary": "Handforth Town Council is seeking tenders from suitably experienced contractors for roof replacement and refurbishment works at Handforth Youth Centre, Old Road, Handforth, Wilmslow, SK9 3AB. The building is a single-storey former youth centre. It is now used as offices, a community hall and an adjoining nursery. It has cavity and solid brick walls, including calcium silicate brickwork, and felt-covered flat roofs at three levels. Parts of the roof deck are woodwool slab. The works are expected to include: Replacement of the flat roof coverings and associated roof deck, including woodwool slab decking where present. Rainwater goods and rooflights will also be overhauled. Replacement of defective windows and external doors. Upgrades to fire safety, including fire doors, fire detection, emergency lighting and fire stopping to service penetrations. Refurbishment of WC facilities, including accessibility improvements. Upgrades to heating, electrical and lighting installations, and removal of redundant services. External repairs, including localised repointing, brickwork repairs and perimeter walkway repairs. Internal repairs and redecoration, including ceilings, walls and floor finishes. The full scope is set out in the tender documents. Tenderers must price all items. The Council reserves the right to award all or only part of the scope, depending on tendered prices and available budget. The building contains suspected asbestos-containing materials. Tenderers must take account of the asbestos information in the Pre-Construction Information. The works are planned for the 2027 summer school holiday period. Parts of the building, including the nursery, may stay in use, so the contractor must plan and manage the works with this in mind. The contract will be let under JCT 2024 Intermediate Building Contract with Contractors Design. The contractor will be Principal Contractor under CDM 2015. Arcus Consulting LLP is Principal Designer and contract administrator.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27641",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKD",
+        "cpv": "45000000",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af",
         "demo": false
       },
       {
@@ -15318,7 +15560,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af"
       },
       {
         "id": "fts-116788-2026",
@@ -15400,6 +15643,46 @@
           "80500000"
         ],
         "addedBuild": "2026-12-07T21:50:37.371Z-1a0853c7-0ded-4b27-9e48-c8662a6de160",
+        "demo": false
+      },
+      {
+        "id": "fts-118596-2026",
+        "title": "Provision of Domestic Abuse Perpetrator Programme",
+        "authority": "The Police, Fire and Crime Commissioner for Northamptonshire",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "118596-2026",
+        "published": "2026-12-15",
+        "deadline": "2027-02-03",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Pipeline",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "The Police, Fire and Crime Commissioner for Northamptonshire is seeking to partner with a provider to deliver a Domestic Abuse Perpetrator Programme across Northamptonshire. The programme will aim to address and change abusive behaviours through evidence-based, trauma-informed approaches, including motivational interviewing, peer support, constructive challenge, victim awareness, and personal accountability. It will promote healthier behaviours and relationships, reduce reoffending, and improve victim safety. Content will cover domestic abuse and any related stalking, coercive control, accountability, emotional regulation, conflict management, communication skills, the impact on victims and children, and preventing further abuse. The provider will undertake risk and suitability assessments, considering individual risks, needs, vulnerabilities, and ability to engage, to determine eligibility and appropriate interventions. Risk assessment, monitoring, and safeguarding will be essential throughout the intervention, which will be supported by appropriate information sharing to manage emerging risks and prioritise the safety of victims and children.",
+        "tenderSummary": "The Police, Fire and Crime Commissioner for Northamptonshire is seeking to partner with a provider to deliver a Domestic Abuse Perpetrator Programme across Northamptonshire. The programme will aim to address and change abusive behaviours through evidence-based, trauma-informed approaches, including motivational interviewing, peer support, constructive challenge, victim awareness, and personal accountability. It will promote healthier behaviours and relationships, reduce reoffending, and improve victim safety. Content will cover domestic abuse and any related stalking, coercive control, accountability, emotional regulation, conflict management, communication skills, the impact on victims and children, and preventing further abuse. The provider will undertake risk and suitability assessments, considering individual risks, needs, vulnerabilities, and ability to engage, to determine eligibility and appropriate interventions. Risk assessment, monitoring, and safeguarding will be essential throughout the intervention, which will be supported by appropriate information sharing to manage emerging risks and prioritise the safety of victims and children.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/118596-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKF24, UKF25",
+        "cpv": "85300000, 85000000",
+        "matchedKeywords": [
+          "safeguarding",
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af",
         "demo": false
       },
       {
@@ -15726,7 +16009,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af"
       },
       {
         "id": "cf-47b813e5-efbb-46cf-bdc2-312d91f38479-922135",
@@ -15967,42 +16251,42 @@
         "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
       }
     ],
-    "lastPartialUpdate": "2026-12-15T05:02:11.737Z"
+    "lastPartialUpdate": "2026-12-16T03:42:46.266Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
-    "attemptedAt": "2026-12-15T05:02:11.737Z",
+    "attemptId": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af",
+    "attemptedAt": "2026-12-16T03:42:46.266Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-12-15T05:02:11.737Z",
-    "retrievedCount": 18,
-    "totalCount": 394,
+    "lastSuccessfulUpdate": "2026-12-16T03:42:46.266Z",
+    "retrievedCount": 14,
+    "totalCount": 401,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-12-15T05:02:11.737Z",
-        "lastSuccessfulUpdate": "2026-12-15T05:02:11.737Z",
-        "lastAttemptAt": "2026-12-15T05:02:11.737Z",
+        "watermark": "2026-12-16T03:42:46.266Z",
+        "lastSuccessfulUpdate": "2026-12-16T03:42:46.266Z",
+        "lastAttemptAt": "2026-12-16T03:42:46.266Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-11T01:29:22.303Z",
-          "to": "2026-12-15T05:02:11.737Z"
+          "from": "2026-12-14T05:02:11.737Z",
+          "to": "2026-12-16T03:42:46.266Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-12-15T05:02:11.737Z",
-        "lastSuccessfulUpdate": "2026-12-15T05:02:11.737Z",
-        "lastAttemptAt": "2026-12-15T05:02:11.737Z",
+        "watermark": "2026-12-16T03:42:46.266Z",
+        "lastSuccessfulUpdate": "2026-12-16T03:42:46.266Z",
+        "lastAttemptAt": "2026-12-16T03:42:46.266Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-11T01:29:22.303Z",
-          "to": "2026-12-15T05:02:11.737Z"
+          "from": "2026-12-14T05:02:11.737Z",
+          "to": "2026-12-16T03:42:46.266Z"
         }
       }
     }
