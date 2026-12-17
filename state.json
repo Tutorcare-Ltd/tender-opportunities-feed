@@ -2,44 +2,44 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-12-16T18:55:41.848Z",
-      "lastSuccessfulUpdate": "2026-12-16T18:55:41.848Z",
-      "lastAttemptAt": "2026-12-16T18:55:41.848Z",
+      "watermark": "2026-12-17T15:03:14.041Z",
+      "lastSuccessfulUpdate": "2026-12-17T15:03:14.041Z",
+      "lastAttemptAt": "2026-12-17T15:03:14.041Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-15T03:42:46.266Z",
-        "to": "2026-12-16T18:55:41.848Z"
+        "from": "2026-12-15T18:55:41.848Z",
+        "to": "2026-12-17T15:03:14.041Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-12-16T18:55:41.848Z",
-      "lastSuccessfulUpdate": "2026-12-16T18:55:41.848Z",
-      "lastAttemptAt": "2026-12-16T18:55:41.848Z",
+      "watermark": "2026-12-17T15:03:14.041Z",
+      "lastSuccessfulUpdate": "2026-12-17T15:03:14.041Z",
+      "lastAttemptAt": "2026-12-17T15:03:14.041Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-15T03:42:46.266Z",
-        "to": "2026-12-16T18:55:41.848Z"
+        "from": "2026-12-15T18:55:41.848Z",
+        "to": "2026-12-17T15:03:14.041Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
-    "lastSuccessfulUpdate": "2026-12-16T18:55:41.848Z",
+    "buildId": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f",
+    "lastSuccessfulUpdate": "2026-12-17T15:03:14.041Z",
     "interval": {
-      "from": "2026-12-15T03:42:46.266Z",
-      "to": "2026-12-16T18:55:41.848Z"
+      "from": "2026-12-15T18:55:41.848Z",
+      "to": "2026-12-17T15:03:14.041Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
-    "retrievedCount": 16,
-    "totalCount": 410,
+    "retrievedCount": 15,
+    "totalCount": 416,
     "sourceFailures": [],
     "records": [
       {
@@ -14767,7 +14767,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f"
       },
       {
         "id": "fts-113391-2026",
@@ -14848,6 +14849,45 @@
         "addedBuild": "2026-11-24T19:29:23.076Z-42711891-dbf5-4738-91ae-8a2691e6fd6f",
         "demo": false,
         "updatedBuild": "2026-11-25T18:38:34.337Z-cecffd8b-197e-4a1d-a500-476cff000d9c"
+      },
+      {
+        "id": "fts-119592-2026",
+        "title": "NHS Wales Staff Survey",
+        "authority": "Health Education and Improvement Wales",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "119592-2026",
+        "published": "2026-12-17",
+        "deadline": "2027-01-20",
+        "value": 170000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "Health Education and Improvement Wales (HEIW) is the statutory education and strategic workforce organisation for NHS Wales. As a Special Health Authority with an all-Wales remit, we work with partners across health, social care, education and government to strengthen the workforce that underpins care in NHS Wales. As the national body for workforce planning, education, training and leadership, we play a system-wide role in helping NHS Wales respond to current and future workforce needs. NHS Wales Shared Services Partnership (NWSSP), as hosted by Velindre University NHS Trust (VUNHST), are issuing this Notice on behalf of HEIW to advise the marketplace on an opportunity to support HEIW in providing the annual NHS Wales Staff Survey. The requirement is to provide a survey platform and associated operational administration for the 2027 NHS Wales Staff Survey, serving approximately 161,000 eligible colleagues across NHS Wales and the Primary Care contracted workforce. The service must support a large-scale, fully bilingual, accessible and inclusive survey delivered primarily online, with the specified paper-survey provision. It must include hosting, response collection, paper-survey logistics, participant support, daily response-rate reporting, free-text anonymisation, and secure data transfer to HEIW.",
+        "tenderSummary": "Health Education and Improvement Wales (HEIW) is the statutory education and strategic workforce organisation for NHS Wales. As a Special Health Authority with an all-Wales remit, we work with partners across health, social care, education and government to strengthen the workforce that underpins care in NHS Wales. As the national body for workforce planning, education, training and leadership, we play a system-wide role in helping NHS Wales respond to current and future workforce needs. NHS Wales Shared Services Partnership (NWSSP), as hosted by Velindre University NHS Trust (VUNHST), are issuing this Notice on behalf of HEIW to advise the marketplace on an opportunity to support HEIW in providing the annual NHS Wales Staff Survey. The requirement is to provide a survey platform and associated operational administration for the 2027 NHS Wales Staff Survey, serving approximately 161,000 eligible colleagues across NHS Wales and the Primary Care contracted workforce. The service must support a large-scale, fully bilingual, accessible and inclusive survey delivered primarily online, with the specified paper-survey provision. It must include hosting, response collection, paper-survey logistics, participant support, daily response-rate reporting, free-text anonymisation, and secure data transfer to HEIW.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/119592-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKL",
+        "cpv": "79311000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f",
+        "demo": false
       },
       {
         "id": "fts-117787-2026",
@@ -15006,7 +15046,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f"
       },
       {
         "id": "fts-117306-2026",
@@ -15285,7 +15326,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f"
       },
       {
         "id": "fts-104440-2026",
@@ -15725,7 +15767,8 @@
           "80000000"
         ],
         "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f"
       },
       {
         "id": "fts-119301-2026",
@@ -15766,7 +15809,8 @@
           "80000000"
         ],
         "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f"
       },
       {
         "id": "fts-119220-2026",
@@ -15808,6 +15852,85 @@
           "80500000"
         ],
         "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
+        "demo": false,
+        "updatedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f"
+      },
+      {
+        "id": "fts-119758-2026",
+        "title": "653F_27 Managed Services for Temporary Agency Resources (MSTAR5)",
+        "authority": "Leicestershire County Council, trading as ESPO",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "119758-2026",
+        "published": "2026-12-17",
+        "deadline": "2027-01-29",
+        "value": 4166666667,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "ESPO is a public sector-owned professional buying organisation that provides a comprehensive range of procurement services, including access to over 100 free-to-access framework solutions designed to support public sector organisations (see https://www.espo.org/procurement-frameworks). We are establishing a framework for service provision where one Managed Service Provider takes responsibility for the provision of temporary agency workers and other recruitment services on behalf of the Customer, as an alternative to the Customer managing a list of individual Agencies. The framework also includes a requirement for standalone VMS technology, the provision of services for the management of Statement of Works (SOW), and alternative delivery models/services for managing the customers’ recruitment processes/workforce needs. The Framework is divided into 3 lots. NOTE: Suppliers are unable to access the tender documents until a Confidentiality Agreement has been completed (which is aimed at protecting the confidential nature of information made available throughout the procurement procedure). To access the documents (please proceed to step (e) if an expression of interest has already been completed): (a) Go to https://www.eastmidstenders.org/ (b) Register (if not already registered on ProContract e.g., via https://procontract.due-north.com/Register); (c) Search for tender opportunity 653F_27 (via \"View Opportunities\" from the EastMidsTenders Portal, or alternatively via searching on https://procontract.due-north.com/Opportunities/Index); (d) Express an interest; (e) Access the Messages on the eProcurement Portal (from the ProContract Activity summary screen), where you will find a Public message that captures the Confidentiality Agreement. Suppliers MUST respond to this with their completed Confidentiality Agreement before access to any of the tender documents will be granted. Please note that ESPO OFFICES WILL BE CLOSED FROM 24 DECEMBER 2026 TO 3 JANUARY 2027 INCLUSIVE. Any Confidentiality Agreements (CA) returned to ESPO after 4PM on 23 DECEMBER 2026 will be processed when our offices reopen on MONDAY, 4 JANUARY 2027. Suppliers are strongly advised to submit their completed CA prior to 4PM on 23 DECEMBER 2026 to ensure uninterrupted access to the documents ahead of the 8 JANUARY 2027 clarification deadline. Once access has been granted by ESPO, you will be able to download the tender documents (includes further details on each of the lots) - the closing date for submission of Tenders is 12:00 (12 noon / 12pm) on 29 January 2027. Any questions or clarifications relating to this tender opportunity should be submitted to ESPO as a message on the eProcurement Portal, once an Expression of interest has been completed.",
+        "tenderSummary": "ESPO is a public sector-owned professional buying organisation that provides a comprehensive range of procurement services, including access to over 100 free-to-access framework solutions designed to support public sector organisations (see https://www.espo.org/procurement-frameworks). We are establishing a framework for service provision where one Managed Service Provider takes responsibility for the provision of temporary agency workers and other recruitment services on behalf of the Customer, as an alternative to the Customer managing a list of individual Agencies. The framework also includes a requirement for standalone VMS technology, the provision of services for the management of Statement of Works (SOW), and alternative delivery models/services for managing the customers’ recruitment processes/workforce needs. The Framework is divided into 3 lots. NOTE: Suppliers are unable to access the tender documents until a Confidentiality Agreement has been completed (which is aimed at protecting the confidential nature of information made available throughout the procurement procedure). To access the documents (please proceed to step (e) if an expression of interest has already been completed): (a) Go to https://www.eastmidstenders.org/ (b) Register (if not already registered on ProContract e.g., via https://procontract.due-north.com/Register); (c) Search for tender opportunity 653F_27 (via \"View Opportunities\" from the EastMidsTenders Portal, or alternatively via searching on https://procontract.due-north.com/Opportunities/Index); (d) Express an interest; (e) Access the Messages on the eProcurement Portal (from the ProContract Activity summary screen), where you will find a Public message that captures the Confidentiality Agreement. Suppliers MUST respond to this with their completed Confidentiality Agreement before access to any of the tender documents will be granted. Please note that ESPO OFFICES WILL BE CLOSED FROM 24 DECEMBER 2026 TO 3 JANUARY 2027 INCLUSIVE. Any Confidentiality Agreements (CA) returned to ESPO after 4PM on 23 DECEMBER 2026 will be processed when our offices reopen on MONDAY, 4 JANUARY 2027. Suppliers are strongly advised to submit their completed CA prior to 4PM on 23 DECEMBER 2026 to ensure uninterrupted access to the documents ahead of the 8 JANUARY 2027 clarification deadline. Once access has been granted by ESPO, you will be able to download the tender documents (includes further details on each of the lots) - the closing date for submission of Tenders is 12:00 (12 noon / 12pm) on 29 January 2027. Any questions or clarifications relating to this tender opportunity should be submitted to ESPO as a message on the eProcurement Portal, once an Expression of interest has been completed.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.eastmidstenders.org/",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "79600000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f",
+        "demo": false
+      },
+      {
+        "id": "fts-119653-2026",
+        "title": "Condition Report Reappraisal and RIBA Stage 3-6 Professional Services for the 'Lead, Levels and Lives: the story of Greenside Mine' National Lottery Heritage Fund (NLHF) Project",
+        "authority": "Lake District National Park Authority",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "119653-2026",
+        "published": "2026-12-17",
+        "deadline": "2027-01-29",
+        "value": 70000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "You are invited to submit a proposal for the undertaking of a Condition Report Reappraisal (RIBA 0-2) and RIBA Stage 3-6 Professional Services at Greenside Lead Mine which is being funded by the National Lottery Heritage Fund (NLHF). This invitation is issued under the provisions of the LDNPA's Contract Standing Orders for the provision of consultancy services. The date of the contract for the first phase, including Condition Report Reappraisal and RIBA phases 3-4 is from 1st April 2027 to 1st February 2028. The 2nd phase of RIBA stages 5-6 will depend on NLHF delivery phase funding. Greenside Lead Mine is a remarkable Scheduled Monument, spread across 54 hectares, where the dramatic remains of more than 300 years of mining history still shape the landscape. It is an extraordinary, unique, industrial site, rich in archaeology and history and known for its unparalleled innovation and human stories. Increasingly threatened by decay and dereliction, it is currently on the Heritage at Risk register. The site, situated on Glenridding Common, is owned by the Lake District National Park Authority. In 2022 a Conservation Management Plan (CMP) was written for the site (see Annex C). As part of the CMP, a review of a 2015 Condition Survey was undertaken, and that report is in Appendix 10 of Part 2 of the CMP. Discrete areas of the site were identified for conservation work, which would enable it to be removed from the Heritage at Risk register, these are listed in the CMP Action Plan. As the Condition Report is over 5 years old, we require a reappraisal of condition to be undertaken; detailed proposals for repair to be identified and a tender process for the conservation works to take place (RIBA stages 0-4). We would also like the consultant to quote for phase 2 and delivering RIBA stages 5 and 6. The \"Lead, Levels and Lives: the story of Greenside Mine\" NLHF project has been developed to conserve the site and take it off the Heritage at Risk register, but it will also provide opportunities for engagement, interpretation, education, training and volunteer involvement. As part of our learning and education offer, we would like to teach young people about the wide range of skills and careers involved in delivering heritage conservation and engagement and help them explore career pathways into the environmental and heritage sectors. By engaging experts to work on the wider project who are willing to commit to delivering careers sessions in school and on site as part of their contract, we will enable students to learn first-hand about the roles, entry and training pathways that exist in the historic environment and heritage conservation sector. This part of the project would take place in the 2nd phase of delivery, during RIBA stages 5 - 6 and entail a 2-day commitment from the consultant. The tender is for a Conservation Architect to build a team that can undertake: • Condition Report Reappraisal (RIBA stages 0-2); • RIBA stages 3 - 4; • RIBA stages 5 - 6; • Deliver a career session for young people.",
+        "tenderSummary": "You are invited to submit a proposal for the undertaking of a Condition Report Reappraisal (RIBA 0-2) and RIBA Stage 3-6 Professional Services at Greenside Lead Mine which is being funded by the National Lottery Heritage Fund (NLHF). This invitation is issued under the provisions of the LDNPA's Contract Standing Orders for the provision of consultancy services. The date of the contract for the first phase, including Condition Report Reappraisal and RIBA phases 3-4 is from 1st April 2027 to 1st February 2028. The 2nd phase of RIBA stages 5-6 will depend on NLHF delivery phase funding. Greenside Lead Mine is a remarkable Scheduled Monument, spread across 54 hectares, where the dramatic remains of more than 300 years of mining history still shape the landscape. It is an extraordinary, unique, industrial site, rich in archaeology and history and known for its unparalleled innovation and human stories. Increasingly threatened by decay and dereliction, it is currently on the Heritage at Risk register. The site, situated on Glenridding Common, is owned by the Lake District National Park Authority. In 2022 a Conservation Management Plan (CMP) was written for the site (see Annex C). As part of the CMP, a review of a 2015 Condition Survey was undertaken, and that report is in Appendix 10 of Part 2 of the CMP. Discrete areas of the site were identified for conservation work, which would enable it to be removed from the Heritage at Risk register, these are listed in the CMP Action Plan. As the Condition Report is over 5 years old, we require a reappraisal of condition to be undertaken; detailed proposals for repair to be identified and a tender process for the conservation works to take place (RIBA stages 0-4). We would also like the consultant to quote for phase 2 and delivering RIBA stages 5 and 6. The \"Lead, Levels and Lives: the story of Greenside Mine\" NLHF project has been developed to conserve the site and take it off the Heritage at Risk register, but it will also provide opportunities for engagement, interpretation, education, training and volunteer involvement. As part of our learning and education offer, we would like to teach young people about the wide range of skills and careers involved in delivering heritage conservation and engagement and help them explore career pathways into the environmental and heritage sectors. By engaging experts to work on the wider project who are willing to commit to delivering careers sessions in school and on site as part of their contract, we will enable students to learn first-hand about the roles, entry and training pathways that exist in the historic environment and heritage conservation sector. This part of the project would take place in the 2nd phase of delivery, during RIBA stages 5 - 6 and entail a 2-day commitment from the consultant. The tender is for a Conservation Architect to build a team that can undertake: • Condition Report Reappraisal (RIBA stages 0-2); • RIBA stages 3 - 4; • RIBA stages 5 - 6; • Deliver a career session for young people.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27822",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKD1",
+        "cpv": "71251000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f",
         "demo": false
       },
       {
@@ -16133,7 +16256,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f"
       },
       {
         "id": "fts-107124-2026",
@@ -16217,6 +16341,84 @@
         "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
       },
       {
+        "id": "fts-119859-2026",
+        "title": "Provision, Implementation and Support of a Human Resource & Payroll System and Associated Services",
+        "authority": "Northern Ireland Assembly Commission",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "119859-2026",
+        "published": "2026-12-17",
+        "deadline": "2027-02-12",
+        "value": 2518022,
+        "currency": "GBP",
+        "stage": "Pipeline",
+        "scores": [
+          8,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "Purpose of this Notice This Planned Procurement Notice relates to requirements that were the subject of a preliminary market engagement exercise undertaken by the Assembly Commission under Find a Tender Service reference 2026/S 000-080852. The engagement considered replacement solutions for HR, payroll and finance functions. Following engagement, the Assembly Commission intends to conduct separate procurements for HR & payroll and for finance solutions. This notice provides advance information to help potential suppliers assess the opportunity, identify any delivery partners and plan bid and demonstration resources. The Assembly Commission intends to rely on this notice as a qualifying planned procurement notice under section 15(3) of the Procurement Act 2023 to enable a reduced tendering period were permitted by section 54. This notice is not a call for competition; the tender notice and associated procurement documents will explain how to participate. Scope of Requirement The Assembly Commission intends to undertake two separate procurements for the provision, implementation and ongoing support of a modern human resources and payroll solution and a finance solution. The procurement forms part of the Assembly Commission's wider objective to modernise corporate systems and processes, improve user experience, strengthen organisational reporting and support data-driven decision making. Following completion of preliminary market engagement, the Assembly Commission intends to adopt a best-of-breed approach, procuring specialist solutions capable of operating within an integrated corporate services environment. The requirement is therefore not anticipated to comprise a single Enterprise Resource Planning (ERP) solution. Solutions should support an integrated user experience, effective data sharing, enhanced reporting and analytics, workflow automation, robust governance and security controls, and future scalability. The Assembly Commission is seeking solutions that support the delivery of: •Human resources, including workforce administration, employee and manager self-service, recruitment, onboarding, learning, performance management and workforce reporting. •Payroll, including payroll administration, statutory compliance, reporting and integration with workforce data. •Finance, including financial accounting, budgeting, accounts payable and receivable, procurement-to-pay processes and financial reporting. This planned procurement notice relates to the HR and payroll an solution requirement only. There will be a separate planned procurement notice for the finance solution requirement. The Assembly Commission is not currently seeking to procure a single combined HR, payroll and finance ERP solution through this notice. The two separate contracts are expected to include software provision, implementation and configuration services, data migration, integration, training and ongoing support and maintenance. Outline Requirement - HR & Payroll Solution The Assembly Commission intends to procure a modern HR, payroll and pensions solution and associated implementation and support services. This will be a separate procurement from the planned finance system procurement. The system should have the technical capability to integrate with other best of breed applications such as finance and procurement and in doing so support integrated reporting. The system must ensure data is exchanged securely. The anticipated HR solution scope includes the management of core personnel records and the end-to-end employee lifecycle. Solutions must support delivery of services such as - vacancy management, recruitment and onboarding, absence and leave management, learning and development, employee-relations case management, and employee and manager self-service. This is not an exhaustive list. The system should reduce duplicated data entry and manual processing and provide authorised users with timely, secure access to accurate information. Payroll functionality is expected to support multiple, independently controlled payrolls and pay groups, including payroll bureau arrangements for different employing bodies. It will need to accommodate individuals holding multiple or concurrent employment contracts, potentially with different employers, pay arrangements, pension schemes and leave entitlements. The anticipated scope includes configurable pay grades, allowances and deductions, statutory and occupational pay calculations, retrospective adjustments, payment outputs, HMRC submissions, reconciliations and payroll reporting. The requirement includes support for pension-related administration, employee and employer contributions, reporting and secure data exchange with relevant pension scheme administrators and providers. This is expected to cover Northern Ireland Civil Service pension arrangements, the Assembly Members' Pension Scheme and pension schemes applicable to Members' support staff and Party staff. Payroll processing numbers are estimated at 600 direct employees and 600 non-direct employees and payroll administrators are estimated at 30. The system will need to accommodate the Assembly Commission's parliamentary operating context, including relevant HR, payroll or pension records and processes for Assembly Commission staff, Assembly Members, Members' support staff, Party staff, Policing Board staff and pensioners, as applicable. Appropriate separation of records and access permissions will be required to reflect the different employing bodies and user groups. The system should provide secure, accessible self-service functionality, including access to payslips and P60s, permitted updates to personal information, leave requests and relevant approval workflows. Reporting capabilities should support operational management, workforce information, payroll and pension reporting, and Northern Ireland equality-monitoring requirements. Role-based access, confidentiality controls, audit trails, document management and records retention will be required throughout. Associated services are expected to include system configuration, data migration and validation, integration, testing, user training, transition and go-live support, and ongoing maintenance and support, including updates to reflect applicable legislative changes. Detailed scope, functional and technical requirements, implementation arrangements and service levels will be set out in the tender documentation. Estimated Value The Assembly Commission is currently finalising the business case for this project, but early estimates for the 8 year (5+1+1+1) contract which will cover licensing, implementation, support and maintenance and training is £2.5M exclusive of VAT. This early estimate is anticipated to cover implementation, support, maintenance and licensing for the HR and payroll solution. The Tender Notice will set out the final approved budget value.",
+        "tenderSummary": "Purpose of this Notice This Planned Procurement Notice relates to requirements that were the subject of a preliminary market engagement exercise undertaken by the Assembly Commission under Find a Tender Service reference 2026/S 000-080852. The engagement considered replacement solutions for HR, payroll and finance functions. Following engagement, the Assembly Commission intends to conduct separate procurements for HR & payroll and for finance solutions. This notice provides advance information to help potential suppliers assess the opportunity, identify any delivery partners and plan bid and demonstration resources. The Assembly Commission intends to rely on this notice as a qualifying planned procurement notice under section 15(3) of the Procurement Act 2023 to enable a reduced tendering period were permitted by section 54. This notice is not a call for competition; the tender notice and associated procurement documents will explain how to participate. Scope of Requirement The Assembly Commission intends to undertake two separate procurements for the provision, implementation and ongoing support of a modern human resources and payroll solution and a finance solution. The procurement forms part of the Assembly Commission's wider objective to modernise corporate systems and processes, improve user experience, strengthen organisational reporting and support data-driven decision making. Following completion of preliminary market engagement, the Assembly Commission intends to adopt a best-of-breed approach, procuring specialist solutions capable of operating within an integrated corporate services environment. The requirement is therefore not anticipated to comprise a single Enterprise Resource Planning (ERP) solution. Solutions should support an integrated user experience, effective data sharing, enhanced reporting and analytics, workflow automation, robust governance and security controls, and future scalability. The Assembly Commission is seeking solutions that support the delivery of: •Human resources, including workforce administration, employee and manager self-service, recruitment, onboarding, learning, performance management and workforce reporting. •Payroll, including payroll administration, statutory compliance, reporting and integration with workforce data. •Finance, including financial accounting, budgeting, accounts payable and receivable, procurement-to-pay processes and financial reporting. This planned procurement notice relates to the HR and payroll an solution requirement only. There will be a separate planned procurement notice for the finance solution requirement. The Assembly Commission is not currently seeking to procure a single combined HR, payroll and finance ERP solution through this notice. The two separate contracts are expected to include software provision, implementation and configuration services, data migration, integration, training and ongoing support and maintenance. Outline Requirement - HR & Payroll Solution The Assembly Commission intends to procure a modern HR, payroll and pensions solution and associated implementation and support services. This will be a separate procurement from the planned finance system procurement. The system should have the technical capability to integrate with other best of breed applications such as finance and procurement and in doing so support integrated reporting. The system must ensure data is exchanged securely. The anticipated HR solution scope includes the management of core personnel records and the end-to-end employee lifecycle. Solutions must support delivery of services such as - vacancy management, recruitment and onboarding, absence and leave management, learning and development, employee-relations case management, and employee and manager self-service. This is not an exhaustive list. The system should reduce duplicated data entry and manual processing and provide authorised users with timely, secure access to accurate information. Payroll functionality is expected to support multiple, independently controlled payrolls and pay groups, including payroll bureau arrangements for different employing bodies. It will need to accommodate individuals holding multiple or concurrent employment contracts, potentially with different employers, pay arrangements, pension schemes and leave entitlements. The anticipated scope includes configurable pay grades, allowances and deductions, statutory and occupational pay calculations, retrospective adjustments, payment outputs, HMRC submissions, reconciliations and payroll reporting. The requirement includes support for pension-related administration, employee and employer contributions, reporting and secure data exchange with relevant pension scheme administrators and providers. This is expected to cover Northern Ireland Civil Service pension arrangements, the Assembly Members' Pension Scheme and pension schemes applicable to Members' support staff and Party staff. Payroll processing numbers are estimated at 600 direct employees and 600 non-direct employees and payroll administrators are estimated at 30. The system will need to accommodate the Assembly Commission's parliamentary operating context, including relevant HR, payroll or pension records and processes for Assembly Commission staff, Assembly Members, Members' support staff, Party staff, Policing Board staff and pensioners, as applicable. Appropriate separation of records and access permissions will be required to reflect the different employing bodies and user groups. The system should provide secure, accessible self-service functionality, including access to payslips and P60s, permitted updates to personal information, leave requests and relevant approval workflows. Reporting capabilities should support operational management, workforce information, payroll and pension reporting, and Northern Ireland equality-monitoring requirements. Role-based access, confidentiality controls, audit trails, document management and records retention will be required throughout. Associated services are expected to include system configuration, data migration and validation, integration, testing, user training, transition and go-live support, and ongoing maintenance and support, including updates to reflect applicable legislative changes. Detailed scope, functional and technical requirements, implementation arrangements and service levels will be set out in the tender documentation. Estimated Value The Assembly Commission is currently finalising the business case for this project, but early estimates for the 8 year (5+1+1+1) contract which will cover licensing, implementation, support and maintenance and training is £2.5M exclusive of VAT. This early estimate is anticipated to cover implementation, support, maintenance and licensing for the HR and payroll solution. The Tender Notice will set out the final approved budget value.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27130",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKN06",
+        "cpv": "79631000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f",
+        "demo": false
+      },
+      {
+        "id": "fts-119716-2026",
+        "title": "Provision, Implementation and Support of a Financial Management System and Associated Services",
+        "authority": "Northern Ireland Assembly Commission",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "119716-2026",
+        "published": "2026-12-17",
+        "deadline": "2027-02-12",
+        "value": 1567669,
+        "currency": "GBP",
+        "stage": "Pipeline",
+        "scores": [
+          8,
+          18,
+          10,
+          10,
+          0
+        ],
+        "description": "Purpose of this Notice This Planned Procurement Notice relates to requirements that were the subject of a preliminary market engagement exercise undertaken by the Northern Ireland Assembly Commission (Assembly Commission) under Find a Tender Service reference 2026/S 000-080852. The engagement considered replacement solutions for HR, payroll and finance functions. Following engagement, the Assembly Commission intends to conduct separate procurements for HR & payroll and for finance solutions. This notice provides advance information to help potential suppliers assess the opportunity, identify any delivery partners and plan bid and demonstration resources. The Assembly Commission intends to rely on this notice as a qualifying planned procurement notice under section 15(3) of the Procurement Act 2023 to enable a reduced tendering period were permitted by section 54. This notice is not a call for competition; the tender notice and associated procurement documents will explain how to participate. Scope of Requirement The Assembly Commission intends to undertake two separate procurements for the provision, implementation and ongoing support of a modern human resources and payroll solution and a finance solution. The procurement forms part of the Assembly Commission's wider objective to modernise corporate systems and processes, improve user experience, strengthen organisational reporting and support data-driven decision making. Following completion of preliminary market engagement, the Assembly Commission intends to adopt a best-of-breed approach, procuring specialist solutions capable of operating within an integrated corporate services environment. The requirement is therefore not anticipated to comprise a single Enterprise Resource Planning (ERP) solution. Solutions should support an integrated user experience, effective data sharing, enhanced reporting and analytics, workflow automation, robust governance and security controls, and future scalability. The Assembly Commission is seeking solutions that support the delivery of: •Human Resources, including workforce administration, employee and manager self-service, recruitment, onboarding, learning, performance management and workforce reporting. •Payroll, including payroll administration, statutory compliance, reporting and integration with workforce data. •Finance, including financial accounting, budgeting, accounts payable and receivable, procurement-to-pay processes and financial reporting. This planned procurement notice relates to the finance solution requirement only. There is a separate planned procurement notice for the HR and payroll solution requirement. The Assembly Commission is not currently seeking to procure a single combined HR, payroll and finance ERP solution through this notice. The two separate contracts are expected to include software provision, implementation and configuration services, data migration, integration, training and ongoing support and maintenance. Outline Requirement - Finance Solution The Assembly Commission intends to procure a modern finance solution to support the delivery of its finance, accounting, budgeting, payment, reporting and financial control functions. This will be a separate procurement from the planned HR, payroll and pensions solution procurement. The system should have the technical capability to integrate with other best of breed applications such as finance and procurement and in doing so support integrated reporting. The system must ensure data is exchanged securely. The finance system is expected to support, as a minimum, core financial management and accounting functionality, including general ledger, chart of accounts, budgeting and forecasting, accounts payable, purchase-to-pay, accounts receivable, income management, banking, reconciliations, VAT, fixed assets, financial reporting and audit trails. The system should support robust financial governance, delegated authority controls, budgetary control, segregation of duties, workflow approvals, management information and statutory/accounting reporting requirements. The Assembly Commission is also likely to require functionality to support specific finance processes within a parliamentary context, including payments and claims relating to Assembly Members and political parties, supplier management, payment processing, expenditure reporting, commitments, accruals and financial analysis across relevant organisational, project, contract, Member, constituency and party dimensions. The solution will need to support secure access for authorised finance, procurement, budget-holder and other relevant users, with appropriate role-based permissions, auditability, reporting, document attachment, workflow, integration and data-retention capability. The Assembly Commission expects the solution to be capable of interfacing with relevant corporate systems and external services, including HR/payroll, banking, procurement/e-procurement, identity management, reporting tools and other systems where required. Associated services are expected to include system configuration, data migration and validation, integration, testing, user training, transition and go-live support, and ongoing maintenance and support, including updates to reflect applicable legislative changes. Detailed scope, functional and technical requirements, implementation arrangements and service levels will be set out in the tender documentation. At this stage, the Assembly Commission is seeking to provide advance notice to the market of the intended standalone finance solution procurement and to allow potential suppliers sufficient time to consider their capability, delivery model and interest in the opportunity. Estimated Value The Assembly Commission is currently finalising the business case for this project, but early estimates for the 8 year (5+1+1+1) contract which will cover licensing, implementation, support and maintenance and training is £1.56M exclusive of VAT. This early estimate is anticipated to cover implementation, support, maintenance and licensing for the finance solution.",
+        "tenderSummary": "Purpose of this Notice This Planned Procurement Notice relates to requirements that were the subject of a preliminary market engagement exercise undertaken by the Northern Ireland Assembly Commission (Assembly Commission) under Find a Tender Service reference 2026/S 000-080852. The engagement considered replacement solutions for HR, payroll and finance functions. Following engagement, the Assembly Commission intends to conduct separate procurements for HR & payroll and for finance solutions. This notice provides advance information to help potential suppliers assess the opportunity, identify any delivery partners and plan bid and demonstration resources. The Assembly Commission intends to rely on this notice as a qualifying planned procurement notice under section 15(3) of the Procurement Act 2023 to enable a reduced tendering period were permitted by section 54. This notice is not a call for competition; the tender notice and associated procurement documents will explain how to participate. Scope of Requirement The Assembly Commission intends to undertake two separate procurements for the provision, implementation and ongoing support of a modern human resources and payroll solution and a finance solution. The procurement forms part of the Assembly Commission's wider objective to modernise corporate systems and processes, improve user experience, strengthen organisational reporting and support data-driven decision making. Following completion of preliminary market engagement, the Assembly Commission intends to adopt a best-of-breed approach, procuring specialist solutions capable of operating within an integrated corporate services environment. The requirement is therefore not anticipated to comprise a single Enterprise Resource Planning (ERP) solution. Solutions should support an integrated user experience, effective data sharing, enhanced reporting and analytics, workflow automation, robust governance and security controls, and future scalability. The Assembly Commission is seeking solutions that support the delivery of: •Human Resources, including workforce administration, employee and manager self-service, recruitment, onboarding, learning, performance management and workforce reporting. •Payroll, including payroll administration, statutory compliance, reporting and integration with workforce data. •Finance, including financial accounting, budgeting, accounts payable and receivable, procurement-to-pay processes and financial reporting. This planned procurement notice relates to the finance solution requirement only. There is a separate planned procurement notice for the HR and payroll solution requirement. The Assembly Commission is not currently seeking to procure a single combined HR, payroll and finance ERP solution through this notice. The two separate contracts are expected to include software provision, implementation and configuration services, data migration, integration, training and ongoing support and maintenance. Outline Requirement - Finance Solution The Assembly Commission intends to procure a modern finance solution to support the delivery of its finance, accounting, budgeting, payment, reporting and financial control functions. This will be a separate procurement from the planned HR, payroll and pensions solution procurement. The system should have the technical capability to integrate with other best of breed applications such as finance and procurement and in doing so support integrated reporting. The system must ensure data is exchanged securely. The finance system is expected to support, as a minimum, core financial management and accounting functionality, including general ledger, chart of accounts, budgeting and forecasting, accounts payable, purchase-to-pay, accounts receivable, income management, banking, reconciliations, VAT, fixed assets, financial reporting and audit trails. The system should support robust financial governance, delegated authority controls, budgetary control, segregation of duties, workflow approvals, management information and statutory/accounting reporting requirements. The Assembly Commission is also likely to require functionality to support specific finance processes within a parliamentary context, including payments and claims relating to Assembly Members and political parties, supplier management, payment processing, expenditure reporting, commitments, accruals and financial analysis across relevant organisational, project, contract, Member, constituency and party dimensions. The solution will need to support secure access for authorised finance, procurement, budget-holder and other relevant users, with appropriate role-based permissions, auditability, reporting, document attachment, workflow, integration and data-retention capability. The Assembly Commission expects the solution to be capable of interfacing with relevant corporate systems and external services, including HR/payroll, banking, procurement/e-procurement, identity management, reporting tools and other systems where required. Associated services are expected to include system configuration, data migration and validation, integration, testing, user training, transition and go-live support, and ongoing maintenance and support, including updates to reflect applicable legislative changes. Detailed scope, functional and technical requirements, implementation arrangements and service levels will be set out in the tender documentation. At this stage, the Assembly Commission is seeking to provide advance notice to the market of the intended standalone finance solution procurement and to allow potential suppliers sufficient time to consider their capability, delivery model and interest in the opportunity. Estimated Value The Assembly Commission is currently finalising the business case for this project, but early estimates for the 8 year (5+1+1+1) contract which will cover licensing, implementation, support and maintenance and training is £1.56M exclusive of VAT. This early estimate is anticipated to cover implementation, support, maintenance and licensing for the finance solution.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27131",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKN06",
+        "cpv": "48442000, 72268000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f",
+        "demo": false
+      },
+      {
         "id": "fts-116387-2026",
         "title": "Procurement Of PMVA and Breakaway Training Services for NELFT & NLFT",
         "authority": "North East London NHS Foundation Trust",
@@ -16297,7 +16499,8 @@
           "80510000"
         ],
         "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f"
       },
       {
         "id": "fts-117918-2026",
@@ -16339,6 +16542,48 @@
         "addedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
         "demo": false,
         "updatedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af"
+      },
+      {
+        "id": "fts-119652-2026",
+        "title": "Planned Procurement Notice - MOD Deployed Veterinary Emergency Critical Care Training",
+        "authority": "Ministry of Defence",
+        "category": "First aid",
+        "source": "FTS",
+        "noticeId": "119652-2026",
+        "published": "2026-12-17",
+        "deadline": "2027-02-18",
+        "value": 195683,
+        "currency": "GBP",
+        "stage": "Pipeline",
+        "scores": [
+          14,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "The Ministry of Defence (MOD) has a requirement for the provision of bespoke Veterinary Emergency and Critical Care (ECC) training for military Veterinary Officers (VOs) and Veterinary Nurses (VNs). The training is intended to enhance the clinical knowledge, practical skills and operational readiness of veterinary personnel responsible for providing emergency and critical care to Military Working Dogs (MWDs) in deployed, austere and resource-constrained environments. The requirement will involve the design and delivery of a specialist training package aligned with the K9 Tactical Combat Casualty Care (K9TCCC) framework and contemporary veterinary clinical best practice. Training is expected to cover a range of emergency and critical care disciplines, including trauma management, resuscitation, emergency surgery, anaesthesia, prolonged field care and casualty evacuation. Delivery will incorporate a combination of theoretical instruction, practical exercises including work with cadavers as well as high-fidelity simulation to reflect operational conditions. The MOD anticipates a requirement for up to two training courses per annum, with each course comprising approximately 5–10 working days of face-to-face training, supported by additional learning materials where appropriate. Training is expected to be delivered at MOD-approved locations within the UK. The Authority is seeking suitably qualified and experienced providers capable of delivering specialist veterinary training that meets the operational requirements of Defence. The course is intended to run in March and September of each year, with the first course required to be delivered in September 2027. Note about financial value: Although the value displayed in this notice is £195,683.00 ex VAT, this includes estimated costs for the 2 option years. There is no commitment from the Authorty to invoke the option years. The cost requested and evaluated as part of the tender will be for the core 3 years of the contract which is a budget of £115,683.00 ex VAT.",
+        "tenderSummary": "The Ministry of Defence (MOD) has a requirement for the provision of bespoke Veterinary Emergency and Critical Care (ECC) training for military Veterinary Officers (VOs) and Veterinary Nurses (VNs). The training is intended to enhance the clinical knowledge, practical skills and operational readiness of veterinary personnel responsible for providing emergency and critical care to Military Working Dogs (MWDs) in deployed, austere and resource-constrained environments. The requirement will involve the design and delivery of a specialist training package aligned with the K9 Tactical Combat Casualty Care (K9TCCC) framework and contemporary veterinary clinical best practice. Training is expected to cover a range of emergency and critical care disciplines, including trauma management, resuscitation, emergency surgery, anaesthesia, prolonged field care and casualty evacuation. Delivery will incorporate a combination of theoretical instruction, practical exercises including work with cadavers as well as high-fidelity simulation to reflect operational conditions. The MOD anticipates a requirement for up to two training courses per annum, with each course comprising approximately 5–10 working days of face-to-face training, supported by additional learning materials where appropriate. Training is expected to be delivered at MOD-approved locations within the UK. The Authority is seeking suitably qualified and experienced providers capable of delivering specialist veterinary training that meets the operational requirements of Defence. The course is intended to run in March and September of each year, with the first course required to be delivered in September 2027. Note about financial value: Although the value displayed in this notice is £195,683.00 ex VAT, this includes estimated costs for the 2 option years. There is no commitment from the Authorty to invoke the option years. The cost requested and evaluated as part of the tender will be for the core 3 years of the contract which is a budget of £115,683.00 ex VAT.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/119652-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "80320000",
+        "matchedKeywords": [
+          "resuscitation",
+          "skills"
+        ],
+        "matchedCpvCodes": [
+          "80000000"
+        ],
+        "addedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f",
+        "demo": false
       },
       {
         "id": "cf-47b813e5-efbb-46cf-bdc2-312d91f38479-922135",
@@ -16456,7 +16701,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f"
       },
       {
         "id": "fts-116162-2026",
@@ -16618,42 +16864,42 @@
         "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
       }
     ],
-    "lastPartialUpdate": "2026-12-16T18:55:41.848Z"
+    "lastPartialUpdate": "2026-12-17T15:03:14.041Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
-    "attemptedAt": "2026-12-16T18:55:41.848Z",
+    "attemptId": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f",
+    "attemptedAt": "2026-12-17T15:03:14.041Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-12-16T18:55:41.848Z",
-    "retrievedCount": 16,
-    "totalCount": 410,
+    "lastSuccessfulUpdate": "2026-12-17T15:03:14.041Z",
+    "retrievedCount": 15,
+    "totalCount": 416,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-12-16T18:55:41.848Z",
-        "lastSuccessfulUpdate": "2026-12-16T18:55:41.848Z",
-        "lastAttemptAt": "2026-12-16T18:55:41.848Z",
+        "watermark": "2026-12-17T15:03:14.041Z",
+        "lastSuccessfulUpdate": "2026-12-17T15:03:14.041Z",
+        "lastAttemptAt": "2026-12-17T15:03:14.041Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-15T03:42:46.266Z",
-          "to": "2026-12-16T18:55:41.848Z"
+          "from": "2026-12-15T18:55:41.848Z",
+          "to": "2026-12-17T15:03:14.041Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-12-16T18:55:41.848Z",
-        "lastSuccessfulUpdate": "2026-12-16T18:55:41.848Z",
-        "lastAttemptAt": "2026-12-16T18:55:41.848Z",
+        "watermark": "2026-12-17T15:03:14.041Z",
+        "lastSuccessfulUpdate": "2026-12-17T15:03:14.041Z",
+        "lastAttemptAt": "2026-12-17T15:03:14.041Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-15T03:42:46.266Z",
-          "to": "2026-12-16T18:55:41.848Z"
+          "from": "2026-12-15T18:55:41.848Z",
+          "to": "2026-12-17T15:03:14.041Z"
         }
       }
     }
