@@ -2,44 +2,44 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-12-17T15:03:14.041Z",
-      "lastSuccessfulUpdate": "2026-12-17T15:03:14.041Z",
-      "lastAttemptAt": "2026-12-17T15:03:14.041Z",
+      "watermark": "2026-12-18T14:59:38.216Z",
+      "lastSuccessfulUpdate": "2026-12-18T14:59:38.216Z",
+      "lastAttemptAt": "2026-12-18T14:59:38.216Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-15T18:55:41.848Z",
-        "to": "2026-12-17T15:03:14.041Z"
+        "from": "2026-12-16T15:03:14.041Z",
+        "to": "2026-12-18T14:59:38.216Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-12-17T15:03:14.041Z",
-      "lastSuccessfulUpdate": "2026-12-17T15:03:14.041Z",
-      "lastAttemptAt": "2026-12-17T15:03:14.041Z",
+      "watermark": "2026-12-18T14:59:38.216Z",
+      "lastSuccessfulUpdate": "2026-12-18T14:59:38.216Z",
+      "lastAttemptAt": "2026-12-18T14:59:38.216Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-15T18:55:41.848Z",
-        "to": "2026-12-17T15:03:14.041Z"
+        "from": "2026-12-16T15:03:14.041Z",
+        "to": "2026-12-18T14:59:38.216Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f",
-    "lastSuccessfulUpdate": "2026-12-17T15:03:14.041Z",
+    "buildId": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
+    "lastSuccessfulUpdate": "2026-12-18T14:59:38.216Z",
     "interval": {
-      "from": "2026-12-15T18:55:41.848Z",
-      "to": "2026-12-17T15:03:14.041Z"
+      "from": "2026-12-16T15:03:14.041Z",
+      "to": "2026-12-18T14:59:38.216Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
-    "retrievedCount": 15,
-    "totalCount": 416,
+    "retrievedCount": 22,
+    "totalCount": 427,
     "sourceFailures": [],
     "records": [
       {
@@ -201,6 +201,45 @@
         "addedBuild": "2026-11-30T21:23:47.396Z-e2f9dbcc-ea29-44e9-8891-41b18bd846e8",
         "demo": false,
         "updatedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d"
+      },
+      {
+        "id": "cf-7b11a979-3111-4b6a-bc69-7ec3fd28434f-924983",
+        "title": "EA1027 QA Audit Services",
+        "authority": "Eastlight Community Homes",
+        "category": "Fire safety",
+        "source": "Contracts Finder",
+        "noticeId": "7b11a979-3111-4b6a-bc69-7ec3fd28434f-924983",
+        "published": "2026-12-17",
+        "deadline": "2026-06-08",
+        "value": 340000,
+        "currency": "GBP",
+        "stage": "Recently closed",
+        "scores": [
+          14,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "The contractor shall provide independent quality assurance services to support and oversee compliance across all statutory and regulatory safety areas. This includes monitoring performance, undertaking audits and inspections, validating contractor outputs, and providing expert advice to ensure compliance obligations are consistently met and evidenced. The scope of services will cover, as a minimum, asbestos, fire safety, electrical safety, gas safety, lifts, and legionella management. The contractor must demonstrate appropriate competence, accreditation, and sector experience for each discipline, and be able to provide clear reporting, risk-based recommendations, and continuous improvement support across all areas of compliance.",
+        "tenderSummary": "The contractor shall provide independent quality assurance services to support and oversee compliance across all statutory and regulatory safety areas. This includes monitoring performance, undertaking audits and inspections, validating contractor outputs, and providing expert advice to ensure compliance obligations are consistently met and evidenced. The scope of services will cover, as a minimum, asbestos, fire safety, electrical safety, gas safety, lifts, and legionella management. The contractor must demonstrate appropriate competence, accreditation, and sector experience for each discipline, and be able to provide clear reporting, risk-based recommendations, and continuous improvement support across all areas of compliance.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "2026-06-30 to 2029-06-30",
+        "url": "https://www.contractsfinder.service.gov.uk/Notice/7b11a979-3111-4b6a-bc69-7ec3fd28434f",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "East of England",
+        "cpv": "79212000",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
+        "demo": false
       },
       {
         "id": "cf-de882fa4-bbff-489c-9c3d-07b2e1a61469-923792",
@@ -14451,6 +14490,49 @@
         "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
       },
       {
+        "id": "fts-119985-2026",
+        "title": "LG Equality Impact Assessment (EIA) Train-the-Trainer Programme",
+        "authority": "Improvement and Development Agency for Local Government (IDeA)",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "119985-2026",
+        "published": "2026-12-17",
+        "deadline": "2027-01-15",
+        "value": 25000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "The aim of this commission is to develop a cohort of local government practitioners who can deliver practical EIA training within their own organisations and help embed high-quality EIA practice into decision-making, governance and organisational culture. The programme should build sustainable capability by equipping participants with the knowledge, skills, confidence and resources required to: Deliver EIA training and awareness sessions, Support colleagues undertaking EIAs, Improve the quality and consistency of EIA practice, Promote the use of EIAs as a tool for improving organisational decision-making and outcomes. The primary audience is expected to include: Human Resources professionals, Organisational Development professionals, Equality, Diversity and Inclusion practitioners, Policy professionals, Transformation and improvement professionals. Participants are expected to have a working knowledge of local government decision-making but may have differing levels of experience of undertaking or supporting Equality Impact Assessments. The programme is expected to support approximately 20-25 participants from local government organisations across England.",
+        "tenderSummary": "The aim of this commission is to develop a cohort of local government practitioners who can deliver practical EIA training within their own organisations and help embed high-quality EIA practice into decision-making, governance and organisational culture. The programme should build sustainable capability by equipping participants with the knowledge, skills, confidence and resources required to: Deliver EIA training and awareness sessions, Support colleagues undertaking EIAs, Improve the quality and consistency of EIA practice, Promote the use of EIAs as a tool for improving organisational decision-making and outcomes. The primary audience is expected to include: Human Resources professionals, Organisational Development professionals, Equality, Diversity and Inclusion practitioners, Policy professionals, Transformation and improvement professionals. Participants are expected to have a working knowledge of local government decision-making but may have differing levels of experience of undertaking or supporting Equality Impact Assessments. The programme is expected to support approximately 20-25 participants from local government organisations across England.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27877",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKK, UKJ, UKI, UKH, UKG, UKF, UKE, UKD, UKC",
+        "cpv": "98200000, 80570000, 80531000, 80520000",
+        "matchedKeywords": [
+          "organisational development",
+          "skills"
+        ],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000"
+        ],
+        "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
+        "demo": false
+      },
+      {
         "id": "fts-112553-2026",
         "title": "UKRI-6071 Underground Gas Network & Associated Services",
         "authority": "UK Research & Innovation (UKRI)",
@@ -14771,6 +14853,45 @@
         "updatedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f"
       },
       {
+        "id": "fts-120043-2026",
+        "title": "Working with enterprise architecture to shape change, improve performance and build resilience",
+        "authority": "Improvement and Development Agency for Local Government (IDeA)",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "120043-2026",
+        "published": "2026-12-17",
+        "deadline": "2027-01-18",
+        "value": 25000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "The Local Government Association (LGA) is seeking an experienced supplier to develop practical, accessible guidance for chief executives, chief officers and other local government leaders who are not architecture specialists. The guide should inspire them to work effectively with people who have enterprise architecture skills, using architecture to understand the organisation they have, shape the organisation they need and make better-informed change and investment decisions. It should demonstrate the value of architecture across transformation, consolidation, efficiency, expansion, reorganisation, modernisation, new service or operating models and organisational resilience. The commission should: • Explain what Enterprise Architecture, Data Architecture and Technical Architecture are in the context of overall Business Architecture. • Help chief executives, corporate directors, service directors and senior managers understand the organisational challenges architecture helps address. • Demonstrate the role architecture can play in transformation, service redesign, local government reorganisation, devolution, digital government, data sharing, technology modernisation and resilience improvement. • Explain how architecture functions should be sponsored, governed and commissioned within local authorities. • Help senior leaders understand what questions they should ask of architects and architecture teams, and what they should require in their response. • Describe the outcomes and organisational value that an effective architecture capability should deliver. • Produce practical guidance, real-world examples and recommendations suitable for a non-technical leadership audience.",
+        "tenderSummary": "The Local Government Association (LGA) is seeking an experienced supplier to develop practical, accessible guidance for chief executives, chief officers and other local government leaders who are not architecture specialists. The guide should inspire them to work effectively with people who have enterprise architecture skills, using architecture to understand the organisation they have, shape the organisation they need and make better-informed change and investment decisions. It should demonstrate the value of architecture across transformation, consolidation, efficiency, expansion, reorganisation, modernisation, new service or operating models and organisational resilience. The commission should: • Explain what Enterprise Architecture, Data Architecture and Technical Architecture are in the context of overall Business Architecture. • Help chief executives, corporate directors, service directors and senior managers understand the organisational challenges architecture helps address. • Demonstrate the role architecture can play in transformation, service redesign, local government reorganisation, devolution, digital government, data sharing, technology modernisation and resilience improvement. • Explain how architecture functions should be sponsored, governed and commissioned within local authorities. • Help senior leaders understand what questions they should ask of architects and architecture teams, and what they should require in their response. • Describe the outcomes and organisational value that an effective architecture capability should deliver. • Produce practical guidance, real-world examples and recommendations suitable for a non-technical leadership audience.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/120043-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "73000000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
+        "demo": false
+      },
+      {
         "id": "fts-113391-2026",
         "title": "Learning and Evaluation Partner for VRU's Tertiary Service and Safety Programme within Mayoral Youth Clubs",
         "authority": "Mayor's Office for Policing and Crime",
@@ -14809,6 +14930,45 @@
         "addedBuild": "2026-12-02T05:45:27.500Z-b814989c-932c-405b-a545-905eb0e1c97d",
         "demo": false,
         "updatedBuild": "2026-12-03T10:12:28.482Z-7321d8e9-e73d-4e37-b633-a5ea3dba5fd5"
+      },
+      {
+        "id": "fts-120343-2026",
+        "title": "Clinical Ambient Voice Technology Solution",
+        "authority": "Nottinghamshire Healthcare NHS Foundation Trust",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "120343-2026",
+        "published": "2026-12-18",
+        "deadline": "2027-01-19",
+        "value": 688000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          10,
+          0
+        ],
+        "description": "This tender notice is for the Provision of a Clinical Ambient Voice Technology Solution. Background and Context Clinical Documentation Challenge Clinical documentation is a fundamental component of safe and effective patient care; however, it represents a significant administrative burden for many clinicians across the Trust. The requirement to complete consultation notes, assessments, care plans, letters and other clinical records reduces the time available for direct patient care. Often this can result in documentation being completed outside standard working hours. This is clearly not a position for THE TRUST to sustain and represents a real danger to staff burnout. Current Situation The Trust staffing constraints and financial challenges can be summarised as a “sense of doing more with less”. Clinical documentation remains a persistent and growing burden across NHS services. Clinicians are required to produce contemporaneous notes, patient assessments, clinic letters, and correspondence within increasingly constrained timeframes and often across multiple systems. This administrative workload frequently extends beyond scheduled clinical sessions, contributing to significant volumes of after-hours (“pyjama time”) documentation. Despite ongoing digital investment, much documentation activity continues to rely on manual typing, dictation, or retrospective summarisation. These approaches are labour intensive, often subject to backlog, and increasingly misaligned with the pressures facing the clinical workforce. In several clinical specialties, documentation demand is rising at the same time as overall workforce capacity is constrained. Why is Change Required National policy and guidance increasingly support the use of assistive digital technologies to reduce administrative burden, provided that appropriate clinical safety, governance, and information assurance arrangements are in place. Clinical Ambient Voice Technology has matured to a point where it can be deployed in a controlled, clinically led manner rather than as an experimental innovation.",
+        "tenderSummary": "This tender notice is for the Provision of a Clinical Ambient Voice Technology Solution. Background and Context Clinical Documentation Challenge Clinical documentation is a fundamental component of safe and effective patient care; however, it represents a significant administrative burden for many clinicians across the Trust. The requirement to complete consultation notes, assessments, care plans, letters and other clinical records reduces the time available for direct patient care. Often this can result in documentation being completed outside standard working hours. This is clearly not a position for THE TRUST to sustain and represents a real danger to staff burnout. Current Situation The Trust staffing constraints and financial challenges can be summarised as a “sense of doing more with less”. Clinical documentation remains a persistent and growing burden across NHS services. Clinicians are required to produce contemporaneous notes, patient assessments, clinic letters, and correspondence within increasingly constrained timeframes and often across multiple systems. This administrative workload frequently extends beyond scheduled clinical sessions, contributing to significant volumes of after-hours (“pyjama time”) documentation. Despite ongoing digital investment, much documentation activity continues to rely on manual typing, dictation, or retrospective summarisation. These approaches are labour intensive, often subject to backlog, and increasingly misaligned with the pressures facing the clinical workforce. In several clinical specialties, documentation demand is rising at the same time as overall workforce capacity is constrained. Why is Change Required National policy and guidance increasingly support the use of assistive digital technologies to reduce administrative burden, provided that appropriate clinical safety, governance, and information assurance arrangements are in place. Clinical Ambient Voice Technology has matured to a point where it can be deployed in a controlled, clinically led manner rather than as an experimental innovation.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/120343-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "48517000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
+        "demo": false
       },
       {
         "id": "fts-111282-2026",
@@ -14887,7 +15047,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65"
       },
       {
         "id": "fts-117787-2026",
@@ -14928,6 +15089,45 @@
         "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
         "demo": false,
         "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
+      },
+      {
+        "id": "fts-120341-2026",
+        "title": "Support for Victims of Technology-Facilitated Violence Against Women and Girls (TFVAWG)",
+        "authority": "The Mayor's Office for Policing and Crime (MOPAC)",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "120341-2026",
+        "published": "2026-12-18",
+        "deadline": "2027-01-21",
+        "value": 8000000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "MOPAC is seeking to commission a pan-London service that strengthens the response to technology-facilitated violence against women and girls (TFVAWG). The service will be required to: - Provide specialist support to victims and survivors of TFVAWG where such support is not otherwise available, ensuring interventions are tailored to the differing risks and needs experienced across different life stages. - Build the capability of professionals, trusted adults and families to identify, prevent and respond effectively to TFVAWG through specialist advice, consultation, guidance, workforce development and practical resources. - Ensure that London's response to TFVAWG remains responsive to rapidly evolving technologies and emerging forms of abuse. - Generate evidence, insight and learning to support continuous improvement in policy, practice and service delivery, including evaluation and dissemination of best practice. The initial contract term is 3 years with a potential contract value of £6,000,000 plus a potential one year extension with a value of £2,000,000. This would total 4 years (2027-2031) at £8,000,000 ex VAT. To view to this opportunity, please click here: https://www.delta-esourcing.com/respond/JC9A5J3Q62",
+        "tenderSummary": "MOPAC is seeking to commission a pan-London service that strengthens the response to technology-facilitated violence against women and girls (TFVAWG). The service will be required to: - Provide specialist support to victims and survivors of TFVAWG where such support is not otherwise available, ensuring interventions are tailored to the differing risks and needs experienced across different life stages. - Build the capability of professionals, trusted adults and families to identify, prevent and respond effectively to TFVAWG through specialist advice, consultation, guidance, workforce development and practical resources. - Ensure that London's response to TFVAWG remains responsive to rapidly evolving technologies and emerging forms of abuse. - Generate evidence, insight and learning to support continuous improvement in policy, practice and service delivery, including evaluation and dissemination of best practice. The initial contract term is 3 years with a potential contract value of £6,000,000 plus a potential one year extension with a value of £2,000,000. This would total 4 years (2027-2031) at £8,000,000 ex VAT. To view to this opportunity, please click here: https://www.delta-esourcing.com/respond/JC9A5J3Q62",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/120341-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "85000000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
+        "demo": false
       },
       {
         "id": "fts-113095-2026",
@@ -15047,7 +15247,124 @@
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
         "demo": false,
-        "updatedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f"
+        "updatedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65"
+      },
+      {
+        "id": "fts-120315-2026",
+        "title": "C0185 Scotland Governance and Finance Capacity Building Support",
+        "authority": "The National Lottery Community Fund",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "120315-2026",
+        "published": "2026-12-18",
+        "deadline": "2027-01-22",
+        "value": 1250000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          10,
+          0
+        ],
+        "description": "The National Lottery Community Fund (the “Fund”) is seeking to appoint a delivery partner (or partnership) to design and deliver a Governance and Financial support contract for The Fund grant holders in Scotland. Through this investment, the Fund aims to advance its core missions: enabling communities to be healthier and more connected, supporting children and young people to thrive, and promoting environmentally sustainable communities. The contract will promote a culture of learning and continuous improvement across all Fund grant holders in Scotland, offering a structured but flexible programme of support that organisations can engage with at different stages of their journey. It will provide a planned set of activities alongside responsive, tailored support, enabling grant holders to access the level and type of governance and financial support most appropriate to their needs and circumstances. The contract forms part of the Fund’s wider ambition to be “more than a funder”, supporting grant holders not only through funding but through building their skills, confidence, and capacity, reducing risk and strengthening accountability.",
+        "tenderSummary": "The National Lottery Community Fund (the “Fund”) is seeking to appoint a delivery partner (or partnership) to design and deliver a Governance and Financial support contract for The Fund grant holders in Scotland. Through this investment, the Fund aims to advance its core missions: enabling communities to be healthier and more connected, supporting children and young people to thrive, and promoting environmentally sustainable communities. The contract will promote a culture of learning and continuous improvement across all Fund grant holders in Scotland, offering a structured but flexible programme of support that organisations can engage with at different stages of their journey. It will provide a planned set of activities alongside responsive, tailored support, enabling grant holders to access the level and type of governance and financial support most appropriate to their needs and circumstances. The contract forms part of the Fund’s wider ambition to be “more than a funder”, supporting grant holders not only through funding but through building their skills, confidence, and capacity, reducing risk and strengthening accountability.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/120315-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKM",
+        "cpv": "73210000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
+        "demo": false
+      },
+      {
+        "id": "fts-120309-2026",
+        "title": "C0186 Scotland Evaluation & Impact Capacity Building Support",
+        "authority": "The National Lottery Community Fund",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "120309-2026",
+        "published": "2026-12-18",
+        "deadline": "2027-01-22",
+        "value": 1150000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          10,
+          0
+        ],
+        "description": "The National Lottery Community Fund (the “Fund”) is seeking to appoint a delivery partner (or partnership) to design and deliver an Evaluation and Impact (E&I) support contract for The Fund grant holders in Scotland. Through this investment, the Fund aims to advance its core missions: enabling communities to be healthier and more connected, supporting children and young people to thrive, and promoting environmentally sustainable communities. The contract will promote a culture of learning and continuous improvement across all Fund grant holders in Scotland, offering a structured but flexible programme of support that organisations can engage with at different stages of their journey. It will provide a planned set of activities alongside responsive, tailored support, enabling grant holders to access the level and type of evaluation support most appropriate to their needs and circumstances. The contract forms part of the Fund’s wider ambition to be “more than a funder”, supporting grant holders not only through funding but through building their skills, confidence, and ability to demonstrate and use evidence of impact.",
+        "tenderSummary": "The National Lottery Community Fund (the “Fund”) is seeking to appoint a delivery partner (or partnership) to design and deliver an Evaluation and Impact (E&I) support contract for The Fund grant holders in Scotland. Through this investment, the Fund aims to advance its core missions: enabling communities to be healthier and more connected, supporting children and young people to thrive, and promoting environmentally sustainable communities. The contract will promote a culture of learning and continuous improvement across all Fund grant holders in Scotland, offering a structured but flexible programme of support that organisations can engage with at different stages of their journey. It will provide a planned set of activities alongside responsive, tailored support, enabling grant holders to access the level and type of evaluation support most appropriate to their needs and circumstances. The contract forms part of the Fund’s wider ambition to be “more than a funder”, supporting grant holders not only through funding but through building their skills, confidence, and ability to demonstrate and use evidence of impact.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/120309-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKM",
+        "cpv": "73200000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
+        "demo": false
+      },
+      {
+        "id": "fts-120024-2026",
+        "title": "Multi-Disciplinary and Professional Expertise, Skills and Capacity Support for the Council's Energy Island Programme",
+        "authority": "Isle of Anglesey County Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "120024-2026",
+        "published": "2026-12-17",
+        "deadline": "2027-01-22",
+        "value": 500000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "Consultancy support for the Council's Energy Island Programme, for work in relation to a new nuclear development at Wylfa. Please see tender documents for more information.",
+        "tenderSummary": "Consultancy support for the Council's Energy Island Programme, for work in relation to a new nuclear development at Wylfa. Please see tender documents for more information.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=388235",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKL11",
+        "cpv": "73000000, 90712000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
+        "demo": false
       },
       {
         "id": "fts-117306-2026",
@@ -15327,7 +15644,85 @@
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
         "demo": false,
-        "updatedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f"
+        "updatedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65"
+      },
+      {
+        "id": "fts-120382-2026",
+        "title": "16+ Supported Accommodation Light Touch Open Framework and Block Contract",
+        "authority": "Plymouth City Council",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "120382-2026",
+        "published": "2026-12-18",
+        "deadline": "2027-01-26",
+        "value": 56874710.91,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "Plymouth City Council ('The Authority') would like to invite you to provide a tender for 16+ Supported Accommodation. The tender will be structured into three distinct Lots: • Lot 1: Block-purchased provision within Plymouth. This will consist of properties commissioned in their entirety, rather than individual placements. This approach enables greater control over quality, cost, and safeguarding arrangements. An initial block arrangement of approximately 17 to 20 beds, that will need to be sourced from the tenderer bidding for the supported accommodation block contract, on a whole-property basis rather than through individual bed spaces, providing a stable core of local accommodation and support capacity. • Lot 2: Light Touch Open Framework Agreement: provision within Plymouth and within a 20-mile radius. • Lot 3: Light Touch Open Framework Agreement: provision outside of a 20-mile radius. The anticipated duration of the contract is for five-year's contract, with the option to extend for a further three years (5+1+1+1). 2nd August 2027 to August 1st 2032, with 2 additional 1-year increments, with an end date subject to extension(s) if 1st August 2035. Lot 2 & Lot 3 - The Commissioner may periodically re-open the Light Touch Open Framework during its term to admit additional Providers. Whilst admission rounds are anticipated approximately every two to three years, the Commissioner reserves the right to undertake an admission round at any time where this is necessary to support market sufficiency, service continuity, quality improvement, market development, innovation, or changing service needs. The Commissioner is under no obligation to conduct admission rounds at any specified frequency. To access ITT and relevant specification, appendices paper work and to submit a tender you will need to register and find the opportunity on Supplying the South West portal https://www.supplyingthesouthwest.org.uk/",
+        "tenderSummary": "Plymouth City Council ('The Authority') would like to invite you to provide a tender for 16+ Supported Accommodation. The tender will be structured into three distinct Lots: • Lot 1: Block-purchased provision within Plymouth. This will consist of properties commissioned in their entirety, rather than individual placements. This approach enables greater control over quality, cost, and safeguarding arrangements. An initial block arrangement of approximately 17 to 20 beds, that will need to be sourced from the tenderer bidding for the supported accommodation block contract, on a whole-property basis rather than through individual bed spaces, providing a stable core of local accommodation and support capacity. • Lot 2: Light Touch Open Framework Agreement: provision within Plymouth and within a 20-mile radius. • Lot 3: Light Touch Open Framework Agreement: provision outside of a 20-mile radius. The anticipated duration of the contract is for five-year's contract, with the option to extend for a further three years (5+1+1+1). 2nd August 2027 to August 1st 2032, with 2 additional 1-year increments, with an end date subject to extension(s) if 1st August 2035. Lot 2 & Lot 3 - The Commissioner may periodically re-open the Light Touch Open Framework during its term to admit additional Providers. Whilst admission rounds are anticipated approximately every two to three years, the Commissioner reserves the right to undertake an admission round at any time where this is necessary to support market sufficiency, service continuity, quality improvement, market development, innovation, or changing service needs. The Commissioner is under no obligation to conduct admission rounds at any specified frequency. To access ITT and relevant specification, appendices paper work and to submit a tender you will need to register and find the opportunity on Supplying the South West portal https://www.supplyingthesouthwest.org.uk/",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.supplyingthesouthwest.org.uk/",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKK41, UKK30, UKK43, UKC, UKD, UKE, UKF, UKG, UKH, UKI, UKJ, UKK1, UKK2, UKK3, UKK42, UKL, UKM",
+        "cpv": "85300000",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
+        "demo": false
+      },
+      {
+        "id": "fts-120196-2026",
+        "title": "Higher Education Operational and Financial Benchmarking Services Framework",
+        "authority": "University of Exeter",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "120196-2026",
+        "published": "2026-12-18",
+        "deadline": "2027-01-26",
+        "value": 12800000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "UK higher education institutions, including the University, have undertaken activity-based benchmarking of professional services costs and workforce full-time-equivalent (WFTE) since 2014 through a collaborative arrangement between participating institutions. The service uses an activity-based methodology that enables meaningful comparison between institutions irrespective of their organisational design, size or research intensity. The most recent sector arrangement for these services was procured and managed by Newcastle University. The University of Exeter is now taking on this role as Lead Authority, and this procurement will re-establish the service through a single-supplier framework agreement available to all UK higher education institutions. The requirement has been informed by the experience of participating institutions and a collaborative working group convened in 2026, which identified a need for greater emphasis on bespoke and institution-specific reporting; efficient data extraction to, and integration with, institutional business intelligence (BI) and ERP systems; a reduced data collection burden through improved tooling and automation; improved accessibility and usability, particularly in data collection interfaces; forecasting and strategic planning support; and the responsible use of automation and artificial intelligence.",
+        "tenderSummary": "UK higher education institutions, including the University, have undertaken activity-based benchmarking of professional services costs and workforce full-time-equivalent (WFTE) since 2014 through a collaborative arrangement between participating institutions. The service uses an activity-based methodology that enables meaningful comparison between institutions irrespective of their organisational design, size or research intensity. The most recent sector arrangement for these services was procured and managed by Newcastle University. The University of Exeter is now taking on this role as Lead Authority, and this procurement will re-establish the service through a single-supplier framework agreement available to all UK higher education institutions. The requirement has been informed by the experience of participating institutions and a collaborative working group convened in 2026, which identified a need for greater emphasis on bespoke and institution-specific reporting; efficient data extraction to, and integration with, institutional business intelligence (BI) and ERP systems; a reduced data collection burden through improved tooling and automation; improved accessibility and usability, particularly in data collection interfaces; forecasting and strategic planning support; and the responsible use of automation and artificial intelligence.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/120196-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "72300000, 72310000, 72314000, 72316000, 72330000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
+        "demo": false
       },
       {
         "id": "fts-104440-2026",
@@ -15768,7 +16163,7 @@
         ],
         "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
         "demo": false,
-        "updatedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f"
+        "updatedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65"
       },
       {
         "id": "fts-119301-2026",
@@ -15892,7 +16287,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65"
       },
       {
         "id": "fts-119653-2026",
@@ -15931,7 +16327,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65"
       },
       {
         "id": "fts-116788-2026",
@@ -16257,7 +16654,7 @@
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
         "demo": false,
-        "updatedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f"
+        "updatedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65"
       },
       {
         "id": "fts-107124-2026",
@@ -16377,7 +16774,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65"
       },
       {
         "id": "fts-119716-2026",
@@ -16416,7 +16814,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65"
       },
       {
         "id": "fts-116387-2026",
@@ -16500,7 +16899,49 @@
         ],
         "addedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60",
         "demo": false,
-        "updatedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f"
+        "updatedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65"
+      },
+      {
+        "id": "fts-120226-2026",
+        "title": "Skills for Growth Open Light Touch Framework",
+        "authority": "Devon County Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "120226-2026",
+        "published": "2026-12-18",
+        "deadline": "2027-02-15",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Pipeline",
+        "scores": [
+          8,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "1. Reopening of the Framework Devon County Council (DCC) intends to reopen the Skills for Growth Framework in January 2027 to allow new providers to join the Framework and existing providers to amend the scope of their appointment This will be the second opening of the Framework and will be referred to as Entry Point 2. The resulting framework contract will be known as Framework Two. 2. Existing Framework Providers Existing Framework providers will be automatically appointed to Framework Two and are not required to reapply or take any action in response to the reopening unless they wish to : • Apply for additional Lots, sectors and/ or geographical areas or • Withdraw from one or more of their existing Lots, sectors and/ or geographical areas Details of the process and submission requirements for existing Framework providers wishing to amend the scope of their appointment will be set out in the ITT documentation. 3. Framework Scope & Future Commissioning Opportunities The Framework supports the delivery of skills programmes and is structured into three Lots: 1. Lot 1 - Adult Skills Fund (ASF) & Free Courses for Jobs (FCFJ), 2. Lot 2 - Skills Bootcamps 3. Lot 3 - Future skills Projects The purpose of the Framework is to enable flexible and responsive skills provision that supports adults to develop the skills needed for sustainable employment and career progression, while also meeting employer demand and contributing to economic growth. As part of the reopening, DCC intends to extend the geographical scope of ASF provision to include Plymouth. This may create additional opportunities for both existing and prospective Framework providers. Following the appointment of providers to Framework Two, DCC anticipates initiating Further Competition Call-Offs from both Lot 1 - ASF and FCFJ and Lot 2 Skills Bootcamps. Whilst appointment to the Framework enables eligible providers to participate in subsequent Further Competitions, it does not guarantee an award of funding, a Call Off contract or any volume of provision. 4. Tender Launch Event DCC anticipates holding a Tender Launch Event via Microsoft Teams on 20th January 2027, shortly after the Tender Notice and Invitation to Tender (ITT) for the reopening are published. The exact time is yet to be confirmed but is likely to be in the afternoon of January 20th 2027. The event will provide an opportunity for the Authority to outline the Framework requirements, help prospective bidders navigate the tender documentation and procurement process, and answer questions. Both existing and prospective Framework providers are welcome to attend. Providers wishing to attend are invited to complete the following Tender Launch Event registration form. https://forms.cloud.microsoft/e/BUNaaEHhHD The confirmed time and joining instructions will be sent to registered attendees ahead of the event. The confirmed date and time will also be included in the Tender Notice and ITT documentation when published. Suppliers will be informed if there are any changes to the Tender launch event date. The event will be recorded, and the recording, presentation and questions/ answers from the event will be made available through the Authority's procurement portal shortly afterwards. 5. Framework One Tender Documentation & Provider Preparation The tender documentation from the previous opening of the Framework is available for information purposes only and can be accessed via the Supplying the South West procurement portal using the following link: https://procontract.due-north.com/Advert?advertId=763c93f6-8819-f111-813c-005056b64545&p=696a9836-1895-e511-8105-000c29c9ba21 The tender documentation for Entry Point 2 will remain substantially unchanged, with updates including: • Administrative amendments including, updated dates and references, • Changes to reflect updated funding rules • the inclusion of Plymouth within the scope of ASF provision, and • other minor clarifications relevant to the reopening. Prospective providers are encouraged to familiarise themselves with the previous Framework tender documentation and ensure they are registered on the Authority's procurement portal in advance of the reopening. https://www.supplyingthesouthwest.org.uk/ The Authority will publish a Tender Notice and the final tender documents will be made available on the Authority's e-tendering portal when the Framework is formally reopened. Please note that this notice is not a call for competition. Its purpose is solely to inform the market of the forthcoming reopening of the framework. The publication of this notice does not signify the commencement of any procurement process and does not constitute any commitment by the Authority to undertake any procurement exercise.",
+        "tenderSummary": "1. Reopening of the Framework Devon County Council (DCC) intends to reopen the Skills for Growth Framework in January 2027 to allow new providers to join the Framework and existing providers to amend the scope of their appointment This will be the second opening of the Framework and will be referred to as Entry Point 2. The resulting framework contract will be known as Framework Two. 2. Existing Framework Providers Existing Framework providers will be automatically appointed to Framework Two and are not required to reapply or take any action in response to the reopening unless they wish to : • Apply for additional Lots, sectors and/ or geographical areas or • Withdraw from one or more of their existing Lots, sectors and/ or geographical areas Details of the process and submission requirements for existing Framework providers wishing to amend the scope of their appointment will be set out in the ITT documentation. 3. Framework Scope & Future Commissioning Opportunities The Framework supports the delivery of skills programmes and is structured into three Lots: 1. Lot 1 - Adult Skills Fund (ASF) & Free Courses for Jobs (FCFJ), 2. Lot 2 - Skills Bootcamps 3. Lot 3 - Future skills Projects The purpose of the Framework is to enable flexible and responsive skills provision that supports adults to develop the skills needed for sustainable employment and career progression, while also meeting employer demand and contributing to economic growth. As part of the reopening, DCC intends to extend the geographical scope of ASF provision to include Plymouth. This may create additional opportunities for both existing and prospective Framework providers. Following the appointment of providers to Framework Two, DCC anticipates initiating Further Competition Call-Offs from both Lot 1 - ASF and FCFJ and Lot 2 Skills Bootcamps. Whilst appointment to the Framework enables eligible providers to participate in subsequent Further Competitions, it does not guarantee an award of funding, a Call Off contract or any volume of provision. 4. Tender Launch Event DCC anticipates holding a Tender Launch Event via Microsoft Teams on 20th January 2027, shortly after the Tender Notice and Invitation to Tender (ITT) for the reopening are published. The exact time is yet to be confirmed but is likely to be in the afternoon of January 20th 2027. The event will provide an opportunity for the Authority to outline the Framework requirements, help prospective bidders navigate the tender documentation and procurement process, and answer questions. Both existing and prospective Framework providers are welcome to attend. Providers wishing to attend are invited to complete the following Tender Launch Event registration form. https://forms.cloud.microsoft/e/BUNaaEHhHD The confirmed time and joining instructions will be sent to registered attendees ahead of the event. The confirmed date and time will also be included in the Tender Notice and ITT documentation when published. Suppliers will be informed if there are any changes to the Tender launch event date. The event will be recorded, and the recording, presentation and questions/ answers from the event will be made available through the Authority's procurement portal shortly afterwards. 5. Framework One Tender Documentation & Provider Preparation The tender documentation from the previous opening of the Framework is available for information purposes only and can be accessed via the Supplying the South West procurement portal using the following link: https://procontract.due-north.com/Advert?advertId=763c93f6-8819-f111-813c-005056b64545&p=696a9836-1895-e511-8105-000c29c9ba21 The tender documentation for Entry Point 2 will remain substantially unchanged, with updates including: • Administrative amendments including, updated dates and references, • Changes to reflect updated funding rules • the inclusion of Plymouth within the scope of ASF provision, and • other minor clarifications relevant to the reopening. Prospective providers are encouraged to familiarise themselves with the previous Framework tender documentation and ensure they are registered on the Authority's procurement portal in advance of the reopening. https://www.supplyingthesouthwest.org.uk/ The Authority will publish a Tender Notice and the final tender documents will be made available on the Authority's e-tendering portal when the Framework is formally reopened. Please note that this notice is not a call for competition. Its purpose is solely to inform the market of the forthcoming reopening of the framework. The publication of this notice does not signify the commencement of any procurement process and does not constitute any commitment by the Authority to undertake any procurement exercise.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://procontract.due-north.com/Advert?advertId=763c93f6-8819-f111-813c-005056b64545&p=696a9836-1895-e511-8105-000c29c9ba21",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKK4",
+        "cpv": "80300000, 80400000, 80500000, 98000000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000"
+        ],
+        "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
+        "demo": false
       },
       {
         "id": "fts-117918-2026",
@@ -16583,7 +17024,8 @@
           "80000000"
         ],
         "addedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65"
       },
       {
         "id": "cf-47b813e5-efbb-46cf-bdc2-312d91f38479-922135",
@@ -16864,42 +17306,42 @@
         "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
       }
     ],
-    "lastPartialUpdate": "2026-12-17T15:03:14.041Z"
+    "lastPartialUpdate": "2026-12-18T14:59:38.216Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f",
-    "attemptedAt": "2026-12-17T15:03:14.041Z",
+    "attemptId": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
+    "attemptedAt": "2026-12-18T14:59:38.216Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-12-17T15:03:14.041Z",
-    "retrievedCount": 15,
-    "totalCount": 416,
+    "lastSuccessfulUpdate": "2026-12-18T14:59:38.216Z",
+    "retrievedCount": 22,
+    "totalCount": 427,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-12-17T15:03:14.041Z",
-        "lastSuccessfulUpdate": "2026-12-17T15:03:14.041Z",
-        "lastAttemptAt": "2026-12-17T15:03:14.041Z",
+        "watermark": "2026-12-18T14:59:38.216Z",
+        "lastSuccessfulUpdate": "2026-12-18T14:59:38.216Z",
+        "lastAttemptAt": "2026-12-18T14:59:38.216Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-15T18:55:41.848Z",
-          "to": "2026-12-17T15:03:14.041Z"
+          "from": "2026-12-16T15:03:14.041Z",
+          "to": "2026-12-18T14:59:38.216Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-12-17T15:03:14.041Z",
-        "lastSuccessfulUpdate": "2026-12-17T15:03:14.041Z",
-        "lastAttemptAt": "2026-12-17T15:03:14.041Z",
+        "watermark": "2026-12-18T14:59:38.216Z",
+        "lastSuccessfulUpdate": "2026-12-18T14:59:38.216Z",
+        "lastAttemptAt": "2026-12-18T14:59:38.216Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-15T18:55:41.848Z",
-          "to": "2026-12-17T15:03:14.041Z"
+          "from": "2026-12-16T15:03:14.041Z",
+          "to": "2026-12-18T14:59:38.216Z"
         }
       }
     }
