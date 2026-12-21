@@ -2,44 +2,44 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-12-18T14:59:38.216Z",
-      "lastSuccessfulUpdate": "2026-12-18T14:59:38.216Z",
-      "lastAttemptAt": "2026-12-18T14:59:38.216Z",
+      "watermark": "2026-12-21T17:53:25.545Z",
+      "lastSuccessfulUpdate": "2026-12-21T17:53:25.545Z",
+      "lastAttemptAt": "2026-12-21T17:53:25.545Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-16T15:03:14.041Z",
-        "to": "2026-12-18T14:59:38.216Z"
+        "from": "2026-12-17T14:59:38.216Z",
+        "to": "2026-12-21T17:53:25.545Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-12-18T14:59:38.216Z",
-      "lastSuccessfulUpdate": "2026-12-18T14:59:38.216Z",
-      "lastAttemptAt": "2026-12-18T14:59:38.216Z",
+      "watermark": "2026-12-21T17:53:25.545Z",
+      "lastSuccessfulUpdate": "2026-12-21T17:53:25.545Z",
+      "lastAttemptAt": "2026-12-21T17:53:25.545Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-16T15:03:14.041Z",
-        "to": "2026-12-18T14:59:38.216Z"
+        "from": "2026-12-17T14:59:38.216Z",
+        "to": "2026-12-21T17:53:25.545Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
-    "lastSuccessfulUpdate": "2026-12-18T14:59:38.216Z",
+    "buildId": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
+    "lastSuccessfulUpdate": "2026-12-21T17:53:25.545Z",
     "interval": {
-      "from": "2026-12-16T15:03:14.041Z",
-      "to": "2026-12-18T14:59:38.216Z"
+      "from": "2026-12-17T14:59:38.216Z",
+      "to": "2026-12-21T17:53:25.545Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
-    "retrievedCount": 22,
-    "totalCount": 427,
+    "retrievedCount": 24,
+    "totalCount": 440,
     "sourceFailures": [],
     "records": [
       {
@@ -239,7 +239,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46"
       },
       {
         "id": "cf-de882fa4-bbff-489c-9c3d-07b2e1a61469-923792",
@@ -13210,6 +13211,201 @@
         "updatedBuild": "2026-12-16T18:55:41.848Z-6485da46-0710-4622-8521-77625469ab60"
       },
       {
+        "id": "fts-121095-2026",
+        "title": "SCE0093 - Delivery of Local SEND ‘Experts at Hand’ SEND Reform Plan – Speech, Language and Communication and Occupational Health Services",
+        "authority": "Leicester City Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "121095-2026",
+        "published": "2026-12-21",
+        "deadline": "2027-01-08",
+        "value": 1884654,
+        "currency": "GBP",
+        "stage": "Pipeline",
+        "scores": [
+          14,
+          18,
+          10,
+          10,
+          0
+        ],
+        "description": "This is a Provider Selection Regime (PSR) intended approach notice. The awarding of this contract is subject to the Health Care Services (Provider Selection Regime) Regulations 2023. For the avoidance of doubt, the provisions of the provisions of the Public Contracts Regulations 2015 do not apply to this award. Leicester City Council (The Authority) is intending to follow the Most Suitable Provider Process to award a contract for the provision of Speech and Language Therapy (SaLT) and Occupational Therapy (OT) services as part of the Local SEND Reform Plan and Experts at Hand delivery. The Council considers that it may be able to identify the most suitable provider without undertaking a competitive process, taking account of the nature of the services, the existing provider landscape and the importance of integration with established local health, education and care arrangements. No final decision to award the contract has been made. The programme aims to improve access to specialist expertise for children and young people with Special Educational Needs and Disabilities (SEND), strengthen inclusion within mainstream education settings and support earlier identification and intervention. The service will build upon learning from the Early Language Support for Every Child (ELSEC) programme and existing SEND transformation activity across Leicester, Leicestershire and Rutland. The service will include: - Specialist therapeutic support: Provision of SaLT and OT expertise, including specialist advice, assessment, consultation and targeted intervention for children and young people with SEND. - Early intervention and inclusion: Supporting education settings to identify and respond to emerging needs earlier, reducing unnecessary escalation to specialist services. - Workforce development: Providing training, coaching and professional advice to strengthen the confidence and capability of education practitioners and other professionals. - Integrated service delivery: Working collaboratively with education, health and care partners through locality-based multidisciplinary arrangements and established clinical pathways. - Service development: Supporting the implementation of the Experts at Hand model, including the development of sustainable approaches to specialist support within mainstream education settings. The service will also contribute to the development of specialist workforce capacity, including the provision of additional advanced practitioner expertise in Speech and Language Therapy. The Council requires a delivery model that supports effective integration with existing NHS community health services, maintains appropriate clinical governance arrangements and enables timely implementation of the local SEND reform programme. CPV Code: 85100000-0 – Health services The decision to award the contract will be made by Leicester City Council in accordance with its established governance arrangements and delegated decision-making responsibilities. Award Decision Maker(s): · Director of SEND & Education · Specialist Procurement Team Manager · Lead Commissioner for SEND & Education Please note that the dates provided in this notice are indicative and may be subject to change. Tender dates provided are not a notice requirement for the intention to follow the Most Suitable Provider Process under Provider Selection Regime. This contract is VAT exempt. This is not a below-threshold open competition procurement as stated within the Procedure Type. This is an intention notice to follow the Most Suitable Provider process under Provider Selection Regime 2023. In accordance with Regulation 10 of the Health Care Services (Provider Selection Regime) Regulations 2023, Leicester City Council will observe the statutory minimum period of 14 days following submission of this notice for publication before completing the identification of potential providers. The Council will subsequently identify and assess potentially suitable providers against the relevant statutory criteria, taking account of the requirements of the service and the available evidence. Providers who consider they may be capable of delivering the services described in this notice are invited to make themselves known to Leicester City Council. Expressions of interest should be submitted to: Contact: Leicester City Council's Social Care & Education Procurement team. Email: procurement-asc@leicester.gov.uk Deadline: midnight of 4th January 2027 Any expressions of interest received will be considered as part of the Council's provider identification and assessment arrangements.",
+        "tenderSummary": "This is a Provider Selection Regime (PSR) intended approach notice. The awarding of this contract is subject to the Health Care Services (Provider Selection Regime) Regulations 2023. For the avoidance of doubt, the provisions of the provisions of the Public Contracts Regulations 2015 do not apply to this award. Leicester City Council (The Authority) is intending to follow the Most Suitable Provider Process to award a contract for the provision of Speech and Language Therapy (SaLT) and Occupational Therapy (OT) services as part of the Local SEND Reform Plan and Experts at Hand delivery. The Council considers that it may be able to identify the most suitable provider without undertaking a competitive process, taking account of the nature of the services, the existing provider landscape and the importance of integration with established local health, education and care arrangements. No final decision to award the contract has been made. The programme aims to improve access to specialist expertise for children and young people with Special Educational Needs and Disabilities (SEND), strengthen inclusion within mainstream education settings and support earlier identification and intervention. The service will build upon learning from the Early Language Support for Every Child (ELSEC) programme and existing SEND transformation activity across Leicester, Leicestershire and Rutland. The service will include: - Specialist therapeutic support: Provision of SaLT and OT expertise, including specialist advice, assessment, consultation and targeted intervention for children and young people with SEND. - Early intervention and inclusion: Supporting education settings to identify and respond to emerging needs earlier, reducing unnecessary escalation to specialist services. - Workforce development: Providing training, coaching and professional advice to strengthen the confidence and capability of education practitioners and other professionals. - Integrated service delivery: Working collaboratively with education, health and care partners through locality-based multidisciplinary arrangements and established clinical pathways. - Service development: Supporting the implementation of the Experts at Hand model, including the development of sustainable approaches to specialist support within mainstream education settings. The service will also contribute to the development of specialist workforce capacity, including the provision of additional advanced practitioner expertise in Speech and Language Therapy. The Council requires a delivery model that supports effective integration with existing NHS community health services, maintains appropriate clinical governance arrangements and enables timely implementation of the local SEND reform programme. CPV Code: 85100000-0 – Health services The decision to award the contract will be made by Leicester City Council in accordance with its established governance arrangements and delegated decision-making responsibilities. Award Decision Maker(s): · Director of SEND & Education · Specialist Procurement Team Manager · Lead Commissioner for SEND & Education Please note that the dates provided in this notice are indicative and may be subject to change. Tender dates provided are not a notice requirement for the intention to follow the Most Suitable Provider Process under Provider Selection Regime. This contract is VAT exempt. This is not a below-threshold open competition procurement as stated within the Procedure Type. This is an intention notice to follow the Most Suitable Provider process under Provider Selection Regime 2023. In accordance with Regulation 10 of the Health Care Services (Provider Selection Regime) Regulations 2023, Leicester City Council will observe the statutory minimum period of 14 days following submission of this notice for publication before completing the identification of potential providers. The Council will subsequently identify and assess potentially suitable providers against the relevant statutory criteria, taking account of the requirements of the service and the available evidence. Providers who consider they may be capable of delivering the services described in this notice are invited to make themselves known to Leicester City Council. Expressions of interest should be submitted to: Contact: Leicester City Council's Social Care & Education Procurement team. Email: procurement-asc@leicester.gov.uk Deadline: midnight of 4th January 2027 Any expressions of interest received will be considered as part of the Council's provider identification and assessment arrangements.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/121095-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "85100000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
+        "demo": false
+      },
+      {
+        "id": "fts-120946-2026",
+        "title": "SN260781 - Regulation 44 Independent Monitoring Service",
+        "authority": "Kent County Council",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "120946-2026",
+        "published": "2026-12-21",
+        "deadline": "2027-01-08",
+        "value": 232848,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "Kent County Council has a statutory duty under the Children's Homes (England) Regulations 2015 to ensure that independent Regulation 44 visits are undertaken for all its registered children's homes. This includes KCC's in-house overnight short break provision and homes for Unaccompanied Asylum-Seeking Children (UASC). The purpose of this Procurement exercise is to secure a compliant, independent and sustainable visiting service from 1 May 2027. The service will provide external scrutiny of safeguarding, leadership, quality of care, children's lived experience, regulatory compliance and the effectiveness of improvement actions within each home.",
+        "tenderSummary": "Kent County Council has a statutory duty under the Children's Homes (England) Regulations 2015 to ensure that independent Regulation 44 visits are undertaken for all its registered children's homes. This includes KCC's in-house overnight short break provision and homes for Unaccompanied Asylum-Seeking Children (UASC). The purpose of this Procurement exercise is to secure a compliant, independent and sustainable visiting service from 1 May 2027. The service will provide external scrutiny of safeguarding, leadership, quality of care, children's lived experience, regulatory compliance and the effectiveness of improvement actions within each home.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/120946-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "85000000",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
+        "demo": false
+      },
+      {
+        "id": "fts-120930-2026",
+        "title": "SN260781 - Regulation 44 Independent Monitoring Service",
+        "authority": "Kent County Council",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "120930-2026",
+        "published": "2026-12-21",
+        "deadline": "2027-01-08",
+        "value": 232848,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "Kent County Council has a statutory duty under the Children’s Homes (England) Regulations 2015 to ensure that independent Regulation 44 visits are undertaken for all its registered children’s homes. This includes KCC’s in-house overnight short break provision and homes for Unaccompanied Asylum-Seeking Children (UASC). The purpose of this Procurement exercise is to secure a compliant, independent and sustainable visiting service from 1 May 2027. The service will provide external scrutiny of safeguarding, leadership, quality of care, children’s lived experience, regulatory compliance and the effectiveness of improvement actions within each home.",
+        "tenderSummary": "Kent County Council has a statutory duty under the Children’s Homes (England) Regulations 2015 to ensure that independent Regulation 44 visits are undertaken for all its registered children’s homes. This includes KCC’s in-house overnight short break provision and homes for Unaccompanied Asylum-Seeking Children (UASC). The purpose of this Procurement exercise is to secure a compliant, independent and sustainable visiting service from 1 May 2027. The service will provide external scrutiny of safeguarding, leadership, quality of care, children’s lived experience, regulatory compliance and the effectiveness of improvement actions within each home.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/120930-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "85000000",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
+        "demo": false
+      },
+      {
+        "id": "fts-120716-2026",
+        "title": "TECs Tender specification for employer-led intelligence and response service",
+        "authority": "BMet College",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "120716-2026",
+        "published": "2026-12-21",
+        "deadline": "2027-01-08",
+        "value": 120000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "The three Regional Technical Excellence Colleges (TECs) are seeking to commission an employer-led intelligence and response service to strengthen the employer business to business service of the TEC’s through Skills West Midlands and Warwickshire. The purpose of the service is to strengthen the link between employer demand, local skills planning and skills delivery. The successful tenderer will act as an employer-facing delivery and intelligence partner for the three regional TECs and our Skills West Midlands and Warwickshire collaboration. The service will capture employer demand, convert that demand into usable intelligence, and route it into planning, brokerage and delivery activity.",
+        "tenderSummary": "The three Regional Technical Excellence Colleges (TECs) are seeking to commission an employer-led intelligence and response service to strengthen the employer business to business service of the TEC’s through Skills West Midlands and Warwickshire. The purpose of the service is to strengthen the link between employer demand, local skills planning and skills delivery. The successful tenderer will act as an employer-facing delivery and intelligence partner for the three regional TECs and our Skills West Midlands and Warwickshire collaboration. The service will capture employer demand, convert that demand into usable intelligence, and route it into planning, brokerage and delivery activity.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/120716-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "79342320",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
+        "demo": false
+      },
+      {
+        "id": "cf-ab874e3d-8108-4d21-b8ab-27e14840fbdc-925209",
+        "title": "CA18866 - TECs Tender specification for employer-led intelligence and response service",
+        "authority": "BMet College",
+        "category": "Learning & development",
+        "source": "Contracts Finder",
+        "noticeId": "ab874e3d-8108-4d21-b8ab-27e14840fbdc-925209",
+        "published": "2026-12-21",
+        "deadline": "2027-01-08",
+        "value": 120000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "The three Regional Technical Excellence Colleges (TECs) are seeking to commission an employer-led intelligence and response service to strengthen the employer business to business service of the TEC's through Skills West Midlands and Warwickshire. The purpose of the service is to strengthen the link between employer demand, local skills planning and skills delivery. The successful tenderer will act as an employer-facing delivery and intelligence partner for the three regional TECs and our Skills West Midlands and Warwickshire collaboration. The service will capture employer demand, convert that demand into usable intelligence, and route it into planning, brokerage and delivery activity. To access this competition: Registered: Login to https://suppliers.multiquote.com and view the opportunity CA18866. Not registered: Visit https://suppliers.multiquote.com then register and quote CA18866 as the reason for registration. Any queries please contact MultiQuote on 020 3920 8054.",
+        "tenderSummary": "The three Regional Technical Excellence Colleges (TECs) are seeking to commission an employer-led intelligence and response service to strengthen the employer business to business service of the TEC's through Skills West Midlands and Warwickshire. The purpose of the service is to strengthen the link between employer demand, local skills planning and skills delivery. The successful tenderer will act as an employer-facing delivery and intelligence partner for the three regional TECs and our Skills West Midlands and Warwickshire collaboration. The service will capture employer demand, convert that demand into usable intelligence, and route it into planning, brokerage and delivery activity. To access this competition: Registered: Login to https://suppliers.multiquote.com and view the opportunity CA18866. Not registered: Visit https://suppliers.multiquote.com then register and quote CA18866 as the reason for registration. Any queries please contact MultiQuote on 020 3920 8054.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "2027-01-31 to 2027-03-31",
+        "url": "https://www.contractsfinder.service.gov.uk/Notice/ab874e3d-8108-4d21-b8ab-27e14840fbdc",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "B4 7PS",
+        "cpv": "79342320",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
+        "demo": false
+      },
+      {
         "id": "fts-102062-2026",
         "title": "Passive Fire Safety Remedial works",
         "authority": "Southern Housing",
@@ -14530,7 +14726,8 @@
           "80500000"
         ],
         "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46"
       },
       {
         "id": "fts-112553-2026",
@@ -14889,7 +15086,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46"
       },
       {
         "id": "fts-113391-2026",
@@ -14968,7 +15166,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46"
       },
       {
         "id": "fts-111282-2026",
@@ -15127,7 +15326,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46"
       },
       {
         "id": "fts-113095-2026",
@@ -15286,7 +15486,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46"
       },
       {
         "id": "fts-120309-2026",
@@ -15325,7 +15526,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46"
       },
       {
         "id": "fts-120024-2026",
@@ -15364,6 +15566,46 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
+        "demo": false,
+        "updatedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46"
+      },
+      {
+        "id": "fts-120544-2026",
+        "title": "Alt Bank House Homeless Prevention and Accommodation Service",
+        "authority": "Knowsley Council",
+        "category": "Mental health",
+        "source": "FTS",
+        "noticeId": "120544-2026",
+        "published": "2026-12-18",
+        "deadline": "2027-01-22",
+        "value": 3829000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "The overall purpose of the service is to deliver support to adults who are homeless or at risk of homelessness and who have multiple and complex support needs. The provision is delivered principally at Alt Bank House Hostel, Field Lane, Fazakerley, Liverpool L10 4XQ in Knowsley. Access to the service is 24 hours a day and will operate every night/day including Public Holidays. The service will have access to up to 36 units of accommodation for adults who are homeless or at risk of homelessness and have medium and high support needs. The majority of residents may have drug, alcohol, mental health, debt management, trauma, offending, exploitation or other complex support needs. The service will also operate a 'sit up' service at night and a daytime service for up to three individuals who would otherwise be rough sleeping. Individuals with low, medium or high support needs can access the sit up where risks can be safely managed. The support individuals receive will help them to develop confidence, resilience and skills to prepare them for independent living and to sustain a tenancy Alt Bank House will form part of a suite of Homeless Prevention and Accommodation Services in Knowsley. Services are complementary to care, support, mediation, advice, health, housing and voluntary sector services and are required to work alongside and co-operate with these services. Homeless Prevention and Accommodation Services will be led by service users' identified needs and will be outcome focused. The service will support the Council's statutory duties to prevent and relieve homelessness and will provide a streamlined pathway towards sustainable accommodation.",
+        "tenderSummary": "The overall purpose of the service is to deliver support to adults who are homeless or at risk of homelessness and who have multiple and complex support needs. The provision is delivered principally at Alt Bank House Hostel, Field Lane, Fazakerley, Liverpool L10 4XQ in Knowsley. Access to the service is 24 hours a day and will operate every night/day including Public Holidays. The service will have access to up to 36 units of accommodation for adults who are homeless or at risk of homelessness and have medium and high support needs. The majority of residents may have drug, alcohol, mental health, debt management, trauma, offending, exploitation or other complex support needs. The service will also operate a 'sit up' service at night and a daytime service for up to three individuals who would otherwise be rough sleeping. Individuals with low, medium or high support needs can access the sit up where risks can be safely managed. The support individuals receive will help them to develop confidence, resilience and skills to prepare them for independent living and to sustain a tenancy Alt Bank House will form part of a suite of Homeless Prevention and Accommodation Services in Knowsley. Services are complementary to care, support, mediation, advice, health, housing and voluntary sector services and are required to work alongside and co-operate with these services. Homeless Prevention and Accommodation Services will be led by service users' identified needs and will be outcome focused. The service will support the Council's statutory duties to prevent and relieve homelessness and will provide a streamlined pathway towards sustainable accommodation.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.the-chest.org.uk/",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKD",
+        "cpv": "85311000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
         "demo": false
       },
       {
@@ -15485,6 +15727,45 @@
         "addedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42",
         "demo": false,
         "updatedBuild": "2026-12-16T03:42:46.266Z-6d6a81c4-b503-46d8-8554-97d4b5c436af"
+      },
+      {
+        "id": "fts-120469-2026",
+        "title": "Targeted SEND Youth Work Services",
+        "authority": "London Borough of Newham",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "120469-2026",
+        "published": "2026-12-18",
+        "deadline": "2027-01-25",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "The Authority is procuring services under the Procurement Act 2023 The requirement is for of a borough-wide youth empowerment service designed to improve outcomes for children and young people aged 9-25 in Newham, including targeted provision for young people with SEND. Providers will be expected to deliver inclusive, co-produced youth activities that promote personal development, wellbeing, resilience, leadership, safety, and positive social outcomes, aligned to the National Occupational Standards for Youth Work and the Council’s strategic priorities. Services must offer a broad range of accessible activities, engage diverse and vulnerable groups, demonstrate measurable outcomes through robust performance management arrangements, and work collaboratively with young people, communities, and statutory partners to maximise participation and impact. Key requirements include safeguarding, qualified staffing, equality of access, effective data management, and a commitment to continuous improvement and social value. This opportunity is for one contract only. To access the procurement (with the Access code), please copy/paste this link into your browser: https://www.delta-esourcing.com/respond/R68B74E97J",
+        "tenderSummary": "The Authority is procuring services under the Procurement Act 2023 The requirement is for of a borough-wide youth empowerment service designed to improve outcomes for children and young people aged 9-25 in Newham, including targeted provision for young people with SEND. Providers will be expected to deliver inclusive, co-produced youth activities that promote personal development, wellbeing, resilience, leadership, safety, and positive social outcomes, aligned to the National Occupational Standards for Youth Work and the Council’s strategic priorities. Services must offer a broad range of accessible activities, engage diverse and vulnerable groups, demonstrate measurable outcomes through robust performance management arrangements, and work collaboratively with young people, communities, and statutory partners to maximise participation and impact. Key requirements include safeguarding, qualified staffing, equality of access, effective data management, and a commitment to continuous improvement and social value. This opportunity is for one contract only. To access the procurement (with the Access code), please copy/paste this link into your browser: https://www.delta-esourcing.com/respond/R68B74E97J",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/120469-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKI41",
+        "cpv": "85311300",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
+        "demo": false
       },
       {
         "id": "fts-115711-2026",
@@ -15683,7 +15964,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46"
       },
       {
         "id": "fts-120196-2026",
@@ -15722,6 +16004,50 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
+        "demo": false,
+        "updatedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46"
+      },
+      {
+        "id": "fts-121006-2026",
+        "title": "Invitation to Tender for the Provision of Bikeability Delivery 2027-2029",
+        "authority": "Sandwell Metropolitan Borough Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "121006-2026",
+        "published": "2026-12-21",
+        "deadline": "2027-01-27",
+        "value": 456540,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "Sandwell Metropolitan Borough Council (SMBC) is seeking to appoint an experienced Bikeability training provider to deliver high-quality cycle training services across the borough. The service aims to provide children and young people with the skills, confidence and judgement required to cycle safely and independently whilst supporting wider Council objectives around active travel, public health, sustainability, inclusion and behavioural change. The purpose of this contract is to deliver safe, high-quality and accessible Bikeability training that gives riders the skills, confidence and judgement to cycle safely and independently. The service should also support wider local priorities, including active travel, sustainability, public health, inclusion and behaviour change. The contract is for a two year period April 1st 2027, to 31st March 2029 with an option to extend for two further 12-month periods, subject to funding availability, satisfactory performance, and the necessary approvals",
+        "tenderSummary": "Sandwell Metropolitan Borough Council (SMBC) is seeking to appoint an experienced Bikeability training provider to deliver high-quality cycle training services across the borough. The service aims to provide children and young people with the skills, confidence and judgement required to cycle safely and independently whilst supporting wider Council objectives around active travel, public health, sustainability, inclusion and behavioural change. The purpose of this contract is to deliver safe, high-quality and accessible Bikeability training that gives riders the skills, confidence and judgement to cycle safely and independently. The service should also support wider local priorities, including active travel, sustainability, public health, inclusion and behaviour change. The contract is for a two year period April 1st 2027, to 31st March 2029 with an option to extend for two further 12-month periods, subject to funding availability, satisfactory performance, and the necessary approvals",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/121006-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "34430000, 80000000, 80510000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000",
+          "80510000"
+        ],
+        "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
         "demo": false
       },
       {
@@ -16329,6 +16655,123 @@
         "addedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f",
         "demo": false,
         "updatedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65"
+      },
+      {
+        "id": "fts-120998-2026",
+        "title": "GMCA2243 Child Focused Courts: Independent Domestic Violence Adviser (IDVA) Support Service",
+        "authority": "Greater Manchester Combined Authority",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "120998-2026",
+        "published": "2026-12-21",
+        "deadline": "2027-01-29",
+        "value": 1753566.6,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          10,
+          0
+        ],
+        "description": "The proposed service will provide independent, specialist domestic abuse assessment and support within the Child Focused Courts model. The model aims to improve the experience of children and families in private law children proceedings by identifying risks earlier, taking account of children's wishes and feelings, and providing tailored support to victim-survivors of domestic abuse. The provider will work with the GMCA, Cafcass, local authorities and other key stakeholders as applicable, while remaining independent of the court and the referring agency. The service will have three core requirements: - Undertake specialist risk assessments. Carry out Domestic Abuse, Stalking, Harassment and 'Honour-Based' Violence (DASH) assessments - Prepare professional summaries for the referring agency. Summarise the assessment findings, the IDVA's professional judgement of risk and how that risk can be managed. The referring social work agency will use the summary to inform its assessment and attach it to the Child Impact Report submitted to the court. - Where necessary, provide independent specialist support in court. Offer practical and emotional support to victim-survivors who need it during family court hearings. Applicants should be aware of an emphasis on report-writing skills for IDVAs, as well as interfacing with victim-survivors. The service will complement existing domestic abuse provision. Its distinctive role is to bring specialist risk assessment into the early stages of family court proceedings while providing independent support to victim-survivors who need it at court.",
+        "tenderSummary": "The proposed service will provide independent, specialist domestic abuse assessment and support within the Child Focused Courts model. The model aims to improve the experience of children and families in private law children proceedings by identifying risks earlier, taking account of children's wishes and feelings, and providing tailored support to victim-survivors of domestic abuse. The provider will work with the GMCA, Cafcass, local authorities and other key stakeholders as applicable, while remaining independent of the court and the referring agency. The service will have three core requirements: - Undertake specialist risk assessments. Carry out Domestic Abuse, Stalking, Harassment and 'Honour-Based' Violence (DASH) assessments - Prepare professional summaries for the referring agency. Summarise the assessment findings, the IDVA's professional judgement of risk and how that risk can be managed. The referring social work agency will use the summary to inform its assessment and attach it to the Child Impact Report submitted to the court. - Where necessary, provide independent specialist support in court. Offer practical and emotional support to victim-survivors who need it during family court hearings. Applicants should be aware of an emphasis on report-writing skills for IDVAs, as well as interfacing with victim-survivors. The service will complement existing domestic abuse provision. Its distinctive role is to bring specialist risk assessment into the early stages of family court proceedings while providing independent support to victim-survivors who need it at court.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/120998-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKD3",
+        "cpv": "85312300, 85320000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
+        "demo": false
+      },
+      {
+        "id": "fts-120985-2026",
+        "title": "Framework for Digital Office and Transformation Solutions (DOTS)",
+        "authority": "Guy's and St Thomas' NHS Foundation Trust",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "120985-2026",
+        "published": "2026-12-21",
+        "deadline": "2027-01-29",
+        "value": 735000000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "The Digital Office and Transformation Solutions (DOTS) framework aligns and supports the delivery of the NHS 10-year Plan and New Hospital Programme (NHP) competencies utilising the Procurement Act 2023 Open Framework process to deliver a “solution focused” route to market for digital office technologies supported by holistic transformational services. This framework replaces the Digital Document Solutions (DDS) Framework and significantly expands its scope to reflect: • The shift from document-centric services to digital operating models. • The need for ICS-level interoperability and standardisation. • NHS priorities around productivity, workforce efficiency, digital maturity, and sustainability. • National policy requirements under the Procurement Act 2023, relevant PPNs, and the Social Value Model. It’s a strategic imperative that this new framework doesn’t just support the current state but enables the delivery of the future healthcare vision.",
+        "tenderSummary": "The Digital Office and Transformation Solutions (DOTS) framework aligns and supports the delivery of the NHS 10-year Plan and New Hospital Programme (NHP) competencies utilising the Procurement Act 2023 Open Framework process to deliver a “solution focused” route to market for digital office technologies supported by holistic transformational services. This framework replaces the Digital Document Solutions (DDS) Framework and significantly expands its scope to reflect: • The shift from document-centric services to digital operating models. • The need for ICS-level interoperability and standardisation. • NHS priorities around productivity, workforce efficiency, digital maturity, and sustainability. • National policy requirements under the Procurement Act 2023, relevant PPNs, and the Social Value Model. It’s a strategic imperative that this new framework doesn’t just support the current state but enables the delivery of the future healthcare vision.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/120985-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "48000000, 63121000, 72512000, 79000000, 30000000, 35120000, 50300000, 22000000, 64000000, 51000000, 72000000, 79500000, 72200000, 79900000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
+        "demo": false
+      },
+      {
+        "id": "fts-120984-2026",
+        "title": "Framework for Digital Office and Transformation Solutions (DOTS)",
+        "authority": "Guy's and St Thomas' NHS Foundation Trust",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "120984-2026",
+        "published": "2026-12-21",
+        "deadline": "2027-01-29",
+        "value": 735000000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "The Digital Office and Transformation Solutions (DOTS) framework aligns and supports the delivery of the NHS 10-year Plan and New Hospital Programme (NHP) competencies utilising the Procurement Act 2023 Open Framework process to deliver a “solution focused” route to market for digital office technologies supported by holistic transformational services. This framework replaces the Digital Document Solutions (DDS) Framework and significantly expands its scope to reflect: • The shift from document-centric services to digital operating models. • The need for ICS-level interoperability and standardisation. • NHS priorities around productivity, workforce efficiency, digital maturity, and sustainability. • National policy requirements under the Procurement Act 2023, relevant PPNs, and the Social Value Model. It’s a strategic imperative that this new framework doesn’t just support the current state but enables the delivery of the future healthcare vision.",
+        "tenderSummary": "The Digital Office and Transformation Solutions (DOTS) framework aligns and supports the delivery of the NHS 10-year Plan and New Hospital Programme (NHP) competencies utilising the Procurement Act 2023 Open Framework process to deliver a “solution focused” route to market for digital office technologies supported by holistic transformational services. This framework replaces the Digital Document Solutions (DDS) Framework and significantly expands its scope to reflect: • The shift from document-centric services to digital operating models. • The need for ICS-level interoperability and standardisation. • NHS priorities around productivity, workforce efficiency, digital maturity, and sustainability. • National policy requirements under the Procurement Act 2023, relevant PPNs, and the Social Value Model. It’s a strategic imperative that this new framework doesn’t just support the current state but enables the delivery of the future healthcare vision.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/120984-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "48000000, 63121000, 72512000, 79000000, 30000000, 35120000, 50300000, 22000000, 64000000, 51000000, 72000000, 79500000, 72200000, 79900000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
+        "demo": false
       },
       {
         "id": "fts-116788-2026",
@@ -16941,7 +17384,8 @@
           "80500000"
         ],
         "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46"
       },
       {
         "id": "fts-117918-2026",
@@ -17147,6 +17591,86 @@
         "updatedBuild": "2026-12-17T15:03:14.041Z-3fb4e336-3f1a-4493-9aad-7ce87f27871f"
       },
       {
+        "id": "fts-120879-2026",
+        "title": "27-03 Student Support Services",
+        "authority": "University of Wolverhampton",
+        "category": "Mental health",
+        "source": "FTS",
+        "noticeId": "120879-2026",
+        "published": "2026-12-21",
+        "deadline": "2027-02-26",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Pipeline",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "Student Support Services is a managed service used when the University's in-house Non-Medical Helper (NMH) team does not have the capacity to meet demand. The service provides additional support for students who require assistance during their studies and helps the University ensure appropriate support is available when needed. The service includes, but is not limited to: • British Sign Language Interpreters (BSLI) • Manual Note Takers • Practical or Study Support Assistants • Exam Support Workers • Specialist Note Takers (including support for Deaf/Hard of Hearing students, Speech-to-Text Reporting and electronic note taking) • Specialist Note Takers for Visually Impaired students, including Braille support • Specialist Mentors for students with Mental Health conditions • Specialist Mentors for students with Autism Spectrum Conditions • Specialist one-to-one Study Skills Support for students with Specific Learning Difficulties (SpLD), Autism Spectrum Conditions and Mental Health conditions • Specialist Support Professionals for students with sensory impairments, including deaf and visually impaired students • Diagnostic Assessors, where required These services help ensure students receive the support they need throughout their studies. British Sign Language (BSL) Interpreters are particularly important, as there are a limited number of providers available in the market.",
+        "tenderSummary": "Student Support Services is a managed service used when the University's in-house Non-Medical Helper (NMH) team does not have the capacity to meet demand. The service provides additional support for students who require assistance during their studies and helps the University ensure appropriate support is available when needed. The service includes, but is not limited to: • British Sign Language Interpreters (BSLI) • Manual Note Takers • Practical or Study Support Assistants • Exam Support Workers • Specialist Note Takers (including support for Deaf/Hard of Hearing students, Speech-to-Text Reporting and electronic note taking) • Specialist Note Takers for Visually Impaired students, including Braille support • Specialist Mentors for students with Mental Health conditions • Specialist Mentors for students with Autism Spectrum Conditions • Specialist one-to-one Study Skills Support for students with Specific Learning Difficulties (SpLD), Autism Spectrum Conditions and Mental Health conditions • Specialist Support Professionals for students with sensory impairments, including deaf and visually impaired students • Diagnostic Assessors, where required These services help ensure students receive the support they need throughout their studies. British Sign Language (BSL) Interpreters are particularly important, as there are a limited number of providers available in the market.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/120879-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKG",
+        "cpv": "80400000, 85100000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [
+          "80000000"
+        ],
+        "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
+        "demo": false
+      },
+      {
+        "id": "fts-120466-2026",
+        "title": "Independent Living Support Service 2.0",
+        "authority": "London Borough of Newham",
+        "category": "Mental health",
+        "source": "FTS",
+        "noticeId": "120466-2026",
+        "published": "2026-12-18",
+        "deadline": "2027-03-04",
+        "value": 493000000,
+        "currency": "GBP",
+        "stage": "Pipeline",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "The London Borough of Newham is preparing to procure Home Care and Reablement Services under a Framework for a maximum term of 8 years. Preliminary Market Engagement was undertaken in May 2026 (UK2 ref: 2026/S 000-053198). The Authority currently anticipates publishing a Tender Notice in late January 2027. In advance of publishing the Invitation to Tender, the Authority is setting out further details on the planned requirements. This is intended to help interested suppliers prepare for the opportunity and ensure they can meet the expected requirements of the forthcoming procurement. Please note that the following requirements are indicative only and may be refined prior to the release of any formal tender documentation. Commissioning Intentions: We intend to help more residents remain independent within their own homes and communities for longer, whilst continuing to deliver value for money. The Authority is currently considering a Light Touch Framework arrangement with Lots and Sub-Lots. The final structure and procurement approach will be confirmed within the Tender Notice and procurement documents. The proposed Lot structure has been designed to balance resident outcomes, provider sustainability, market resilience and effective contract management. The model is based on analysis of current activity levels, projected future demand, geography and future service ambitions. Lot 1 - Reablement Services: Reablement services support people to regain the skills and confidence to live as independently as possible, often following a period of illness or a hospital stay. It includes support to relearn daily living tasks and manage personal care, such as washing, dressing and toileting. Timely access to reablement is a key preventative intervention, supporting recovery and reducing or delaying the need for ongoing care. The Authority is currently intending to award places on the Lot 1 framework to two (2) lead providers covering the North and South of the Borough and one contingency provider covering the whole borough. Lot 2 Long-Term Care - Adults with physical disabilities, sensory impairments and / or other long-term conditions: Home Care services support people to live safely, independently, and with dignity in their own homes. Services include personal care, such as assistance with washing, dressing and toileting, as well as support with everyday living tasks tailored to each individual's assessed needs. The Authority is currently intending to award places on the Lot 2 framework to six (6) neighbourhood-based lead providers, each covering one of the borough's six neighbourhoods, supported by five (5) borough-wide contingency providers. Lot 3 Long-Term Care - Specialist all-age services for autistic adults, children and young people and those with learning disabilities and / or mental health needs: Specialist Home Care services support people to live safely, independently, and with dignity in their own homes. Services include personal care, such as assistance with washing, dressing, and toileting. This service supports continuity between Children's and Adult Services whilst ensuring providers deliver specialist expertise. The Authority is currently intending to award places on the Lot 3 framework to two (2) lead providers covering the North and South of the Borough and two (2) borough-wide contingency providers. Potential Provider Requirements: interested suppliers will need to demonstrate they meet the Conditions of Participation. Failure to do so will result in the Tender being rejected. The full list of Conditions of Participation will be set out in the tender documents; however, the Authority’s current intention is for the Conditions of Participation to include the following (but Suppliers should note these are indicative only and may be refined prior to publication of the Tender Notice). 1. Care Quality Commission (CQC) Rating Suppliers will be required hold the requisite category of CQC registration (see below) rated \"Good\" or above to align with the proposed service delivery model. When considering ratings, the Authority intends to assess the Supplier’s branch in Newham, or which is closest to a specific postcode in the centre of Newham’s administrative area (such postcode to be confirmed in the tender documents). If the Supplier’s branch which is closest to the postcode has not yet been inspected by CQC and is therefore unrated, the Authority will assess the branch which is the next closest to the postcode. The Authority considers these requirements to be a proportionate and relevant means of assessing a Supplier’s capability and capacity to deliver the Services, having regard to the nature, scale, complexity and value of the Framework, including the Authority’s chosen contract model. To ensure service continuity for service users and to mitigate risk of service failure, the Authority considers that Suppliers must demonstrate at least a good level of compliance with their regulatory obligations. 2. Expanded CQC Registration Based on the proposed service design, the Authority anticipates that Suppliers will require CQC registration for categories of care which are aligned to that model, including: Lot 1: the following services/specialisms: •Personal Care • Caring for adults aged 65 and over • Caring for adults aged under 65 Lot 2: the following services / specialisms: •Personal Care •Caring for adults aged 65 and over •Dementia Lot 3: following services / specialisms: •Personal care •Caring for adults over 65 years old •Caring for adults under 65 years old •Caring for children (0 to 18 years old) •Learning disabilities •Mental health conditions 3. Local Office / Local Presence Suppliers will be required to have, or establish within three (3) months of contract commencement, a CQC-registered branch within Northeast London. The Authority considers this requirement necessary for contract management purposes and to ensure service users have access to the Supplier’s registered manager. This notice is issued for market awareness and early engagement only. It does not constitute a call for competition, a commitment to procure, or confirmation of the final requirements. Further details will be provided in the forthcoming procurement documents should the opportunity progress to tender stage.",
+        "tenderSummary": "The London Borough of Newham is preparing to procure Home Care and Reablement Services under a Framework for a maximum term of 8 years. Preliminary Market Engagement was undertaken in May 2026 (UK2 ref: 2026/S 000-053198). The Authority currently anticipates publishing a Tender Notice in late January 2027. In advance of publishing the Invitation to Tender, the Authority is setting out further details on the planned requirements. This is intended to help interested suppliers prepare for the opportunity and ensure they can meet the expected requirements of the forthcoming procurement. Please note that the following requirements are indicative only and may be refined prior to the release of any formal tender documentation. Commissioning Intentions: We intend to help more residents remain independent within their own homes and communities for longer, whilst continuing to deliver value for money. The Authority is currently considering a Light Touch Framework arrangement with Lots and Sub-Lots. The final structure and procurement approach will be confirmed within the Tender Notice and procurement documents. The proposed Lot structure has been designed to balance resident outcomes, provider sustainability, market resilience and effective contract management. The model is based on analysis of current activity levels, projected future demand, geography and future service ambitions. Lot 1 - Reablement Services: Reablement services support people to regain the skills and confidence to live as independently as possible, often following a period of illness or a hospital stay. It includes support to relearn daily living tasks and manage personal care, such as washing, dressing and toileting. Timely access to reablement is a key preventative intervention, supporting recovery and reducing or delaying the need for ongoing care. The Authority is currently intending to award places on the Lot 1 framework to two (2) lead providers covering the North and South of the Borough and one contingency provider covering the whole borough. Lot 2 Long-Term Care - Adults with physical disabilities, sensory impairments and / or other long-term conditions: Home Care services support people to live safely, independently, and with dignity in their own homes. Services include personal care, such as assistance with washing, dressing and toileting, as well as support with everyday living tasks tailored to each individual's assessed needs. The Authority is currently intending to award places on the Lot 2 framework to six (6) neighbourhood-based lead providers, each covering one of the borough's six neighbourhoods, supported by five (5) borough-wide contingency providers. Lot 3 Long-Term Care - Specialist all-age services for autistic adults, children and young people and those with learning disabilities and / or mental health needs: Specialist Home Care services support people to live safely, independently, and with dignity in their own homes. Services include personal care, such as assistance with washing, dressing, and toileting. This service supports continuity between Children's and Adult Services whilst ensuring providers deliver specialist expertise. The Authority is currently intending to award places on the Lot 3 framework to two (2) lead providers covering the North and South of the Borough and two (2) borough-wide contingency providers. Potential Provider Requirements: interested suppliers will need to demonstrate they meet the Conditions of Participation. Failure to do so will result in the Tender being rejected. The full list of Conditions of Participation will be set out in the tender documents; however, the Authority’s current intention is for the Conditions of Participation to include the following (but Suppliers should note these are indicative only and may be refined prior to publication of the Tender Notice). 1. Care Quality Commission (CQC) Rating Suppliers will be required hold the requisite category of CQC registration (see below) rated \"Good\" or above to align with the proposed service delivery model. When considering ratings, the Authority intends to assess the Supplier’s branch in Newham, or which is closest to a specific postcode in the centre of Newham’s administrative area (such postcode to be confirmed in the tender documents). If the Supplier’s branch which is closest to the postcode has not yet been inspected by CQC and is therefore unrated, the Authority will assess the branch which is the next closest to the postcode. The Authority considers these requirements to be a proportionate and relevant means of assessing a Supplier’s capability and capacity to deliver the Services, having regard to the nature, scale, complexity and value of the Framework, including the Authority’s chosen contract model. To ensure service continuity for service users and to mitigate risk of service failure, the Authority considers that Suppliers must demonstrate at least a good level of compliance with their regulatory obligations. 2. Expanded CQC Registration Based on the proposed service design, the Authority anticipates that Suppliers will require CQC registration for categories of care which are aligned to that model, including: Lot 1: the following services/specialisms: •Personal Care • Caring for adults aged 65 and over • Caring for adults aged under 65 Lot 2: the following services / specialisms: •Personal Care •Caring for adults aged 65 and over •Dementia Lot 3: following services / specialisms: •Personal care •Caring for adults over 65 years old •Caring for adults under 65 years old •Caring for children (0 to 18 years old) •Learning disabilities •Mental health conditions 3. Local Office / Local Presence Suppliers will be required to have, or establish within three (3) months of contract commencement, a CQC-registered branch within Northeast London. The Authority considers this requirement necessary for contract management purposes and to ensure service users have access to the Supplier’s registered manager. This notice is issued for market awareness and early engagement only. It does not constitute a call for competition, a commitment to procure, or confirmation of the final requirements. Further details will be provided in the forthcoming procurement documents should the opportunity progress to tender stage.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/120466-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKI41",
+        "cpv": "85000000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
+        "demo": false
+      },
+      {
         "id": "fts-116162-2026",
         "title": "Leisure and Wellbeing Services Contract",
         "authority": "Tameside Metropolitan Borough Council",
@@ -17306,42 +17830,42 @@
         "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
       }
     ],
-    "lastPartialUpdate": "2026-12-18T14:59:38.216Z"
+    "lastPartialUpdate": "2026-12-21T17:53:25.545Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
-    "attemptedAt": "2026-12-18T14:59:38.216Z",
+    "attemptId": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
+    "attemptedAt": "2026-12-21T17:53:25.545Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-12-18T14:59:38.216Z",
-    "retrievedCount": 22,
-    "totalCount": 427,
+    "lastSuccessfulUpdate": "2026-12-21T17:53:25.545Z",
+    "retrievedCount": 24,
+    "totalCount": 440,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-12-18T14:59:38.216Z",
-        "lastSuccessfulUpdate": "2026-12-18T14:59:38.216Z",
-        "lastAttemptAt": "2026-12-18T14:59:38.216Z",
+        "watermark": "2026-12-21T17:53:25.545Z",
+        "lastSuccessfulUpdate": "2026-12-21T17:53:25.545Z",
+        "lastAttemptAt": "2026-12-21T17:53:25.545Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-16T15:03:14.041Z",
-          "to": "2026-12-18T14:59:38.216Z"
+          "from": "2026-12-17T14:59:38.216Z",
+          "to": "2026-12-21T17:53:25.545Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-12-18T14:59:38.216Z",
-        "lastSuccessfulUpdate": "2026-12-18T14:59:38.216Z",
-        "lastAttemptAt": "2026-12-18T14:59:38.216Z",
+        "watermark": "2026-12-21T17:53:25.545Z",
+        "lastSuccessfulUpdate": "2026-12-21T17:53:25.545Z",
+        "lastAttemptAt": "2026-12-21T17:53:25.545Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-16T15:03:14.041Z",
-          "to": "2026-12-18T14:59:38.216Z"
+          "from": "2026-12-17T14:59:38.216Z",
+          "to": "2026-12-21T17:53:25.545Z"
         }
       }
     }
