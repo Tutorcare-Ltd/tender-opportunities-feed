@@ -2,44 +2,44 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-12-21T17:53:25.545Z",
-      "lastSuccessfulUpdate": "2026-12-21T17:53:25.545Z",
-      "lastAttemptAt": "2026-12-21T17:53:25.545Z",
+      "watermark": "2026-12-22T15:51:11.322Z",
+      "lastSuccessfulUpdate": "2026-12-22T15:51:11.322Z",
+      "lastAttemptAt": "2026-12-22T15:51:11.322Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-17T14:59:38.216Z",
-        "to": "2026-12-21T17:53:25.545Z"
+        "from": "2026-12-20T17:53:25.545Z",
+        "to": "2026-12-22T15:51:11.322Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-12-21T17:53:25.545Z",
-      "lastSuccessfulUpdate": "2026-12-21T17:53:25.545Z",
-      "lastAttemptAt": "2026-12-21T17:53:25.545Z",
+      "watermark": "2026-12-22T15:51:11.322Z",
+      "lastSuccessfulUpdate": "2026-12-22T15:51:11.322Z",
+      "lastAttemptAt": "2026-12-22T15:51:11.322Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-17T14:59:38.216Z",
-        "to": "2026-12-21T17:53:25.545Z"
+        "from": "2026-12-20T17:53:25.545Z",
+        "to": "2026-12-22T15:51:11.322Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
-    "lastSuccessfulUpdate": "2026-12-21T17:53:25.545Z",
+    "buildId": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178",
+    "lastSuccessfulUpdate": "2026-12-22T15:51:11.322Z",
     "interval": {
-      "from": "2026-12-17T14:59:38.216Z",
-      "to": "2026-12-21T17:53:25.545Z"
+      "from": "2026-12-20T17:53:25.545Z",
+      "to": "2026-12-22T15:51:11.322Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
-    "retrievedCount": 24,
-    "totalCount": 440,
+    "retrievedCount": 17,
+    "totalCount": 447,
     "sourceFailures": [],
     "records": [
       {
@@ -13247,7 +13247,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178"
       },
       {
         "id": "fts-120946-2026",
@@ -13286,7 +13287,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178"
       },
       {
         "id": "fts-120930-2026",
@@ -13325,7 +13327,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178"
       },
       {
         "id": "fts-120716-2026",
@@ -13364,7 +13367,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178"
       },
       {
         "id": "cf-ab874e3d-8108-4d21-b8ab-27e14840fbdc-925209",
@@ -13403,7 +13407,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178"
       },
       {
         "id": "fts-102062-2026",
@@ -16008,6 +16013,46 @@
         "updatedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46"
       },
       {
+        "id": "fts-121393-2026",
+        "title": "GM Trusted Adults and Mentoring Alliance",
+        "authority": "Greater Manchester Combined Authority",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "121393-2026",
+        "published": "2026-12-22",
+        "deadline": "2027-01-26",
+        "value": 1025000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          10,
+          0
+        ],
+        "description": "Greater Manchester Combined Authority's Violence Reduction Unit is seeking a provider to deliver the GM Trusted Adults and Mentoring Alliance across all ten Greater Manchester local authority areas. The service will provide targeted one-to-one mentoring and trusted adult support for children and young people aged 10-25 who are involved in, or at heightened risk of, serious youth violence, anti-social behaviour, exploitation or offending. The provider will deliver frontline support, coordinate referrals and matching, and develop and fund an alliance of grassroots, voluntary, community and specialist organisations. Delivery must be trauma-informed, culturally competent and underpinned by robust safeguarding, workforce supervision and quality assurance. The proposed contract runs from 1 May 2027 to 30 April 2029 with the option to extend for a further 12months subject to funding. An indicative funding of £1.5 million over three years, subject to funding availability to Integrated Settlement, governance and procurement approvals.",
+        "tenderSummary": "Greater Manchester Combined Authority's Violence Reduction Unit is seeking a provider to deliver the GM Trusted Adults and Mentoring Alliance across all ten Greater Manchester local authority areas. The service will provide targeted one-to-one mentoring and trusted adult support for children and young people aged 10-25 who are involved in, or at heightened risk of, serious youth violence, anti-social behaviour, exploitation or offending. The provider will deliver frontline support, coordinate referrals and matching, and develop and fund an alliance of grassroots, voluntary, community and specialist organisations. Delivery must be trauma-informed, culturally competent and underpinned by robust safeguarding, workforce supervision and quality assurance. The proposed contract runs from 1 May 2027 to 30 April 2029 with the option to extend for a further 12months subject to funding. An indicative funding of £1.5 million over three years, subject to funding availability to Integrated Settlement, governance and procurement approvals.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/121393-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKD3",
+        "cpv": "75200000, 85000000, 92000000, 98000000",
+        "matchedKeywords": [
+          "safeguarding",
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178",
+        "demo": false
+      },
+      {
         "id": "fts-121006-2026",
         "title": "Invitation to Tender for the Provision of Bikeability Delivery 2027-2029",
         "authority": "Sandwell Metropolitan Borough Council",
@@ -16048,7 +16093,8 @@
           "80510000"
         ],
         "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178"
       },
       {
         "id": "fts-104440-2026",
@@ -16693,7 +16739,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178"
       },
       {
         "id": "fts-120985-2026",
@@ -16732,7 +16779,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178"
       },
       {
         "id": "fts-120984-2026",
@@ -16771,6 +16819,126 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
+        "demo": false,
+        "updatedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178"
+      },
+      {
+        "id": "fts-121415-2026",
+        "title": "Aftercare Services for Victims of Rape and Sexual Assault - CPA/SPU/2961",
+        "authority": "Police and Crime Commissioner for Cheshire",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "121415-2026",
+        "published": "2026-12-22",
+        "deadline": "2027-01-29",
+        "value": 2625000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "Aftercare Services for Victims of Rape and Sexual Assault to commence 1st April 2027. On behalf of the Local Authorities, NHS England, the Police & Crime Commissioner for Cheshire (PCC) and the Chief Constable (CC); the PCC is looking to put in place an aftercare service for victims of rape or sexual assault in the Cheshire Constabulary policing area. The minimum requirements of the PCC, NHS England and Local Authorities are for a supplier to provide a solution for all ages incorporating a full time independent sexual violence advisor and initial counselling service within a multi-agency setting for those in the Cheshire constabulary policing area who have suffered sexual violence both within and outside of the criminal justice system, including non-recent cases. The service will need to incorporate: • An ageless community counselling and therapeutic service for those suffering rape and sexual abuse. • Specialist provision to meet the needs of children. • Independent Sexual Violence Advisor (ISVA) Service (conventional and specialist) • Delivery of training and awareness raising The requirements include but are not restricted to the following: • Safeguard individuals in Cheshire from sexual violence through minimising risks. • Enable service users to address the effects of sexual assault/rape and reduce repeat incidents/victimisation. • Provide a support service for anyone who has issues surrounding sexual assault or rape; to offer advice, counselling, family mediation and sign posting to other specific support services. • Support the service user though the criminal justice system, if court proceedings are involved. • To develop a person centred plan to address the needs of the individual to reduce service user's risk and improve their mental health, safety, well-being and independence for service users when identified as need. • To allow service users to provide feedback that is used to influence future service delivery. • To help enable individual service users to access their rights. The Provider must: • Participate in MARAC as appropriate. • Work in partnership with other service providers in the area (IDVA, Drug and Alcohol services etc.) • Work in close partnership with local safeguarding boards (adult and child). • Develop and work in partnership with CCG’s. • Develop effective relationships with other local charities operating in this sector to ensure the offer for service users is consistent. • Work within a multi-agency setting to provide a pro-active holistic service to all victims of sexual assault or violence who have been referred or self-referred to the aftercare service. • Work in partnership with the provider of forensic examination services and crisis care for Cheshire enabling a timely and seamless provision of care for victims and the sharing of information and good practice. • Deliver training and awareness raising to professionals and the public which contribute to local and sub-regional prevention work • Be an active part of the multi-agency safeguarding arena. • Deliver basic training on sexual assault and violence to practitioners in Cheshire (and refresh as required) • Undergo training and supervision to ensure specialist knowledge and continued professional development of staff. • Work within local guidance and information sharing arrangements. UK1 Pipeline Notice 2026/S 000-102803 refers The PCC confirms Conflicts Assessments by those involved have been completed, no mitigations are required at this stage. The PCC confirms that no pre-market engagement has taken place. The service is supported by funding from partners, details are available in the tender documents. Should partner funding change a variation to the services may be required to remain within the available funding. The incumbent provider has indicated they believe TUPE will apply, staffing information is available on completion of a Confidentiality and Non-Disclosure Agreement (form) - this is available with the tender documents. Gateway questions form part of this Tender along with the PSQ/Conditions of Participation and the Tender Evaluation Questions",
+        "tenderSummary": "Aftercare Services for Victims of Rape and Sexual Assault to commence 1st April 2027. On behalf of the Local Authorities, NHS England, the Police & Crime Commissioner for Cheshire (PCC) and the Chief Constable (CC); the PCC is looking to put in place an aftercare service for victims of rape or sexual assault in the Cheshire Constabulary policing area. The minimum requirements of the PCC, NHS England and Local Authorities are for a supplier to provide a solution for all ages incorporating a full time independent sexual violence advisor and initial counselling service within a multi-agency setting for those in the Cheshire constabulary policing area who have suffered sexual violence both within and outside of the criminal justice system, including non-recent cases. The service will need to incorporate: • An ageless community counselling and therapeutic service for those suffering rape and sexual abuse. • Specialist provision to meet the needs of children. • Independent Sexual Violence Advisor (ISVA) Service (conventional and specialist) • Delivery of training and awareness raising The requirements include but are not restricted to the following: • Safeguard individuals in Cheshire from sexual violence through minimising risks. • Enable service users to address the effects of sexual assault/rape and reduce repeat incidents/victimisation. • Provide a support service for anyone who has issues surrounding sexual assault or rape; to offer advice, counselling, family mediation and sign posting to other specific support services. • Support the service user though the criminal justice system, if court proceedings are involved. • To develop a person centred plan to address the needs of the individual to reduce service user's risk and improve their mental health, safety, well-being and independence for service users when identified as need. • To allow service users to provide feedback that is used to influence future service delivery. • To help enable individual service users to access their rights. The Provider must: • Participate in MARAC as appropriate. • Work in partnership with other service providers in the area (IDVA, Drug and Alcohol services etc.) • Work in close partnership with local safeguarding boards (adult and child). • Develop and work in partnership with CCG’s. • Develop effective relationships with other local charities operating in this sector to ensure the offer for service users is consistent. • Work within a multi-agency setting to provide a pro-active holistic service to all victims of sexual assault or violence who have been referred or self-referred to the aftercare service. • Work in partnership with the provider of forensic examination services and crisis care for Cheshire enabling a timely and seamless provision of care for victims and the sharing of information and good practice. • Deliver training and awareness raising to professionals and the public which contribute to local and sub-regional prevention work • Be an active part of the multi-agency safeguarding arena. • Deliver basic training on sexual assault and violence to practitioners in Cheshire (and refresh as required) • Undergo training and supervision to ensure specialist knowledge and continued professional development of staff. • Work within local guidance and information sharing arrangements. UK1 Pipeline Notice 2026/S 000-102803 refers The PCC confirms Conflicts Assessments by those involved have been completed, no mitigations are required at this stage. The PCC confirms that no pre-market engagement has taken place. The service is supported by funding from partners, details are available in the tender documents. Should partner funding change a variation to the services may be required to remain within the available funding. The incumbent provider has indicated they believe TUPE will apply, staffing information is available on completion of a Confidentiality and Non-Disclosure Agreement (form) - this is available with the tender documents. Gateway questions form part of this Tender along with the PSQ/Conditions of Participation and the Tender Evaluation Questions",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/121415-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKD6",
+        "cpv": "85000000, 85312310, 85312300, 85312320",
+        "matchedKeywords": [
+          "safeguarding"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178",
+        "demo": false
+      },
+      {
+        "id": "fts-121175-2026",
+        "title": "Perry Hall Multi Academy Trust - Catering Services Procurement",
+        "authority": "Perry Hall Multi Academy Trust",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "121175-2026",
+        "published": "2026-12-22",
+        "deadline": "2027-01-29",
+        "value": 5500000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "Please note PME has been carried out. Please see OCID ocds-h6vhtk-07840d. Description: Perry Hall Multi-Academy Trust intends to procure a contract for the provision of catering services and associated goods across schools within the Trust. The procurement is intended to support the continued delivery of high-quality, safe, nutritious and value-for-money school meals whilst promoting pupil wellbeing, healthy eating, inclusion and sustainability. The Trust currently operates across a number of schools and is reviewing its future catering arrangements in advance of the expiry of its current catering contract in July 2027 Perry Hall Multi-Academy Trust currently comprises 10 primary schools serving approximately 3500 pupils total, across Wolverhampton and surrounding areas. The Trust reserves the right to include additional schools that may join the Multi-Academy Trust during the lifetime of the contract. The scope is expected to include: • Daily meal preparation and service. • Free School Meals (FSM), Universal Infant Free School Meals (UIFSM) and paid meal provision. • Breakfast clubs, hospitality and special event catering. • Menu planning and nutritional compliance. • Food safety, allergen management and HACCP compliance. • Staffing, recruitment, training and workforce management. • Contract management, performance reporting and continuous improvement. • Sustainability initiatives, food waste reduction and responsible sourcing. • Engagement with pupils, parents, schools and Trust stakeholders. • Supply of associated catering consumables and ancillary goods where required. Suppliers will be expected to demonstrate: • Strong experience delivering school catering services within the education sector. • Robust safeguarding, food safety and allergen management arrangements. • Ability to improve meal uptake, customer satisfaction and nutritional outcomes. • Effective staffing resilience and mobilisation capability. • Strong reporting and contract management processes. • Commitment to social value, local employment opportunities and community benefits. • Environmental sustainability and responsible supply chain management. The Trust intends to use feedback received through its market engagement activity to help shape the final specification, performance framework, contract structure and evaluation methodology for the procurement. Particular emphasis will be placed on: • Food quality, nutritional standards and pupil experience. • Allergen management and statutory compliance. • Safeguarding and staff vetting requirements. • Service reliability and workforce resilience. • Contract performance management and continuous improvement. • Social value and sustainability outcomes. Perry Hall Multi-Academy Trust has appointed Altair Ltd to act as its official procurement agent for this tender, any and all clarifications must be submitted through InTend",
+        "tenderSummary": "Please note PME has been carried out. Please see OCID ocds-h6vhtk-07840d. Description: Perry Hall Multi-Academy Trust intends to procure a contract for the provision of catering services and associated goods across schools within the Trust. The procurement is intended to support the continued delivery of high-quality, safe, nutritious and value-for-money school meals whilst promoting pupil wellbeing, healthy eating, inclusion and sustainability. The Trust currently operates across a number of schools and is reviewing its future catering arrangements in advance of the expiry of its current catering contract in July 2027 Perry Hall Multi-Academy Trust currently comprises 10 primary schools serving approximately 3500 pupils total, across Wolverhampton and surrounding areas. The Trust reserves the right to include additional schools that may join the Multi-Academy Trust during the lifetime of the contract. The scope is expected to include: • Daily meal preparation and service. • Free School Meals (FSM), Universal Infant Free School Meals (UIFSM) and paid meal provision. • Breakfast clubs, hospitality and special event catering. • Menu planning and nutritional compliance. • Food safety, allergen management and HACCP compliance. • Staffing, recruitment, training and workforce management. • Contract management, performance reporting and continuous improvement. • Sustainability initiatives, food waste reduction and responsible sourcing. • Engagement with pupils, parents, schools and Trust stakeholders. • Supply of associated catering consumables and ancillary goods where required. Suppliers will be expected to demonstrate: • Strong experience delivering school catering services within the education sector. • Robust safeguarding, food safety and allergen management arrangements. • Ability to improve meal uptake, customer satisfaction and nutritional outcomes. • Effective staffing resilience and mobilisation capability. • Strong reporting and contract management processes. • Commitment to social value, local employment opportunities and community benefits. • Environmental sustainability and responsible supply chain management. The Trust intends to use feedback received through its market engagement activity to help shape the final specification, performance framework, contract structure and evaluation methodology for the procurement. Particular emphasis will be placed on: • Food quality, nutritional standards and pupil experience. • Allergen management and statutory compliance. • Safeguarding and staff vetting requirements. • Service reliability and workforce resilience. • Contract performance management and continuous improvement. • Social value and sustainability outcomes. Perry Hall Multi-Academy Trust has appointed Altair Ltd to act as its official procurement agent for this tender, any and all clarifications must be submitted through InTend",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/121175-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKG",
+        "cpv": "15800000, 55500000",
+        "matchedKeywords": [
+          "safeguarding",
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178",
+        "demo": false
+      },
+      {
+        "id": "fts-121161-2026",
+        "title": "Perry Hall Multi Academy Trust - Catering Services Procurement",
+        "authority": "Perry Hall Multi Academy Trust",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "121161-2026",
+        "published": "2026-12-22",
+        "deadline": "2027-01-29",
+        "value": 5500000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "Please note PME has been carried out. Please see OCID ocds-h6vhtk-07840d. Description: Perry Hall Multi-Academy Trust intends to procure a contract for the provision of catering services and associated goods across schools within the Trust. The procurement is intended to support the continued delivery of high-quality, safe, nutritious and value-for-money school meals whilst promoting pupil wellbeing, healthy eating, inclusion and sustainability. The Trust currently operates across a number of schools and is reviewing its future catering arrangements in advance of the expiry of its current catering contract in July 2027 Perry Hall Multi-Academy Trust currently comprises 10 primary schools serving approximately 3500 pupils total, across Wolverhampton and surrounding areas. The Trust reserves the right to include additional schools that may join the Multi-Academy Trust during the lifetime of the contract. The scope is expected to include: • Daily meal preparation and service. • Free School Meals (FSM), Universal Infant Free School Meals (UIFSM) and paid meal provision. • Breakfast clubs, hospitality and special event catering. • Menu planning and nutritional compliance. • Food safety, allergen management and HACCP compliance. • Staffing, recruitment, training and workforce management. • Contract management, performance reporting and continuous improvement. • Sustainability initiatives, food waste reduction and responsible sourcing. • Engagement with pupils, parents, schools and Trust stakeholders. • Supply of associated catering consumables and ancillary goods where required. Suppliers will be expected to demonstrate: • Strong experience delivering school catering services within the education sector. • Robust safeguarding, food safety and allergen management arrangements. • Ability to improve meal uptake, customer satisfaction and nutritional outcomes. • Effective staffing resilience and mobilisation capability. • Strong reporting and contract management processes. • Commitment to social value, local employment opportunities and community benefits. • Environmental sustainability and responsible supply chain management. The Trust intends to use feedback received through its market engagement activity to help shape the final specification, performance framework, contract structure and evaluation methodology for the procurement. Particular emphasis will be placed on: • Food quality, nutritional standards and pupil experience. • Allergen management and statutory compliance. • Safeguarding and staff vetting requirements. • Service reliability and workforce resilience. • Contract performance management and continuous improvement. • Social value and sustainability outcomes. Perry Hall Multi-Academy Trust has appointed Altair Ltd to act as its official procurement agent for this tender, any and all clarifications must be submitted through InTend",
+        "tenderSummary": "Please note PME has been carried out. Please see OCID ocds-h6vhtk-07840d. Description: Perry Hall Multi-Academy Trust intends to procure a contract for the provision of catering services and associated goods across schools within the Trust. The procurement is intended to support the continued delivery of high-quality, safe, nutritious and value-for-money school meals whilst promoting pupil wellbeing, healthy eating, inclusion and sustainability. The Trust currently operates across a number of schools and is reviewing its future catering arrangements in advance of the expiry of its current catering contract in July 2027 Perry Hall Multi-Academy Trust currently comprises 10 primary schools serving approximately 3500 pupils total, across Wolverhampton and surrounding areas. The Trust reserves the right to include additional schools that may join the Multi-Academy Trust during the lifetime of the contract. The scope is expected to include: • Daily meal preparation and service. • Free School Meals (FSM), Universal Infant Free School Meals (UIFSM) and paid meal provision. • Breakfast clubs, hospitality and special event catering. • Menu planning and nutritional compliance. • Food safety, allergen management and HACCP compliance. • Staffing, recruitment, training and workforce management. • Contract management, performance reporting and continuous improvement. • Sustainability initiatives, food waste reduction and responsible sourcing. • Engagement with pupils, parents, schools and Trust stakeholders. • Supply of associated catering consumables and ancillary goods where required. Suppliers will be expected to demonstrate: • Strong experience delivering school catering services within the education sector. • Robust safeguarding, food safety and allergen management arrangements. • Ability to improve meal uptake, customer satisfaction and nutritional outcomes. • Effective staffing resilience and mobilisation capability. • Strong reporting and contract management processes. • Commitment to social value, local employment opportunities and community benefits. • Environmental sustainability and responsible supply chain management. The Trust intends to use feedback received through its market engagement activity to help shape the final specification, performance framework, contract structure and evaluation methodology for the procurement. Particular emphasis will be placed on: • Food quality, nutritional standards and pupil experience. • Allergen management and statutory compliance. • Safeguarding and staff vetting requirements. • Service reliability and workforce resilience. • Contract performance management and continuous improvement. • Social value and sustainability outcomes. Perry Hall Multi-Academy Trust has appointed Altair Ltd to act as its official procurement agent for this tender, any and all clarifications must be submitted through InTend",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/121161-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKG",
+        "cpv": "15800000, 55500000",
+        "matchedKeywords": [
+          "safeguarding",
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178",
         "demo": false
       },
       {
@@ -16812,6 +16980,47 @@
         "addedBuild": "2026-12-09T23:25:56.713Z-1aac1a3b-9938-4acc-bb5b-8f2355a8d062",
         "demo": false,
         "updatedBuild": "2026-12-11T01:31:46.082Z-ae24435a-30ec-4a9a-b7fa-f9aae6e46b74"
+      },
+      {
+        "id": "fts-121331-2026",
+        "title": "Crisis Resilience Fund Service",
+        "authority": "Hull City Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "121331-2026",
+        "published": "2026-12-22",
+        "deadline": "2027-02-01",
+        "value": 120000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          14,
+          10,
+          14,
+          0
+        ],
+        "description": "Hull City Council (the Authority) are seeking interested parties for the provision of a Specialist Money Advice Service, a Money Management Service and a VCSE Training Program to provide an access route to immediate targeted financial support for the most vulnerable and, create an infrastructure to build a resilient service with community coordination and support. The tender is an open procedure consisting of a one stage process. The contract(s) is anticipated to commence April 2027 for 1 year with the option to extend for a period of 12 months on up to two occasions. Estimated contract value is £120,000.00 per annum. Total estimated contract(s) value including extension options is £360,000.00. The estimated value is given in good faith to assist tenderers in making their submissions, it should not be interpreted as an undertaking to purchase any goods, services or works to any particular value by the Authority and does not form part of the Contract. Further information is contained within the scope of tender documentation. Please ensure all tender submission documents are completed as detailed. Incomplete bids will be eliminated from further process.",
+        "tenderSummary": "Hull City Council (the Authority) are seeking interested parties for the provision of a Specialist Money Advice Service, a Money Management Service and a VCSE Training Program to provide an access route to immediate targeted financial support for the most vulnerable and, create an infrastructure to build a resilient service with community coordination and support. The tender is an open procedure consisting of a one stage process. The contract(s) is anticipated to commence April 2027 for 1 year with the option to extend for a period of 12 months on up to two occasions. Estimated contract value is £120,000.00 per annum. Total estimated contract(s) value including extension options is £360,000.00. The estimated value is given in good faith to assist tenderers in making their submissions, it should not be interpreted as an undertaking to purchase any goods, services or works to any particular value by the Authority and does not form part of the Contract. Further information is contained within the scope of tender documentation. Please ensure all tender submission documents are completed as detailed. Incomplete bids will be eliminated from further process.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/121331-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKE11",
+        "cpv": "75200000, 80500000, 80510000, 98000000, 98133100",
+        "matchedKeywords": [],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000",
+          "80510000"
+        ],
+        "addedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178",
+        "demo": false
       },
       {
         "id": "fts-114796-2026",
@@ -17138,6 +17347,47 @@
         "addedBuild": "2026-11-11T16:08:42.282Z-d0146cb1-5722-4af8-8f90-9cdcf4bbf99b",
         "demo": false,
         "updatedBuild": "2026-11-12T16:47:03.023Z-7caed4f6-2076-45fd-b0c1-4b0ae5ee573e"
+      },
+      {
+        "id": "fts-121540-2026",
+        "title": "WM5G Health Innovation Framework Agreement - First Reopening 2026",
+        "authority": "WM5G LIMITED",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "121540-2026",
+        "published": "2026-12-22",
+        "deadline": "2027-02-08",
+        "value": 30000000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          14,
+          10,
+          6,
+          0
+        ],
+        "description": "This opportunity constitutes the first annual reopening of the Health Innovation Framework. The framework procurement documents published under procurement reference ITT/001 provided for annual reopening to admit new providers. The original tender notice is: https://www.find-tender.service.gov.uk/Notice/043032-2025 The framework is anticipated to be opened annually though WM5G reserves the right to open individual lots outside this schedule if at any time a lot has fewer than 3 active suppliers. The Open Framework will allow Suppliers to bid for specific lots covering technology solutions, clinical service delivery, and management support. Suppliers can align their offers to lots such as Virtual Care Technology, Clinical Services for Virtual Care, Diagnostic Technology Enablement, Community Diagnostic Clinical Services, and Service Management. This flexible, compliant framework will enable WM5G to quickly procure and deliver high-quality, innovative solutions, product and services that enhance patient access, care quality, and service resilience. Due to technical issues, cabinet office and legal advice this has been issued as a new tender and not linked to the previous published tender but to confirm it is a re-opening and current suppliers are still on the Health Innovation Framework Agreement.",
+        "tenderSummary": "This opportunity constitutes the first annual reopening of the Health Innovation Framework. The framework procurement documents published under procurement reference ITT/001 provided for annual reopening to admit new providers. The original tender notice is: https://www.find-tender.service.gov.uk/Notice/043032-2025 The framework is anticipated to be opened annually though WM5G reserves the right to open individual lots outside this schedule if at any time a lot has fewer than 3 active suppliers. The Open Framework will allow Suppliers to bid for specific lots covering technology solutions, clinical service delivery, and management support. Suppliers can align their offers to lots such as Virtual Care Technology, Clinical Services for Virtual Care, Diagnostic Technology Enablement, Community Diagnostic Clinical Services, and Service Management. This flexible, compliant framework will enable WM5G to quickly procure and deliver high-quality, innovative solutions, product and services that enhance patient access, care quality, and service resilience. Due to technical issues, cabinet office and legal advice this has been issued as a new tender and not linked to the previous published tender but to confirm it is a re-opening and current suppliers are still on the Health Innovation Framework Agreement.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/121540-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "48100000, 85100000, 72221000, 72224000, 72227000, 33100000, 33000000, 85321000, 72220000, 72240000, 72300000, 80510000",
+        "matchedKeywords": [],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000",
+          "80510000"
+        ],
+        "addedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178",
+        "demo": false
       },
       {
         "id": "fts-117780-2026",
@@ -17629,7 +17879,8 @@
           "80000000"
         ],
         "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178"
       },
       {
         "id": "fts-120466-2026",
@@ -17668,6 +17919,45 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
+        "demo": false
+      },
+      {
+        "id": "fts-121463-2026",
+        "title": "HR Support and Health and Safety Support Services",
+        "authority": "Stotfold Town Council",
+        "category": "Fire safety",
+        "source": "FTS",
+        "noticeId": "121463-2026",
+        "published": "2026-12-22",
+        "deadline": "2027-03-05",
+        "value": 50000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "Stotfold Town Council invites tenders from suitably qualified providers for two lots. Lot 1 is HR Support and Lot 2 is Health and Safety Support. Tenderers may bid for either lot or both, and the Council may award each lot to a different provider. Lot 1 covers HR advice, employee relations, case management, recruitment, contracts and policies, pay and conditions, training and reporting. It includes a first-year review of all employment contracts against the NJC Green Book and a review of the Council's pay scales. Lot 2 covers competent-person health and safety advice, audits and inspections, risk assessment, fire safety, incident and RIDDOR support, contractor management, events, training and reporting. It includes an annual audit with inspections of the town council sites.",
+        "tenderSummary": "Stotfold Town Council invites tenders from suitably qualified providers for two lots. Lot 1 is HR Support and Lot 2 is Health and Safety Support. Tenderers may bid for either lot or both, and the Council may award each lot to a different provider. Lot 1 covers HR advice, employee relations, case management, recruitment, contracts and policies, pay and conditions, training and reporting. It includes a first-year review of all employment contracts against the NJC Green Book and a review of the Council's pay scales. Lot 2 covers competent-person health and safety advice, audits and inspections, risk assessment, fire safety, incident and RIDDOR support, contractor management, events, training and reporting. It includes an annual audit with inspections of the town council sites.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-28189",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "79414000, 71317200, 71317210",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178",
         "demo": false
       },
       {
@@ -17830,42 +18120,42 @@
         "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
       }
     ],
-    "lastPartialUpdate": "2026-12-21T17:53:25.545Z"
+    "lastPartialUpdate": "2026-12-22T15:51:11.322Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
-    "attemptedAt": "2026-12-21T17:53:25.545Z",
+    "attemptId": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178",
+    "attemptedAt": "2026-12-22T15:51:11.322Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-12-21T17:53:25.545Z",
-    "retrievedCount": 24,
-    "totalCount": 440,
+    "lastSuccessfulUpdate": "2026-12-22T15:51:11.322Z",
+    "retrievedCount": 17,
+    "totalCount": 447,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-12-21T17:53:25.545Z",
-        "lastSuccessfulUpdate": "2026-12-21T17:53:25.545Z",
-        "lastAttemptAt": "2026-12-21T17:53:25.545Z",
+        "watermark": "2026-12-22T15:51:11.322Z",
+        "lastSuccessfulUpdate": "2026-12-22T15:51:11.322Z",
+        "lastAttemptAt": "2026-12-22T15:51:11.322Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-17T14:59:38.216Z",
-          "to": "2026-12-21T17:53:25.545Z"
+          "from": "2026-12-20T17:53:25.545Z",
+          "to": "2026-12-22T15:51:11.322Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-12-21T17:53:25.545Z",
-        "lastSuccessfulUpdate": "2026-12-21T17:53:25.545Z",
-        "lastAttemptAt": "2026-12-21T17:53:25.545Z",
+        "watermark": "2026-12-22T15:51:11.322Z",
+        "lastSuccessfulUpdate": "2026-12-22T15:51:11.322Z",
+        "lastAttemptAt": "2026-12-22T15:51:11.322Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-17T14:59:38.216Z",
-          "to": "2026-12-21T17:53:25.545Z"
+          "from": "2026-12-20T17:53:25.545Z",
+          "to": "2026-12-22T15:51:11.322Z"
         }
       }
     }
