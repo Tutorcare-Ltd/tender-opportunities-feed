@@ -2,44 +2,44 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-12-22T15:51:11.322Z",
-      "lastSuccessfulUpdate": "2026-12-22T15:51:11.322Z",
-      "lastAttemptAt": "2026-12-22T15:51:11.322Z",
+      "watermark": "2026-12-23T15:46:26.219Z",
+      "lastSuccessfulUpdate": "2026-12-23T15:46:26.219Z",
+      "lastAttemptAt": "2026-12-23T15:46:26.219Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-20T17:53:25.545Z",
-        "to": "2026-12-22T15:51:11.322Z"
+        "from": "2026-12-21T15:51:11.322Z",
+        "to": "2026-12-23T15:46:26.219Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-12-22T15:51:11.322Z",
-      "lastSuccessfulUpdate": "2026-12-22T15:51:11.322Z",
-      "lastAttemptAt": "2026-12-22T15:51:11.322Z",
+      "watermark": "2026-12-23T15:46:26.219Z",
+      "lastSuccessfulUpdate": "2026-12-23T15:46:26.219Z",
+      "lastAttemptAt": "2026-12-23T15:46:26.219Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-20T17:53:25.545Z",
-        "to": "2026-12-22T15:51:11.322Z"
+        "from": "2026-12-21T15:51:11.322Z",
+        "to": "2026-12-23T15:46:26.219Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178",
-    "lastSuccessfulUpdate": "2026-12-22T15:51:11.322Z",
+    "buildId": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5",
+    "lastSuccessfulUpdate": "2026-12-23T15:46:26.219Z",
     "interval": {
-      "from": "2026-12-20T17:53:25.545Z",
-      "to": "2026-12-22T15:51:11.322Z"
+      "from": "2026-12-21T15:51:11.322Z",
+      "to": "2026-12-23T15:46:26.219Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
-    "retrievedCount": 17,
-    "totalCount": 447,
+    "retrievedCount": 13,
+    "totalCount": 452,
     "sourceFailures": [],
     "records": [
       {
@@ -6227,6 +6227,47 @@
         "addedBuild": "2026-11-10T16:24:50.988Z-927eded9-da7f-4f17-b9df-0770a591d4e1",
         "demo": false,
         "updatedBuild": "2026-11-12T16:47:03.023Z-7caed4f6-2076-45fd-b0c1-4b0ae5ee573e"
+      },
+      {
+        "id": "cf-29a4803e-1a0e-4489-8259-96a3cf4c03cd-925521",
+        "title": "Academic Partnership",
+        "authority": "Cabinet Office",
+        "category": "Learning & development",
+        "source": "Contracts Finder",
+        "noticeId": "29a4803e-1a0e-4489-8259-96a3cf4c03cd-925521",
+        "published": "2026-12-23",
+        "deadline": "2026-11-30",
+        "value": 144000,
+        "currency": "GBP",
+        "stage": "Recently closed",
+        "scores": [
+          14,
+          14,
+          10,
+          14,
+          0
+        ],
+        "description": "The Cabinet Office (COBR Directorate) has awarded a call-off contract under the Crown Commercial Service RM6219 Learning and Training Services Dynamic Purchasing System (DPS) to the University of Oxford, acting through its Blavatnik School of Government. The contract is for the co-design and delivery of a bespoke, three-day residential executive crisis leadership programme. The pilot programme will bring together Senior Civil Servants and C-suite executives to explore crisis management doctrine, decision-making under pressure, resilience, and crisis simulation exercises within an academic environment. The full-service fee covers programme design, academic faculty and guest speakers, teaching facilities in Oxford, materials, and residential accommodation and catering for up to 25 participants (with an option for up to 30 participants).",
+        "tenderSummary": "The Cabinet Office (COBR Directorate) has awarded a call-off contract under the Crown Commercial Service RM6219 Learning and Training Services Dynamic Purchasing System (DPS) to the University of Oxford, acting through its Blavatnik School of Government. The contract is for the co-design and delivery of a bespoke, three-day residential executive crisis leadership programme. The pilot programme will bring together Senior Civil Servants and C-suite executives to explore crisis management doctrine, decision-making under pressure, resilience, and crisis simulation exercises within an academic environment. The full-service fee covers programme design, academic faculty and guest speakers, teaching facilities in Oxford, materials, and residential accommodation and catering for up to 25 participants (with an option for up to 30 participants).",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "2026-12-09 to 2027-03-31",
+        "url": "https://www.contractsfinder.service.gov.uk/Notice/29a4803e-1a0e-4489-8259-96a3cf4c03cd",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "United Kingdom / to confirm",
+        "cpv": "80511000",
+        "matchedKeywords": [],
+        "matchedCpvCodes": [
+          "80000000",
+          "80500000",
+          "80510000"
+        ],
+        "addedBuild": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5",
+        "demo": false
       },
       {
         "id": "fts-101456-2026",
@@ -13248,7 +13289,7 @@
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
         "demo": false,
-        "updatedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178"
+        "updatedBuild": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5"
       },
       {
         "id": "fts-120946-2026",
@@ -16050,7 +16091,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5"
       },
       {
         "id": "fts-121006-2026",
@@ -16859,7 +16901,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5"
       },
       {
         "id": "fts-121175-2026",
@@ -16899,7 +16942,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5"
       },
       {
         "id": "fts-121161-2026",
@@ -16939,6 +16983,46 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178",
+        "demo": false,
+        "updatedBuild": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5"
+      },
+      {
+        "id": "fts-121852-2026",
+        "title": "Invitation to Tender for the Provision of a Brand Development and Strategic Market Services",
+        "authority": "Bolsover District Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "121852-2026",
+        "published": "2026-12-23",
+        "deadline": "2027-01-29",
+        "value": 140000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "Bolsover Disctrict Council is seeking a Partner to deliver a Brand Development and Strategic Market Services on behalf of the Bolsover Partnership. Bolsover Partnership brings together organisations and stakeholders from across Bolsover District to work collectively on the issues and opportunities that matter most to local people. Through collaboration, shared priorities and coordinated activity, the Partnership aims to improve outcomes for residents, strengthen communities and support the long-term prosperity, health and wellbeing of the district. The Partnership currently operates across six key thematic priorities: 1. Children and Young People 2. Health and Wellbeing 3. Housing, Environment and Net Zero 4. Culture and Place 5. Community Safety 6. Skills and Employment Within Health and Wellbeing, the On the Move Strategy is an important delivery strand focused on increasing physical activity, encouraging healthier lifestyles and improving wellbeing across the district. Bolsover Partnership now wishes to strengthen the way it presents and communicates its work. We are therefore seeking to appoint an experienced full-service marketing agency to develop a clear and recognisable Bolsover Partnership brand and an accompanying marketing and communications strategy. The appointed agency must demonstrate a strong track record of turning strategy into action, particularly within public sector, community, partnership or place-based environments. We are not seeking an unnecessarily complex theoretical marketing strategy. We want a solution that is clear, creative, affordable, achievable and capable of being delivered. The Opportunity Bolsover Partnership has a broad remit, multiple stakeholders and a diverse range of audiences. This creates both an opportunity and a communications challenge. The Partnership needs an identity and communications framework that brings its work together without losing the individual purpose and personality of its six thematic priorities. The successful agency will help create a coherent story for the Partnership and establish a brand architecture that residents, communities, businesses and partner organisations can understand and recognise. The commission should provide the Partnership with the tools to move confidently from strategy to implementation. Our ambition is to create a brand and marketing approach that works in the real world: on a social media feed, at a community event, in a school, within a workplace, at a leisure centre, on printed material or when communicated by one of our partner organisations This procurement is for a below-threshold contract and is reserved by supplier location in accordance with UK public procurement policy. Participation in this tender process is restricted exclusively to suppliers based within a 5-mile radius of the boundary of the Bolsover District. To be eligible to submit a tender and be awarded this contract, a supplier must be based or established within the specified geographical area and have substantive business operations there. Simply maintaining a registered office, PO Box, or virtual address within the area without substantive operational activity does not meet this requirement.",
+        "tenderSummary": "Bolsover Disctrict Council is seeking a Partner to deliver a Brand Development and Strategic Market Services on behalf of the Bolsover Partnership. Bolsover Partnership brings together organisations and stakeholders from across Bolsover District to work collectively on the issues and opportunities that matter most to local people. Through collaboration, shared priorities and coordinated activity, the Partnership aims to improve outcomes for residents, strengthen communities and support the long-term prosperity, health and wellbeing of the district. The Partnership currently operates across six key thematic priorities: 1. Children and Young People 2. Health and Wellbeing 3. Housing, Environment and Net Zero 4. Culture and Place 5. Community Safety 6. Skills and Employment Within Health and Wellbeing, the On the Move Strategy is an important delivery strand focused on increasing physical activity, encouraging healthier lifestyles and improving wellbeing across the district. Bolsover Partnership now wishes to strengthen the way it presents and communicates its work. We are therefore seeking to appoint an experienced full-service marketing agency to develop a clear and recognisable Bolsover Partnership brand and an accompanying marketing and communications strategy. The appointed agency must demonstrate a strong track record of turning strategy into action, particularly within public sector, community, partnership or place-based environments. We are not seeking an unnecessarily complex theoretical marketing strategy. We want a solution that is clear, creative, affordable, achievable and capable of being delivered. The Opportunity Bolsover Partnership has a broad remit, multiple stakeholders and a diverse range of audiences. This creates both an opportunity and a communications challenge. The Partnership needs an identity and communications framework that brings its work together without losing the individual purpose and personality of its six thematic priorities. The successful agency will help create a coherent story for the Partnership and establish a brand architecture that residents, communities, businesses and partner organisations can understand and recognise. The commission should provide the Partnership with the tools to move confidently from strategy to implementation. Our ambition is to create a brand and marketing approach that works in the real world: on a social media feed, at a community event, in a school, within a workplace, at a leisure centre, on printed material or when communicated by one of our partner organisations This procurement is for a below-threshold contract and is reserved by supplier location in accordance with UK public procurement policy. Participation in this tender process is restricted exclusively to suppliers based within a 5-mile radius of the boundary of the Bolsover District. To be eligible to submit a tender and be awarded this contract, a supplier must be based or established within the specified geographical area and have substantive business operations there. Simply maintaining a registered office, PO Box, or virtual address within the area without substantive operational activity does not meet this requirement.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://supplier.in-tend.co.uk/bolsoverdc/home",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKF12",
+        "cpv": "79300000, 79400000, 79900000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5",
         "demo": false
       },
       {
@@ -17020,7 +17104,8 @@
           "80510000"
         ],
         "addedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5"
       },
       {
         "id": "fts-114796-2026",
@@ -17309,6 +17394,45 @@
         "updatedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65"
       },
       {
+        "id": "fts-121850-2026",
+        "title": "Fire Risk Assessments",
+        "authority": "GREENSQUAREACCORD LIMITED",
+        "category": "Fire safety",
+        "source": "FTS",
+        "noticeId": "121850-2026",
+        "published": "2026-12-23",
+        "deadline": "2027-02-05",
+        "value": 0,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "To provide a Fire Risk Consultancy Service which includes completing Enhanced Type 1, Type 3, Type 2 and Type 4 fire risk assessments to all buildings for which GSA is the Responsible Person. A consultancy / fire engineering service shall also be included. This is to include the provision of Fire Safety Risk Management Software to enable live management of FRA actions, performance data, customer FRA function and ability to connect to GSA systems via an API.",
+        "tenderSummary": "To provide a Fire Risk Consultancy Service which includes completing Enhanced Type 1, Type 3, Type 2 and Type 4 fire risk assessments to all buildings for which GSA is the Responsible Person. A consultancy / fire engineering service shall also be included. This is to include the provision of Fire Safety Risk Management Software to enable live management of FRA actions, performance data, customer FRA function and ability to connect to GSA systems via an API.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/121850-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKC, UKD, UKE, UKF, UKG, UKH, UKI, UKJ, UKK",
+        "cpv": "90711100",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5",
+        "demo": false
+      },
+      {
         "id": "fts-107124-2026",
         "title": "Maintenance and Replacement of Compressors and Driers across the London Underground Estate",
         "authority": "Transport for London",
@@ -17387,7 +17511,8 @@
           "80510000"
         ],
         "addedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5"
       },
       {
         "id": "fts-117780-2026",
@@ -17636,6 +17761,45 @@
         "addedBuild": "2026-12-18T14:59:38.216Z-f19297a9-85c0-4f29-a359-dd805781ca65",
         "demo": false,
         "updatedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46"
+      },
+      {
+        "id": "fts-121919-2026",
+        "title": "Fire Risk Assessent and Fire Consultancy Services",
+        "authority": "Oldham Metropolitan Borough Council",
+        "category": "Fire safety",
+        "source": "FTS",
+        "noticeId": "121919-2026",
+        "published": "2026-12-23",
+        "deadline": "2027-02-15",
+        "value": 224000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "The Contractor shall undertake: • Comprehensive Fire Risk Assessments (FRAs): Conducting suitable and sufficient fire risk assessments across instructed Council buildings and sites, including primary schools only where separately commissioned through the Property Services SLA. All assessments and reports shall be completed in accordance with the methodology and technical requirements stated in the Particular Specification, including PAS 79-1 or its current replacement where applicable. • Fire Consultancy Advice: Providing expert, ad-hoc, and strategic fire safety consultancy advice to assist the Council in mitigating risks, interpreting legislation, and managing complex building safety issues. • Provision of Marked-Up Fire Safety & Evacuation Plans: Supplying detailed, schematics and floor plan mark-ups highlighting fire assets, utility isolations, and egress routes (specific deliverables are scaled by building size bandings detailed in the separate specification/pricing document). • On-Site Fire Warden Walk-Through Practical Training: Delivering site-specific, practical walk-through training for designated fire wardens. This can be conducted either as a same-day add-on following the FRA site survey or as a scheduled, stand-alone follow-up session.",
+        "tenderSummary": "The Contractor shall undertake: • Comprehensive Fire Risk Assessments (FRAs): Conducting suitable and sufficient fire risk assessments across instructed Council buildings and sites, including primary schools only where separately commissioned through the Property Services SLA. All assessments and reports shall be completed in accordance with the methodology and technical requirements stated in the Particular Specification, including PAS 79-1 or its current replacement where applicable. • Fire Consultancy Advice: Providing expert, ad-hoc, and strategic fire safety consultancy advice to assist the Council in mitigating risks, interpreting legislation, and managing complex building safety issues. • Provision of Marked-Up Fire Safety & Evacuation Plans: Supplying detailed, schematics and floor plan mark-ups highlighting fire assets, utility isolations, and egress routes (specific deliverables are scaled by building size bandings detailed in the separate specification/pricing document). • On-Site Fire Warden Walk-Through Practical Training: Delivering site-specific, practical walk-through training for designated fire wardens. This can be conducted either as a same-day add-on following the FRA site survey or as a scheduled, stand-alone follow-up session.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://procontract.due-north.com/Advert?advertId=88adf335-6dfd-f111-8147-6045bdf14b1f",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKD37",
+        "cpv": "71317200, 71317210",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5",
+        "demo": false
       },
       {
         "id": "fts-117918-2026",
@@ -17958,7 +18122,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5"
       },
       {
         "id": "fts-116162-2026",
@@ -18118,44 +18283,84 @@
         "addedBuild": "2026-12-12T01:29:22.303Z-9d232863-62a6-4717-914f-6ab8b52b9ad9",
         "demo": false,
         "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
+      },
+      {
+        "id": "fts-121612-2026",
+        "title": "The Provision of Secure Transport For Children and Young People",
+        "authority": "Rhondda Cynon Taf CBC",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "121612-2026",
+        "published": "2026-12-22",
+        "deadline": "2030-12-20",
+        "value": 16666.67,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          14,
+          18,
+          18,
+          6,
+          0
+        ],
+        "description": "A streamlined national approach to commissioning arrangements for the secure transport of children and young people has been developed through the establishment of a Preferred Provider Framework on behalf of all 22 Local Authorities in Wales. The framework aims to provide a consistent, compliant and child-centred approach to the commissioning of secure transport services across Wales. This service is intended for providers with the skills, experience and safeguarding arrangements necessary to safely transport children and young people who may present with significant emotional, behavioural, welfare, or safeguarding needs, resulting in a risk to themselves or others, which likely require restrictions on their freedom of movement. The service is not comparable to standard passenger transport and requires an understanding and implementation of the Restrictive Practice Framework, with a child-centred approach, supported by robust risk assessment, planning, and appropriately trained staff. Benefits of joining the Preferred Provider Framework include: • A single application process providing access to commissioning opportunities from all 22 Local Authorities in Wales. • A clear referral and commissioning process, with contractual protection and support. • Standard terms and conditions. • Agreed safeguarding expectations and transport planning arrangements. • Structured responses to emergencies and unplanned situations. • Pre-agreed rates and pricing. Applications are invited from suitably qualified providers with the experience, expertise, and safeguarding arrangements necessary to deliver secure transport services. Applicants will be required to demonstrate their ability to provide safe, effective, and child-centred transport services for children and young people assessed as posing risk of harm to themselves or others, together with their operational capability and relevant experience, as part of the evaluation process.",
+        "tenderSummary": "A streamlined national approach to commissioning arrangements for the secure transport of children and young people has been developed through the establishment of a Preferred Provider Framework on behalf of all 22 Local Authorities in Wales. The framework aims to provide a consistent, compliant and child-centred approach to the commissioning of secure transport services across Wales. This service is intended for providers with the skills, experience and safeguarding arrangements necessary to safely transport children and young people who may present with significant emotional, behavioural, welfare, or safeguarding needs, resulting in a risk to themselves or others, which likely require restrictions on their freedom of movement. The service is not comparable to standard passenger transport and requires an understanding and implementation of the Restrictive Practice Framework, with a child-centred approach, supported by robust risk assessment, planning, and appropriately trained staff. Benefits of joining the Preferred Provider Framework include: • A single application process providing access to commissioning opportunities from all 22 Local Authorities in Wales. • A clear referral and commissioning process, with contractual protection and support. • Standard terms and conditions. • Agreed safeguarding expectations and transport planning arrangements. • Structured responses to emergencies and unplanned situations. • Pre-agreed rates and pricing. Applications are invited from suitably qualified providers with the experience, expertise, and safeguarding arrangements necessary to deliver secure transport services. Applicants will be required to demonstrate their ability to provide safe, effective, and child-centred transport services for children and young people assessed as posing risk of harm to themselves or others, together with their operational capability and relevant experience, as part of the evaluation process.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://etenderwales.ukp.app.jaggaer.com/home.html",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKL15",
+        "cpv": "75200000",
+        "matchedKeywords": [
+          "safeguarding",
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5",
+        "demo": false
       }
     ],
-    "lastPartialUpdate": "2026-12-22T15:51:11.322Z"
+    "lastPartialUpdate": "2026-12-23T15:46:26.219Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178",
-    "attemptedAt": "2026-12-22T15:51:11.322Z",
+    "attemptId": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5",
+    "attemptedAt": "2026-12-23T15:46:26.219Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-12-22T15:51:11.322Z",
-    "retrievedCount": 17,
-    "totalCount": 447,
+    "lastSuccessfulUpdate": "2026-12-23T15:46:26.219Z",
+    "retrievedCount": 13,
+    "totalCount": 452,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-12-22T15:51:11.322Z",
-        "lastSuccessfulUpdate": "2026-12-22T15:51:11.322Z",
-        "lastAttemptAt": "2026-12-22T15:51:11.322Z",
+        "watermark": "2026-12-23T15:46:26.219Z",
+        "lastSuccessfulUpdate": "2026-12-23T15:46:26.219Z",
+        "lastAttemptAt": "2026-12-23T15:46:26.219Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-20T17:53:25.545Z",
-          "to": "2026-12-22T15:51:11.322Z"
+          "from": "2026-12-21T15:51:11.322Z",
+          "to": "2026-12-23T15:46:26.219Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-12-22T15:51:11.322Z",
-        "lastSuccessfulUpdate": "2026-12-22T15:51:11.322Z",
-        "lastAttemptAt": "2026-12-22T15:51:11.322Z",
+        "watermark": "2026-12-23T15:46:26.219Z",
+        "lastSuccessfulUpdate": "2026-12-23T15:46:26.219Z",
+        "lastAttemptAt": "2026-12-23T15:46:26.219Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-20T17:53:25.545Z",
-          "to": "2026-12-22T15:51:11.322Z"
+          "from": "2026-12-21T15:51:11.322Z",
+          "to": "2026-12-23T15:46:26.219Z"
         }
       }
     }
