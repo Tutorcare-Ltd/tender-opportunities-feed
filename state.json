@@ -2,44 +2,44 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-12-23T15:46:26.219Z",
-      "lastSuccessfulUpdate": "2026-12-23T15:46:26.219Z",
-      "lastAttemptAt": "2026-12-23T15:46:26.219Z",
+      "watermark": "2026-12-24T15:41:30.465Z",
+      "lastSuccessfulUpdate": "2026-12-24T15:41:30.465Z",
+      "lastAttemptAt": "2026-12-24T15:41:30.465Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-21T15:51:11.322Z",
-        "to": "2026-12-23T15:46:26.219Z"
+        "from": "2026-12-22T15:46:26.219Z",
+        "to": "2026-12-24T15:41:30.465Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-12-23T15:46:26.219Z",
-      "lastSuccessfulUpdate": "2026-12-23T15:46:26.219Z",
-      "lastAttemptAt": "2026-12-23T15:46:26.219Z",
+      "watermark": "2026-12-24T15:41:30.465Z",
+      "lastSuccessfulUpdate": "2026-12-24T15:41:30.465Z",
+      "lastAttemptAt": "2026-12-24T15:41:30.465Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-21T15:51:11.322Z",
-        "to": "2026-12-23T15:46:26.219Z"
+        "from": "2026-12-22T15:46:26.219Z",
+        "to": "2026-12-24T15:41:30.465Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5",
-    "lastSuccessfulUpdate": "2026-12-23T15:46:26.219Z",
+    "buildId": "2026-12-24T15:41:30.465Z-cbfaf71e-4c93-4058-be60-c3e6bc0fe11d",
+    "lastSuccessfulUpdate": "2026-12-24T15:41:30.465Z",
     "interval": {
-      "from": "2026-12-21T15:51:11.322Z",
-      "to": "2026-12-23T15:46:26.219Z"
+      "from": "2026-12-22T15:46:26.219Z",
+      "to": "2026-12-24T15:41:30.465Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
-    "retrievedCount": 13,
-    "totalCount": 452,
+    "retrievedCount": 8,
+    "totalCount": 455,
     "sourceFailures": [],
     "records": [
       {
@@ -6267,7 +6267,8 @@
           "80510000"
         ],
         "addedBuild": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-24T15:41:30.465Z-cbfaf71e-4c93-4058-be60-c3e6bc0fe11d"
       },
       {
         "id": "fts-101456-2026",
@@ -14776,6 +14777,45 @@
         "updatedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46"
       },
       {
+        "id": "fts-122161-2026",
+        "title": "Asbestos Remediation Services and Air Monitoring Framework",
+        "authority": "Bristol City Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "122161-2026",
+        "published": "2026-12-23",
+        "deadline": "2027-01-15",
+        "value": 3500000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          6,
+          0
+        ],
+        "description": "Asbestos Remediation Services and Air Monitoring Framework Bristol City Council undertakes works to approximately 1200 void properties per year. A large amount of Council stock is still known to contain asbestos-containing materials (ACMs). The Council's direct labour organisation (DLO) workforce do not undertake any ACM removals or work on these products in any capacity. There is an ongoing need for external contractors to carry out this work. Dwellings will vary in age and condition and The Contractor will need to allow for this. Access to properties and within properties will vary and The Contractor will also need to allow for this. The framework will be made up of two lots: - Lot 1 Asbestos Remediation Services - Lot 2 Asbestos Air Testing and Four-Stage Clearance Services",
+        "tenderSummary": "Asbestos Remediation Services and Air Monitoring Framework Bristol City Council undertakes works to approximately 1200 void properties per year. A large amount of Council stock is still known to contain asbestos-containing materials (ACMs). The Council's direct labour organisation (DLO) workforce do not undertake any ACM removals or work on these products in any capacity. There is an ongoing need for external contractors to carry out this work. Dwellings will vary in age and condition and The Contractor will need to allow for this. Access to properties and within properties will vary and The Contractor will also need to allow for this. The framework will be made up of two lots: - Lot 1 Asbestos Remediation Services - Lot 2 Asbestos Air Testing and Four-Stage Clearance Services",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://procontract.due-north.com/Advert?advertId=104c8b43-effe-f111-8147-6045bdf14b1f",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKK11",
+        "cpv": "45262660, 90650000",
+        "matchedKeywords": [
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-24T15:41:30.465Z-cbfaf71e-4c93-4058-be60-c3e6bc0fe11d",
+        "demo": false
+      },
+      {
         "id": "fts-112553-2026",
         "title": "UKRI-6071 Underground Gas Network & Associated Services",
         "authority": "UK Research & Innovation (UKRI)",
@@ -15652,6 +15692,45 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-21T17:53:25.545Z-93d6bdbe-aa16-44ea-b5dc-b19293278b46",
+        "demo": false
+      },
+      {
+        "id": "fts-122261-2026",
+        "title": "Multi-Disciplinary and Professional Expertise, Skills and Capacity Support for the Council's Energy Island Programme",
+        "authority": "Isle of Anglesey County Council",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "122261-2026",
+        "published": "2026-12-24",
+        "deadline": "2027-01-22",
+        "value": 500000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "Consultancy support for the Council's Energy Island Programme, for work in relation to a new nuclear development at Wylfa. Please see tender documents for more information.",
+        "tenderSummary": "Consultancy support for the Council's Energy Island Programme, for work in relation to a new nuclear development at Wylfa. Please see tender documents for more information.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=388235",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKL11",
+        "cpv": "73000000, 90712000",
+        "matchedKeywords": [
+          "skills"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-24T15:41:30.465Z-cbfaf71e-4c93-4058-be60-c3e6bc0fe11d",
         "demo": false
       },
       {
@@ -17023,7 +17102,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-24T15:41:30.465Z-cbfaf71e-4c93-4058-be60-c3e6bc0fe11d"
       },
       {
         "id": "fts-116788-2026",
@@ -17430,7 +17510,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-24T15:41:30.465Z-cbfaf71e-4c93-4058-be60-c3e6bc0fe11d"
       },
       {
         "id": "fts-107124-2026",
@@ -17799,7 +17880,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-24T15:41:30.465Z-cbfaf71e-4c93-4058-be60-c3e6bc0fe11d"
       },
       {
         "id": "fts-117918-2026",
@@ -18126,6 +18208,45 @@
         "updatedBuild": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5"
       },
       {
+        "id": "fts-122216-2026",
+        "title": "HR Support and Health and Safety Support Services",
+        "authority": "Stotfold Town Council",
+        "category": "Fire safety",
+        "source": "FTS",
+        "noticeId": "122216-2026",
+        "published": "2026-12-24",
+        "deadline": "2027-03-05",
+        "value": 50000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "Stotfold Town Council invites tenders from suitably qualified providers for two lots. Lot 1 is HR Support and Lot 2 is Health and Safety Support. Tenderers may bid for either lot or both, and the Council may award each lot to a different provider. Lot 1 covers HR advice, employee relations, case management, recruitment, contracts and policies, pay and conditions, training and reporting. It includes a first-year review of all employment contracts against the NJC Green Book and a review of the Council's pay scales. Lot 2 covers competent-person health and safety advice, audits and inspections, risk assessment, fire safety, incident and RIDDOR support, contractor management, events, training and reporting. It includes an annual audit with inspections of the town council sites.",
+        "tenderSummary": "Stotfold Town Council invites tenders from suitably qualified providers for two lots. Lot 1 is HR Support and Lot 2 is Health and Safety Support. Tenderers may bid for either lot or both, and the Council may award each lot to a different provider. Lot 1 covers HR advice, employee relations, case management, recruitment, contracts and policies, pay and conditions, training and reporting. It includes a first-year review of all employment contracts against the NJC Green Book and a review of the Council's pay scales. Lot 2 covers competent-person health and safety advice, audits and inspections, risk assessment, fire safety, incident and RIDDOR support, contractor management, events, training and reporting. It includes an annual audit with inspections of the town council sites.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-28189",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UK",
+        "cpv": "79414000, 71317200, 71317210",
+        "matchedKeywords": [
+          "fire safety"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-24T15:41:30.465Z-cbfaf71e-4c93-4058-be60-c3e6bc0fe11d",
+        "demo": false
+      },
+      {
         "id": "fts-116162-2026",
         "title": "Leisure and Wellbeing Services Contract",
         "authority": "Tameside Metropolitan Borough Council",
@@ -18322,45 +18443,46 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2026-12-24T15:41:30.465Z-cbfaf71e-4c93-4058-be60-c3e6bc0fe11d"
       }
     ],
-    "lastPartialUpdate": "2026-12-23T15:46:26.219Z"
+    "lastPartialUpdate": "2026-12-24T15:41:30.465Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-23T15:46:26.219Z-305b69c1-67af-414f-bc17-f5461415f4e5",
-    "attemptedAt": "2026-12-23T15:46:26.219Z",
+    "attemptId": "2026-12-24T15:41:30.465Z-cbfaf71e-4c93-4058-be60-c3e6bc0fe11d",
+    "attemptedAt": "2026-12-24T15:41:30.465Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-12-23T15:46:26.219Z",
-    "retrievedCount": 13,
-    "totalCount": 452,
+    "lastSuccessfulUpdate": "2026-12-24T15:41:30.465Z",
+    "retrievedCount": 8,
+    "totalCount": 455,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-12-23T15:46:26.219Z",
-        "lastSuccessfulUpdate": "2026-12-23T15:46:26.219Z",
-        "lastAttemptAt": "2026-12-23T15:46:26.219Z",
+        "watermark": "2026-12-24T15:41:30.465Z",
+        "lastSuccessfulUpdate": "2026-12-24T15:41:30.465Z",
+        "lastAttemptAt": "2026-12-24T15:41:30.465Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-21T15:51:11.322Z",
-          "to": "2026-12-23T15:46:26.219Z"
+          "from": "2026-12-22T15:46:26.219Z",
+          "to": "2026-12-24T15:41:30.465Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-12-23T15:46:26.219Z",
-        "lastSuccessfulUpdate": "2026-12-23T15:46:26.219Z",
-        "lastAttemptAt": "2026-12-23T15:46:26.219Z",
+        "watermark": "2026-12-24T15:41:30.465Z",
+        "lastSuccessfulUpdate": "2026-12-24T15:41:30.465Z",
+        "lastAttemptAt": "2026-12-24T15:41:30.465Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-21T15:51:11.322Z",
-          "to": "2026-12-23T15:46:26.219Z"
+          "from": "2026-12-22T15:46:26.219Z",
+          "to": "2026-12-24T15:41:30.465Z"
         }
       }
     }
