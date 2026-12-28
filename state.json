@@ -2,43 +2,43 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-12-25T15:42:04.669Z",
-      "lastSuccessfulUpdate": "2026-12-25T15:42:04.669Z",
-      "lastAttemptAt": "2026-12-25T15:42:04.669Z",
+      "watermark": "2026-12-28T18:58:59.495Z",
+      "lastSuccessfulUpdate": "2026-12-28T18:58:59.495Z",
+      "lastAttemptAt": "2026-12-28T18:58:59.495Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-23T15:41:30.465Z",
-        "to": "2026-12-25T15:42:04.669Z"
+        "from": "2026-12-24T15:42:04.669Z",
+        "to": "2026-12-28T18:58:59.495Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-12-25T15:42:04.669Z",
-      "lastSuccessfulUpdate": "2026-12-25T15:42:04.669Z",
-      "lastAttemptAt": "2026-12-25T15:42:04.669Z",
+      "watermark": "2026-12-28T18:58:59.495Z",
+      "lastSuccessfulUpdate": "2026-12-28T18:58:59.495Z",
+      "lastAttemptAt": "2026-12-28T18:58:59.495Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-23T15:41:30.465Z",
-        "to": "2026-12-25T15:42:04.669Z"
+        "from": "2026-12-24T15:42:04.669Z",
+        "to": "2026-12-28T18:58:59.495Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-25T15:42:04.669Z-bc1ced6e-6fba-42a1-b537-72d36a1723c1",
-    "lastSuccessfulUpdate": "2026-12-25T15:42:04.669Z",
+    "buildId": "2026-12-28T18:58:59.495Z-ee06fe62-c12d-4661-a638-b55a1641b081",
+    "lastSuccessfulUpdate": "2026-12-28T18:58:59.495Z",
     "interval": {
-      "from": "2026-12-23T15:41:30.465Z",
-      "to": "2026-12-25T15:42:04.669Z"
+      "from": "2026-12-24T15:42:04.669Z",
+      "to": "2026-12-28T18:58:59.495Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
-    "retrievedCount": 3,
+    "retrievedCount": 0,
     "totalCount": 455,
     "sourceFailures": [],
     "records": [
@@ -18450,42 +18450,42 @@
         "updatedBuild": "2026-12-24T15:41:30.465Z-cbfaf71e-4c93-4058-be60-c3e6bc0fe11d"
       }
     ],
-    "lastPartialUpdate": "2026-12-25T15:42:04.669Z"
+    "lastPartialUpdate": "2026-12-28T18:58:59.495Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-25T15:42:04.669Z-bc1ced6e-6fba-42a1-b537-72d36a1723c1",
-    "attemptedAt": "2026-12-25T15:42:04.669Z",
+    "attemptId": "2026-12-28T18:58:59.495Z-ee06fe62-c12d-4661-a638-b55a1641b081",
+    "attemptedAt": "2026-12-28T18:58:59.495Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-12-25T15:42:04.669Z",
-    "retrievedCount": 3,
+    "lastSuccessfulUpdate": "2026-12-28T18:58:59.495Z",
+    "retrievedCount": 0,
     "totalCount": 455,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-12-25T15:42:04.669Z",
-        "lastSuccessfulUpdate": "2026-12-25T15:42:04.669Z",
-        "lastAttemptAt": "2026-12-25T15:42:04.669Z",
+        "watermark": "2026-12-28T18:58:59.495Z",
+        "lastSuccessfulUpdate": "2026-12-28T18:58:59.495Z",
+        "lastAttemptAt": "2026-12-28T18:58:59.495Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-23T15:41:30.465Z",
-          "to": "2026-12-25T15:42:04.669Z"
+          "from": "2026-12-24T15:42:04.669Z",
+          "to": "2026-12-28T18:58:59.495Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-12-25T15:42:04.669Z",
-        "lastSuccessfulUpdate": "2026-12-25T15:42:04.669Z",
-        "lastAttemptAt": "2026-12-25T15:42:04.669Z",
+        "watermark": "2026-12-28T18:58:59.495Z",
+        "lastSuccessfulUpdate": "2026-12-28T18:58:59.495Z",
+        "lastAttemptAt": "2026-12-28T18:58:59.495Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-23T15:41:30.465Z",
-          "to": "2026-12-25T15:42:04.669Z"
+          "from": "2026-12-24T15:42:04.669Z",
+          "to": "2026-12-28T18:58:59.495Z"
         }
       }
     }
