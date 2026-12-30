@@ -2,37 +2,37 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-12-29T16:30:52.814Z",
-      "lastSuccessfulUpdate": "2026-12-29T16:30:52.814Z",
-      "lastAttemptAt": "2026-12-29T16:30:52.814Z",
+      "watermark": "2026-12-30T17:23:24.871Z",
+      "lastSuccessfulUpdate": "2026-12-30T17:23:24.871Z",
+      "lastAttemptAt": "2026-12-30T17:23:24.871Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-27T18:58:59.495Z",
-        "to": "2026-12-29T16:30:52.814Z"
+        "from": "2026-12-28T16:30:52.814Z",
+        "to": "2026-12-30T17:23:24.871Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-12-29T16:30:52.814Z",
-      "lastSuccessfulUpdate": "2026-12-29T16:30:52.814Z",
-      "lastAttemptAt": "2026-12-29T16:30:52.814Z",
+      "watermark": "2026-12-30T17:23:24.871Z",
+      "lastSuccessfulUpdate": "2026-12-30T17:23:24.871Z",
+      "lastAttemptAt": "2026-12-30T17:23:24.871Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-27T18:58:59.495Z",
-        "to": "2026-12-29T16:30:52.814Z"
+        "from": "2026-12-28T16:30:52.814Z",
+        "to": "2026-12-30T17:23:24.871Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-29T16:30:52.814Z-315261f5-c74a-4394-925b-74080a598c48",
-    "lastSuccessfulUpdate": "2026-12-29T16:30:52.814Z",
+    "buildId": "2026-12-30T17:23:24.871Z-72dd6b49-2133-4443-9879-5835bcb59e63",
+    "lastSuccessfulUpdate": "2026-12-30T17:23:24.871Z",
     "interval": {
-      "from": "2026-12-27T18:58:59.495Z",
-      "to": "2026-12-29T16:30:52.814Z"
+      "from": "2026-12-28T16:30:52.814Z",
+      "to": "2026-12-30T17:23:24.871Z"
     },
     "sources": [
       "FTS",
@@ -18450,42 +18450,42 @@
         "updatedBuild": "2026-12-24T15:41:30.465Z-cbfaf71e-4c93-4058-be60-c3e6bc0fe11d"
       }
     ],
-    "lastPartialUpdate": "2026-12-29T16:30:52.814Z"
+    "lastPartialUpdate": "2026-12-30T17:23:24.871Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-29T16:30:52.814Z-315261f5-c74a-4394-925b-74080a598c48",
-    "attemptedAt": "2026-12-29T16:30:52.814Z",
+    "attemptId": "2026-12-30T17:23:24.871Z-72dd6b49-2133-4443-9879-5835bcb59e63",
+    "attemptedAt": "2026-12-30T17:23:24.871Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-12-29T16:30:52.814Z",
+    "lastSuccessfulUpdate": "2026-12-30T17:23:24.871Z",
     "retrievedCount": 0,
     "totalCount": 455,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-12-29T16:30:52.814Z",
-        "lastSuccessfulUpdate": "2026-12-29T16:30:52.814Z",
-        "lastAttemptAt": "2026-12-29T16:30:52.814Z",
+        "watermark": "2026-12-30T17:23:24.871Z",
+        "lastSuccessfulUpdate": "2026-12-30T17:23:24.871Z",
+        "lastAttemptAt": "2026-12-30T17:23:24.871Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-27T18:58:59.495Z",
-          "to": "2026-12-29T16:30:52.814Z"
+          "from": "2026-12-28T16:30:52.814Z",
+          "to": "2026-12-30T17:23:24.871Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-12-29T16:30:52.814Z",
-        "lastSuccessfulUpdate": "2026-12-29T16:30:52.814Z",
-        "lastAttemptAt": "2026-12-29T16:30:52.814Z",
+        "watermark": "2026-12-30T17:23:24.871Z",
+        "lastSuccessfulUpdate": "2026-12-30T17:23:24.871Z",
+        "lastAttemptAt": "2026-12-30T17:23:24.871Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-27T18:58:59.495Z",
-          "to": "2026-12-29T16:30:52.814Z"
+          "from": "2026-12-28T16:30:52.814Z",
+          "to": "2026-12-30T17:23:24.871Z"
         }
       }
     }
