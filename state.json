@@ -2,44 +2,44 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-12-30T17:23:24.871Z",
-      "lastSuccessfulUpdate": "2026-12-30T17:23:24.871Z",
-      "lastAttemptAt": "2026-12-30T17:23:24.871Z",
+      "watermark": "2026-12-31T16:23:19.031Z",
+      "lastSuccessfulUpdate": "2026-12-31T16:23:19.031Z",
+      "lastAttemptAt": "2026-12-31T16:23:19.031Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-28T16:30:52.814Z",
-        "to": "2026-12-30T17:23:24.871Z"
+        "from": "2026-12-29T17:23:24.871Z",
+        "to": "2026-12-31T16:23:19.031Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-12-30T17:23:24.871Z",
-      "lastSuccessfulUpdate": "2026-12-30T17:23:24.871Z",
-      "lastAttemptAt": "2026-12-30T17:23:24.871Z",
+      "watermark": "2026-12-31T16:23:19.031Z",
+      "lastSuccessfulUpdate": "2026-12-31T16:23:19.031Z",
+      "lastAttemptAt": "2026-12-31T16:23:19.031Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-28T16:30:52.814Z",
-        "to": "2026-12-30T17:23:24.871Z"
+        "from": "2026-12-29T17:23:24.871Z",
+        "to": "2026-12-31T16:23:19.031Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-30T17:23:24.871Z-72dd6b49-2133-4443-9879-5835bcb59e63",
-    "lastSuccessfulUpdate": "2026-12-30T17:23:24.871Z",
+    "buildId": "2026-12-31T16:23:19.031Z-589c7079-fa59-4c06-bff8-934fa7add271",
+    "lastSuccessfulUpdate": "2026-12-31T16:23:19.031Z",
     "interval": {
-      "from": "2026-12-28T16:30:52.814Z",
-      "to": "2026-12-30T17:23:24.871Z"
+      "from": "2026-12-29T17:23:24.871Z",
+      "to": "2026-12-31T16:23:19.031Z"
     },
     "sources": [
       "FTS",
       "Contracts Finder"
     ],
-    "retrievedCount": 0,
-    "totalCount": 455,
+    "retrievedCount": 2,
+    "totalCount": 457,
     "sourceFailures": [],
     "records": [
       {
@@ -16220,6 +16220,48 @@
         "updatedBuild": "2026-12-22T15:51:11.322Z-faa7b298-16d4-47a4-a067-835268c70178"
       },
       {
+        "id": "fts-122769-2026",
+        "title": "Provision of training targeted to the London Borough of Sutton Adult & Childrens Social Care Workforce - 2027-2029",
+        "authority": "London Borough of Sutton",
+        "category": "Safeguarding",
+        "source": "FTS",
+        "noticeId": "122769-2026",
+        "published": "2026-12-31",
+        "deadline": "2027-01-27",
+        "value": 300000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          18,
+          14,
+          0
+        ],
+        "description": "The London Borough of Sutton (\"The Authority\") is seeking to commission Supplier(s) for the delivery of high standard targeted training courses in four specific areas: adult health and social care, social work and related professional development, safeguarding competency requirements, and statutory foster care training requirements. Our programmes are targeted to Council staff, safeguarding partners and the wider private sector, voluntary and independent sector. We aim to meet a broad range of needs which include those who require basic awareness training, continuous professional development and advanced and specialist training for practice leaders, managers and strategic roles.",
+        "tenderSummary": "The London Borough of Sutton (\"The Authority\") is seeking to commission Supplier(s) for the delivery of high standard targeted training courses in four specific areas: adult health and social care, social work and related professional development, safeguarding competency requirements, and statutory foster care training requirements. Our programmes are targeted to Council staff, safeguarding partners and the wider private sector, voluntary and independent sector. We aim to meet a broad range of needs which include those who require basic awareness training, continuous professional development and advanced and specialist training for practice leaders, managers and strategic roles.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://www.find-tender.service.gov.uk/Notice/122769-2026",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKI63",
+        "cpv": "80000000, 85000000, 98000000",
+        "matchedKeywords": [
+          "safeguarding",
+          "workforce"
+        ],
+        "matchedCpvCodes": [
+          "80000000"
+        ],
+        "addedBuild": "2026-12-31T16:23:19.031Z-589c7079-fa59-4c06-bff8-934fa7add271",
+        "demo": false
+      },
+      {
         "id": "fts-104440-2026",
         "title": "Provision of a Finance Solution and Associated Services to the Northern Ireland Assembly Commission",
         "authority": "Northern Ireland Assembly Commission",
@@ -17639,6 +17681,46 @@
         "updatedBuild": "2026-12-15T05:02:11.737Z-e8c28a31-dbe4-4758-8f02-91f4cd53cf42"
       },
       {
+        "id": "fts-122772-2026",
+        "title": "Science & Industry Museum Technicians Gallery Digital Interactives Package B",
+        "authority": "Science Museum Group",
+        "category": "Learning & development",
+        "source": "FTS",
+        "noticeId": "122772-2026",
+        "published": "2026-12-31",
+        "deadline": "2027-02-10",
+        "value": 150000,
+        "currency": "GBP",
+        "stage": "Open",
+        "scores": [
+          8,
+          18,
+          10,
+          14,
+          0
+        ],
+        "description": "The Technicians Gallery project is a partnership with the Gatsby Charitable Foundation and offers a wonderful opportunity to fulfil the mission of both organisations, while complementing the UK government’s Industrial Strategy and Greater Manchester Local Industrial Strategy. Both the Museum and Gatsby are committed to strengthening the country’s science and engineering skills. This project addresses this concern through promoting technicians and technician careers, both highlighting the current shortage in the workforce, and opening up science and engineering opportunities to an audience that often feels this path is closed to them. SMG is seeking suitably qualified and experienced suppliers to design and deliver digital interactives for the gallery. This tender is divided into four separate Lots, each covering an individual digital interactive. Suppliers may tender for one, multiple or all Lots. Further information is provided in the tender document pack.",
+        "tenderSummary": "The Technicians Gallery project is a partnership with the Gatsby Charitable Foundation and offers a wonderful opportunity to fulfil the mission of both organisations, while complementing the UK government’s Industrial Strategy and Greater Manchester Local Industrial Strategy. Both the Museum and Gatsby are committed to strengthening the country’s science and engineering skills. This project addresses this concern through promoting technicians and technician careers, both highlighting the current shortage in the workforce, and opening up science and engineering opportunities to an audience that often feels this path is closed to them. SMG is seeking suitably qualified and experienced suppliers to design and deliver digital interactives for the gallery. This tender is divided into four separate Lots, each covering an individual digital interactive. Suppliers may tender for one, multiple or all Lots. Further information is provided in the tender document pack.",
+        "fitRationale": "Team assessment required after reviewing the full specification.",
+        "buyerInsight": "Review the official notice and procurement documents before making a bid decision.",
+        "decision": "",
+        "workflowStatus": "New lead",
+        "comments": "",
+        "duration": "To confirm on source portal",
+        "url": "https://supplier.in-tend.co.uk/sciencemuseumgroup/tenders/details/6e46cb24-2463-4c8a-b6ea-4e82bcac1120",
+        "researchUrl": "",
+        "procurementUrl": "",
+        "location": "UKD33",
+        "cpv": "92521000, 92521100",
+        "matchedKeywords": [
+          "skills",
+          "workforce"
+        ],
+        "matchedCpvCodes": [],
+        "addedBuild": "2026-12-31T16:23:19.031Z-589c7079-fa59-4c06-bff8-934fa7add271",
+        "demo": false
+      },
+      {
         "id": "fts-119859-2026",
         "title": "Provision, Implementation and Support of a Human Resource & Payroll System and Associated Services",
         "authority": "Northern Ireland Assembly Commission",
@@ -18450,42 +18532,42 @@
         "updatedBuild": "2026-12-24T15:41:30.465Z-cbfaf71e-4c93-4058-be60-c3e6bc0fe11d"
       }
     ],
-    "lastPartialUpdate": "2026-12-30T17:23:24.871Z"
+    "lastPartialUpdate": "2026-12-31T16:23:19.031Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-30T17:23:24.871Z-72dd6b49-2133-4443-9879-5835bcb59e63",
-    "attemptedAt": "2026-12-30T17:23:24.871Z",
+    "attemptId": "2026-12-31T16:23:19.031Z-589c7079-fa59-4c06-bff8-934fa7add271",
+    "attemptedAt": "2026-12-31T16:23:19.031Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-12-30T17:23:24.871Z",
-    "retrievedCount": 0,
-    "totalCount": 455,
+    "lastSuccessfulUpdate": "2026-12-31T16:23:19.031Z",
+    "retrievedCount": 2,
+    "totalCount": 457,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-12-30T17:23:24.871Z",
-        "lastSuccessfulUpdate": "2026-12-30T17:23:24.871Z",
-        "lastAttemptAt": "2026-12-30T17:23:24.871Z",
+        "watermark": "2026-12-31T16:23:19.031Z",
+        "lastSuccessfulUpdate": "2026-12-31T16:23:19.031Z",
+        "lastAttemptAt": "2026-12-31T16:23:19.031Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-28T16:30:52.814Z",
-          "to": "2026-12-30T17:23:24.871Z"
+          "from": "2026-12-29T17:23:24.871Z",
+          "to": "2026-12-31T16:23:19.031Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-12-30T17:23:24.871Z",
-        "lastSuccessfulUpdate": "2026-12-30T17:23:24.871Z",
-        "lastAttemptAt": "2026-12-30T17:23:24.871Z",
+        "watermark": "2026-12-31T16:23:19.031Z",
+        "lastSuccessfulUpdate": "2026-12-31T16:23:19.031Z",
+        "lastAttemptAt": "2026-12-31T16:23:19.031Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-28T16:30:52.814Z",
-          "to": "2026-12-30T17:23:24.871Z"
+          "from": "2026-12-29T17:23:24.871Z",
+          "to": "2026-12-31T16:23:19.031Z"
         }
       }
     }
