@@ -2,37 +2,37 @@
   "schemaVersion": 2,
   "sourceState": {
     "FTS": {
-      "watermark": "2026-12-31T16:23:19.031Z",
-      "lastSuccessfulUpdate": "2026-12-31T16:23:19.031Z",
-      "lastAttemptAt": "2026-12-31T16:23:19.031Z",
+      "watermark": "2027-01-01T16:39:43.612Z",
+      "lastSuccessfulUpdate": "2027-01-01T16:39:43.612Z",
+      "lastAttemptAt": "2027-01-01T16:39:43.612Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-29T17:23:24.871Z",
-        "to": "2026-12-31T16:23:19.031Z"
+        "from": "2026-12-30T16:23:19.031Z",
+        "to": "2027-01-01T16:39:43.612Z"
       }
     },
     "Contracts Finder": {
-      "watermark": "2026-12-31T16:23:19.031Z",
-      "lastSuccessfulUpdate": "2026-12-31T16:23:19.031Z",
-      "lastAttemptAt": "2026-12-31T16:23:19.031Z",
+      "watermark": "2027-01-01T16:39:43.612Z",
+      "lastSuccessfulUpdate": "2027-01-01T16:39:43.612Z",
+      "lastAttemptAt": "2027-01-01T16:39:43.612Z",
       "ok": true,
       "error": null,
       "retryNotBefore": null,
       "interval": {
-        "from": "2026-12-29T17:23:24.871Z",
-        "to": "2026-12-31T16:23:19.031Z"
+        "from": "2026-12-30T16:23:19.031Z",
+        "to": "2027-01-01T16:39:43.612Z"
       }
     }
   },
   "snapshot": {
     "schemaVersion": 1,
-    "buildId": "2026-12-31T16:23:19.031Z-589c7079-fa59-4c06-bff8-934fa7add271",
-    "lastSuccessfulUpdate": "2026-12-31T16:23:19.031Z",
+    "buildId": "2027-01-01T16:39:43.612Z-d968b6c3-3745-4dc8-8699-0e2f0d660b09",
+    "lastSuccessfulUpdate": "2027-01-01T16:39:43.612Z",
     "interval": {
-      "from": "2026-12-29T17:23:24.871Z",
-      "to": "2026-12-31T16:23:19.031Z"
+      "from": "2026-12-30T16:23:19.031Z",
+      "to": "2027-01-01T16:39:43.612Z"
     },
     "sources": [
       "FTS",
@@ -16259,7 +16259,8 @@
           "80000000"
         ],
         "addedBuild": "2026-12-31T16:23:19.031Z-589c7079-fa59-4c06-bff8-934fa7add271",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2027-01-01T16:39:43.612Z-d968b6c3-3745-4dc8-8699-0e2f0d660b09"
       },
       {
         "id": "fts-104440-2026",
@@ -17718,7 +17719,8 @@
         ],
         "matchedCpvCodes": [],
         "addedBuild": "2026-12-31T16:23:19.031Z-589c7079-fa59-4c06-bff8-934fa7add271",
-        "demo": false
+        "demo": false,
+        "updatedBuild": "2027-01-01T16:39:43.612Z-d968b6c3-3745-4dc8-8699-0e2f0d660b09"
       },
       {
         "id": "fts-119859-2026",
@@ -18532,42 +18534,42 @@
         "updatedBuild": "2026-12-24T15:41:30.465Z-cbfaf71e-4c93-4058-be60-c3e6bc0fe11d"
       }
     ],
-    "lastPartialUpdate": "2026-12-31T16:23:19.031Z"
+    "lastPartialUpdate": "2027-01-01T16:39:43.612Z"
   },
   "health": {
     "schemaVersion": 2,
-    "attemptId": "2026-12-31T16:23:19.031Z-589c7079-fa59-4c06-bff8-934fa7add271",
-    "attemptedAt": "2026-12-31T16:23:19.031Z",
+    "attemptId": "2027-01-01T16:39:43.612Z-d968b6c3-3745-4dc8-8699-0e2f0d660b09",
+    "attemptedAt": "2027-01-01T16:39:43.612Z",
     "ok": true,
     "status": "healthy",
     "degraded": false,
-    "lastSuccessfulUpdate": "2026-12-31T16:23:19.031Z",
+    "lastSuccessfulUpdate": "2027-01-01T16:39:43.612Z",
     "retrievedCount": 2,
     "totalCount": 457,
     "sourceFailures": [],
     "sourceState": {
       "FTS": {
-        "watermark": "2026-12-31T16:23:19.031Z",
-        "lastSuccessfulUpdate": "2026-12-31T16:23:19.031Z",
-        "lastAttemptAt": "2026-12-31T16:23:19.031Z",
+        "watermark": "2027-01-01T16:39:43.612Z",
+        "lastSuccessfulUpdate": "2027-01-01T16:39:43.612Z",
+        "lastAttemptAt": "2027-01-01T16:39:43.612Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-29T17:23:24.871Z",
-          "to": "2026-12-31T16:23:19.031Z"
+          "from": "2026-12-30T16:23:19.031Z",
+          "to": "2027-01-01T16:39:43.612Z"
         }
       },
       "Contracts Finder": {
-        "watermark": "2026-12-31T16:23:19.031Z",
-        "lastSuccessfulUpdate": "2026-12-31T16:23:19.031Z",
-        "lastAttemptAt": "2026-12-31T16:23:19.031Z",
+        "watermark": "2027-01-01T16:39:43.612Z",
+        "lastSuccessfulUpdate": "2027-01-01T16:39:43.612Z",
+        "lastAttemptAt": "2027-01-01T16:39:43.612Z",
         "ok": true,
         "error": null,
         "retryNotBefore": null,
         "interval": {
-          "from": "2026-12-29T17:23:24.871Z",
-          "to": "2026-12-31T16:23:19.031Z"
+          "from": "2026-12-30T16:23:19.031Z",
+          "to": "2027-01-01T16:39:43.612Z"
         }
       }
     }
